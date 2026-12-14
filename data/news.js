@@ -1,10 +1,439 @@
 window.ARCH_RADAR_DATA = {
-  "updated_at": "2026-12-13T05:37:32+00:00",
+  "updated_at": "2026-12-14T05:05:38+00:00",
   "total": 1800,
   "feed_count": 43,
   "feed_attempted": 44,
-  "source_count": 847,
+  "source_count": 845,
   "articles": [
+    {
+      "id": "a6eb63912a6ae124",
+      "title": "Building for Australian Climates: Why Home Design Varies",
+      "summary": "Building for Australian Climates: Why Home Design Varies The Good Builder",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbGlXcDB6WURNcjZxclQxX3VjczROMW84QjJMNExPZVI4M01MRTVtYUQxRzI2VmMyVXhhenpaVUpqLWNsWC1QQWV4d1ZhbzI0TkQwaHRoSDJMS2dFWVdJcHFuYXVwT3JQYjBvTDFHT09ZMXdtNEFOQlpTa3I5aWRYcWNiTEEtWTdOXzg1b3pILVlYblhwRlpRd3Z0WXZtYVJLcVpJdjBTVXlUcTNKRFNUNg?oc=5",
+      "source": "The Good Builder",
+      "feed": "Google News",
+      "published": "2026-12-14T04:03:05+00:00",
+      "category": "设计发布",
+      "region": "国际 / 未识别",
+      "sector": "住宅",
+      "image": "https://media.thegoodbuilder.com.au/wp-content/uploads/2026/11/article-13_14.12.2026@2pm.png",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
+    },
+    {
+      "id": "7795626f0ff0a59a",
+      "title": "$15M Santa Barbara Family Village Sets Dec. 14 Groundbreaking",
+      "summary": "$15M Santa Barbara Family Village Sets Dec. 14 Groundbreaking edhat",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRmNPUjBaUVVNcHlxUERKU0pSampzTk1NZXlHNDRmZ09LTm5GY1ZFV29OZlBQdDhseXpKd0VLWkxVUGJuZ2s3eEFfTFRxUTJsQVd4ekJpa01jbWw2bEdNbDlZUG9TR2RMamdYeUhwajUyNm5lMmxXVnJGeTJKejQ4cXNTTmo?oc=5",
+      "source": "edhat",
+      "feed": "Google News",
+      "published": "2026-12-14T03:10:43+00:00",
+      "category": "开工建设",
+      "region": "国际 / 未识别",
+      "sector": "综合项目",
+      "image": "",
+      "image_checked_at": "2026-12-13T05:37:32+00:00"
+    },
+    {
+      "id": "8b3fb49804d738e7",
+      "title": "New art collection unveiled at Des Moines, Iowa airport terminal",
+      "summary": "New art collection unveiled at Des Moines, Iowa airport terminal cedarnews.net",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaVhNVm0tUEl0TEVQaVQ3cUk0TUE2aFZCV1U4a3AyTXI1SVBFZnFOa0tHMWVjQXhHelFzMnE4amU3bnBwTVJ6QnZIb0J3NUdBWHlqUFU2Y0M1aHRQZHVrMnZTQVJhU2hZYnFjRmJSTUlvYzB0ZGVyRk9nVXgzN3JZV3FTLWF4bUJFVlFQUjBtcjBXZw?oc=5",
+      "source": "cedarnews.net",
+      "feed": "Google News",
+      "published": "2026-12-14T02:19:41+00:00",
+      "category": "设计发布",
+      "region": "爱荷华",
+      "sector": "交通基础设施",
+      "image": "https://cedarnews.net/wp-content/uploads/2026/12/art-collection-unveiled.webp",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
+    },
+    {
+      "id": "6660ac6d81597a94",
+      "title": "Saudi Arabia’s Desert Rock Resort named among world’s most beautiful hotels and wins top design award",
+      "summary": "Saudi Arabia’s Desert Rock Resort named among world’s most beautiful hotels and wins top design award Arabian Business",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQXzNra1hHVE9TQW5KRE5EU1ZZeWZGSDByazBCd1JTVHBqRWpDRWd1eEtoTVF6LVprMFRyQUN4QW9FcDd3bTlwWW85Q014TjlYakpRVE1nWEpPSkxGczN2VlJNdlVQdTVJckhGN3lnY3g3MHRCQ0VSaFVoRmItZ1BCSHpUdjdqbHdjVGJIVm8ycDdCZXhFdTYzRmRmcTZoVm9SSTFWeDRXUXJCUF9MYW1UWXpBZFVHSHBYV2wwdlhyazhNV3hwazVDOENRelBSVHA1cVVJVGs0YTJSRXNVUTY1WktHM29DUmdBWV9vd2VWRzBTZw?oc=5",
+      "source": "Arabian Business",
+      "feed": "Google News",
+      "published": "2026-12-13T21:34:39+00:00",
+      "category": "设计发布",
+      "region": "国际 / 未识别",
+      "sector": "综合项目",
+      "image": "",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
+    },
+    {
+      "id": "d9a9f96fe0094758",
+      "title": "NSW pattern book delivers first homes in under 13 months",
+      "summary": "NSW pattern book delivers first homes in under 13 months Architecture & Design",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOazhZVWRxS1BRZzUwd0JMZmJ1bDQ5S0hmRUZNb3ZTenprY2Nhb3dzNWxNTW5UYTVJV2lvVmlxYnZub2hudnJGWGR1cm1LcTdHZk1NYm52NWl2QnZCU2ZUT2hDNmVEcnlzcnRIZVJlZlFEMkxuY0hKUlUxa3VqTzAtWkltLXNaY3E1OEtpZWxZV0wtOV9Ja2w3cVcxeWI?oc=5",
+      "source": "Architecture & Design",
+      "feed": "Google News",
+      "published": "2026-12-13T21:03:49+00:00",
+      "category": "项目竣工",
+      "region": "国际 / 未识别",
+      "sector": "住宅",
+      "image": "https://assets.architectureanddesign.com.au/pattern_book_corrimal_saha_industry_news_2026_hero_20febe6fbf.jpg",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
+    },
+    {
+      "id": "6083af33c7649a13",
+      "title": "StudioMKZ completes interior for Toby's Estate 178, Sydney",
+      "summary": "StudioMKZ completes interior for Toby's Estate 178, Sydney Architecture & Design",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNHFBdHNkbGlUN21OdFgxd1h4TDl2WTlxVzkxUFB1RjZiY0NWdzhfVkN0SFBnR0x3Z0kxTGM2T1I2N0tsQmhESFp3Q18wbmQ1MWoteC1oeFpWbXg1bS1zWVR5RDBjOHRfalhaeHJrdEhJLWhEQnBjQ0ZOci1VdUZvWm9UamY3ZThfRldiQVVmRzc0MGRYNHBj?oc=5",
+      "source": "Architecture & Design",
+      "feed": "Google News",
+      "published": "2026-12-13T21:03:49+00:00",
+      "category": "项目竣工",
+      "region": "国际 / 未识别",
+      "sector": "综合项目",
+      "image": "https://assets.architectureanddesign.com.au/Tobys_Estate_George_Street_Hero_6042e2cec6.jpg",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
+    },
+    {
+      "id": "35755f4424bd6a9d",
+      "title": "HK’s House / TRAN TRUNG Architects",
+      "summary": "Ho Chi Minh City is undergoing rapid urbanization, characterized by increasing building density and the gradual reduction of spaces dedicated to nature. In this context, the project is conceived as a breathing space within the urb",
+      "url": "https://www.archdaily.com/1189537/hks-house-tran-trung-architects",
+      "source": "ArchDaily",
+      "feed": "ArchDaily",
+      "published": "2026-12-13T21:00:00+00:00",
+      "category": "行业动态",
+      "region": "国际 / 未识别",
+      "sector": "综合项目",
+      "image": "https://images.adsttc.com/media/images/6b0e/e29b/3a16/4b00/0109/3e09/newsletter/quang_tran__5_.jpg?1796137692"
+    },
+    {
+      "id": "fbc7d6ccf1cc2152",
+      "title": "Voters put damper on many Iowa 2026 school bond issues",
+      "summary": "Voters put damper on many Iowa 2026 school bond issues NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMnZOQmtIbnBZWkdyakJjY1BfN1lOdFR1dDk0cnpjYWoyUUFzaGdhWTJiU0x5cjkzVEJYTkF1RElhM2FnQi12UmE2WFBLWW1EWloxcUJsS3ZiMnUyV0FtcTlvOE5GRE1XWTEwYnNVbWpUbjlXcXdrcHEwaGQzOENaQjYtblBlUVBfNzFFTGNYVDNKVmxWVTJSS0ZId09HRmJL?oc=5",
+      "source": "NewsBreak: Local News & Alerts",
+      "feed": "Google News",
+      "published": "2026-12-13T20:16:12+00:00",
+      "category": "行业动态",
+      "region": "爱荷华",
+      "sector": "教育",
+      "image": "https://img.particlenews.com/img/id/2hSTrj_1I3TBsfs00",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
+    },
+    {
+      "id": "71e2db381a077b73",
+      "title": "Buchan details design process of Australia’s first 5-Star Green Star library",
+      "summary": "Buchan details design process of Australia’s first 5-Star Green Star library Architecture & Design",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNN0gxdncwYlZzcVRiVkkwc2lsSUM3RV9WaF9MZU4yZnlrUXpMdWxoU29sMzJSb3dXUC1wT056X3BHdHVHYzlVckVlRmYtMkR6VENoWjFOaWgzZkZWMFB6Z01QNmdaNkRRMFV0dnJWbkVhOVRISE9IR0p6RElKN0FZUldaNVBPSTJmZVpkWk5pTHB0eVU2bE5FYlJXN21wLU1UX0tvM3BHYWdYY3R0RWNKaVN5bHBBMzFyLXNabmg2aXY0QVBocGc3ZWxmTjdhdEV4Rlhn?oc=5",
+      "source": "Architecture & Design",
+      "feed": "Google News",
+      "published": "2026-12-13T19:43:32+00:00",
+      "category": "设计发布",
+      "region": "国际 / 未识别",
+      "sector": "教育",
+      "image": "https://assets.architectureanddesign.com.au/Biyal_a_Armstrong_Creek_Library_BUCHAN_Hero_6d33818de2.jpg",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
+    },
+    {
+      "id": "ea9f8de08a6e22eb",
+      "title": "Wilsonia Park opens as $20M green heart of Melrose Park",
+      "summary": "Wilsonia Park opens as $20M green heart of Melrose Park Architecture & Design",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTnllRjU2c2lOWE9UN184VFdCbUJQTXJWajVwZ2RQWW1hZkU5VGJjdGRUcHdIekJTTC0tbk1KRlZNd3BmV3k0RDdSZjRvRHhFTWh2U2FwOGRYNzQyTU95bkNmbElGbEJEMVJlRUo1eUVmdjg3SlpTWGNTVkdhOWZiakV6MlFwOXR3djQ3UDdJTHl0dDJpV0ZJa1RDYw?oc=5",
+      "source": "Architecture & Design",
+      "feed": "Google News",
+      "published": "2026-12-13T19:43:32+00:00",
+      "category": "项目竣工",
+      "region": "国际 / 未识别",
+      "sector": "综合项目",
+      "image": "https://assets.architectureanddesign.com.au/SHA_MP_Central_Park_EVT_97eebebfbb.jpg",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
+    },
+    {
+      "id": "3e9080b90b90da63",
+      "title": "Portugal to have new hospital in Évora",
+      "summary": "Portugal to have new hospital in Évora The Portugal News",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaDlJaTEzOVkzXzBLczhnSVR2ZnRReUpCY3VJc28wLTFDWU1yd3NlYjRSYkJ4RzRiUkNKSjhyRWQ0am9iTEhJLWkzb2FfcnZHVU1JT3NKR3djMXBpZi1vLXMzd0w5Q01YWE0zRWxRVkp2a2VtSHJ0UEhVaW9URkRQMjlJTGU1cXFuTXBRWkx2RE5kaFFGcXRvLXFB?oc=5",
+      "source": "The Portugal News",
+      "feed": "Google News",
+      "published": "2026-12-13T18:43:25+00:00",
+      "category": "行业动态",
+      "region": "国际 / 未识别",
+      "sector": "医疗",
+      "image": "https://d1mnxluw9mpf9w.cloudfront.net/media/1788363480/sandeep-gill-L17U7iBaOTM-unsplash.jpg",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
+    },
+    {
+      "id": "82d3ea21b5ccb828",
+      "title": "Weekly Construction Awards: 32 Entries Highlight $763M in Project-Specific Work",
+      "summary": "Whiting-Turner and Conti Federal land more than $306 million in military construction work, while other contractors secure highway, dredging, power transmission and dam rehabilitation assignments.",
+      "url": "https://www.enr.com/articles/64534-weekly-construction-awards-32-entries-highlight-763m-in-project-specific-work",
+      "source": "ENR · Midwest",
+      "feed": "ENR · Midwest",
+      "published": "2026-12-13T18:29:01+00:00",
+      "category": "行业动态",
+      "region": "国际 / 未识别",
+      "sector": "综合项目",
+      "image": "https://www.enr.com/ext/resources/2026/12/12/Weekly-Contract-Awards-Hero-Image.webp?t=1797098175"
+    },
+    {
+      "id": "585d135cbef68941",
+      "title": "Take a look inside Fresno’s oldest building, with the man on a mission to preserve it",
+      "summary": "Take a look inside Fresno’s oldest building, with the man on a mission to preserve it Fresno Bee",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBtT1RES2cwcWJ2cjY3VVdWRGhqV293OEtFY3pCWlQ1NVIwY3VxcG92eENRM2dwbFVWVFdXcVdZVU5ONXlhbG5nYlRPOEU1UVRBanR4ZU1femZrMFh5M01wTjZ2NWNpXzBIVEHSAWpBVV95cUxNbXB0LUhtWDBhXzRhNnJUNnNhdlBYb19iaWpwWjREbzlmQWdQdlR3cUEzODNtRFdLXzZBY0dGNTU0S2hTb0ZsejRNYmdZSlNfM1lrMV90ZUZvRFUtWTV6MHgxZUlaOW8wcl9R?oc=5",
+      "source": "Fresno Bee",
+      "feed": "Google News",
+      "published": "2026-12-13T18:14:00+00:00",
+      "category": "行业动态",
+      "region": "国际 / 未识别",
+      "sector": "综合项目",
+      "image": "",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
+    },
+    {
+      "id": "2216263c6e138e03",
+      "title": "Construction Starts on Gateway 55, Cuyahoga County’s Largest Industrial Project in Five Years",
+      "summary": "Construction Starts on Gateway 55, Cuyahoga County’s Largest Industrial Project in Five Years NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPWHZTWXhIVXJMTm8zVXRFVE1kaXRpVXhIblZILUlrVEx0QXlvX3FYZEpLaTZhTkVFazR5N013c1F4WVJQbmUwM3IzUFNJU25GQ0w3YVJXZ1JZc3pHU3dhZ0xrNFZMT050V0JHRkxhdlJkaEw5YXVnWWJhWUtoZE1OVkFYN0VoVXlUZlh4UXFwWkpOYlJ4OVFlM2tEb1YzNk9wb1pFZjlpLXlRcFJBdy1xdVpUOVFDbGhoS19xUEZ2Q2N1V0ZhemQyM3RXQklfQjcxdHI4R2lUUzBJRVhUcklidWs0ckFUYmRzMjdieFZR?oc=5",
+      "source": "NewsBreak: Local News & Alerts",
+      "feed": "Google News",
+      "published": "2026-12-13T17:50:56+00:00",
+      "category": "开工建设",
+      "region": "国际 / 未识别",
+      "sector": "综合项目",
+      "image": "https://img.particlenews.com/img/id/0XukTv_1I3GE9WC00",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
+    },
+    {
+      "id": "5cf3a1a2233fdea0",
+      "title": "law school accreditation Archives",
+      "summary": "law school accreditation Archives Iowa Capital Dispatch",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9CSWdJU1pTWGpPT2s3M2c3c3dVc0NRcW1tMDdZUkcxUVl4c21ySG1YSnc3T0VCTzJ2MnRQZm1zWlhWUTdPLW1ZU0xIanlPZEw0S2Q1QUxzYXlYZVBJOG53UEN3X0ZLYXc3Y2tIQTB3?oc=5",
+      "source": "Iowa Capital Dispatch",
+      "feed": "Google News",
+      "published": "2026-12-13T17:43:23+00:00",
+      "category": "行业动态",
+      "region": "爱荷华",
+      "sector": "教育",
+      "image": "https://iowacapitaldispatch.com/wp-content/uploads/2024/01/briefTile.png",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
+    },
+    {
+      "id": "b6e1bb6eb8397b97",
+      "title": "Salvaged structure becomes a floating spa",
+      "summary": "Salvaged structure becomes a floating spa Construction Canada",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQV0ZQMFptenFUMU4yU3Z3N3lITXZHV0hWSDlsamdEUVJnV1l4cWRSQVh4VGZsQjBfcXNPZFA4TGtFcGFlVnJRT0U1UEpHbU1jeXZIYko5VmFyU3RJY2JTSHJyTk5jaWQ3eHdoak9PZzBUMnJxRjNRTVdXdVM0TjJpQzNQRQ?oc=5",
+      "source": "Construction Canada",
+      "feed": "Google News",
+      "published": "2026-12-13T17:24:26+00:00",
+      "category": "行业动态",
+      "region": "国际 / 未识别",
+      "sector": "综合项目",
+      "image": "https://www.constructioncanada.net/wp-content/uploads/2026/12/Floating-spa-1.jpg",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
+    },
+    {
+      "id": "c5aa9db253820cb6",
+      "title": "House with CurvedWall / FujiwaraMuro Architects",
+      "summary": "The client requested a simple design with curved surfaces and a spacious living-dining-kitchen area. On the other hand, because the site is in a densely populated residential area, the main challenge was shielding the interior fro",
+      "url": "https://www.archdaily.com/1189534/house-with-curvedwall-fujiwaramuro-architects",
+      "source": "ArchDaily",
+      "feed": "ArchDaily",
+      "published": "2026-12-13T17:00:00+00:00",
+      "category": "行业动态",
+      "region": "国际 / 未识别",
+      "sector": "综合项目",
+      "image": "https://images.adsttc.com/media/images/6b19/b72a/205a/8d52/a6f6/f306/newsletter/house-with-curvedwall-fujiwaramuro-architects_17.jpg?1796847406"
+    },
+    {
+      "id": "cbe7f7770272d69c",
+      "title": "Architect wins national design competition with new art gallery vision for popular Cardiff park",
+      "summary": "Architect wins national design competition with new art gallery vision for popular Cardiff park Nation.Cymru",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAzTlU2SDFIMEZDYmg1V3hTbkZjSERxY3BKRG5wOEctOHYtWl95U0EzNzAxWXR0Q0FwQlNYeE9NcGxyeGtidEUtdV9fdTdoamk0cDFXcm5uYTUwMEIwNHc?oc=5",
+      "source": "Nation.Cymru",
+      "feed": "Google News",
+      "published": "2026-12-13T15:33:07+00:00",
+      "category": "竞赛招标",
+      "region": "国际 / 未识别",
+      "sector": "文化公共",
+      "image": "https://media.nation.cymru/media/2026/12/01M9JATEEBVE80E1CE3GJRF8BT-card-1280x720.webp",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
+    },
+    {
+      "id": "89abe6a6fd058db2",
+      "title": "Kronløb Island / Vilhelm Lauritzen Architects + Cobe",
+      "summary": "Kronløb Island is a newly constructed island located in Copenhagen's recently developed district; Nordhavn. Danish firm Vilhelm Lauritzen Architects has led a team comprised of COBE, Sted, and Rambøll in the design of a brand-new ",
+      "url": "https://www.archdaily.com/1021423/kronlob-island-vilhelm-lauritzen-architects-plus-cobe",
+      "source": "ArchDaily",
+      "feed": "ArchDaily",
+      "published": "2026-12-13T15:00:00+00:00",
+      "category": "行业动态",
+      "region": "国际 / 未识别",
+      "sector": "城市更新",
+      "image": "https://images.adsttc.com/media/images/66ed/5eab/3b5b/d500/010b/fad1/newsletter/30_Kronl_bs_en_sommmer_2024_-___Vilhelm_Lauritzen_Arkitekter_-_Sjavit_Maestro-22.jpg?1726832315"
+    },
+    {
+      "id": "f3309732182b0f69",
+      "title": "Which architects did Ma Yansong work with before founding MAD Architects?",
+      "summary": "Which architects did Ma Yansong work with before founding MAD Architects? Britannica",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZFNHWkZ4V2lmaE1mUF85Ujk2SEtoU2k0dDUtNGF6QXp6R1g0M0p6WF9WRmtrMlc0LXZxTXZFdzFxdW9PTnpzdVlFbDRGS3RtRDU0NjBraUJIczJEeWFWcHBVV2dzTWdxTXBXcEJRQzlNYWlkaWJuOUFMX09VNXQ2Si1NcHllaS1XY2dBYVFlWkg0R1lnYUdHdDlnOUtQUTNfZmdHenNkSXRCN2NRd1E?oc=5",
+      "source": "Britannica",
+      "feed": "Google News",
+      "published": "2026-12-13T14:41:34+00:00",
+      "category": "行业动态",
+      "region": "国际 / 未识别",
+      "sector": "综合项目",
+      "image": "",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
+    },
+    {
+      "id": "669f27bbb3bad0e4",
+      "title": "Owners of 60-year-old Woodbridge salon break ground on downtown mixed-use project",
+      "summary": "Owners of 60-year-old Woodbridge salon break ground on downtown mixed-use project NJ.com",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbEl2YUx0RmZ6dnBjalNTMTRLVnZiUjl0U3RubFYxV0dveDJvUThkb3lXSkczZFpPcXJKVzhhQzdRZFRxT3NrdXhZMUViV2w1SzJWQm0wdVgtN2c2SEVCT3JuV3Q3SXpORlpjUVJDWTRPVUFza1NiZUg4bThfRGJLWnhMUEZUaXZHYmhMZnRoWlVsYkNzNG9OeUVvTlBTbFRXYUlScXg1Mzc2V3k3LVQ4OF9pMHg2MU1lbkF0aWZDQzNULTVOUzdhMkM2eUJSZw?oc=5",
+      "source": "NJ.com",
+      "feed": "Google News",
+      "published": "2026-12-13T14:00:00+00:00",
+      "category": "开工建设",
+      "region": "国际 / 未识别",
+      "sector": "城市更新",
+      "image": "https://www.nj.com/resizer/v2/R2LOVHJDGNCRJM6IU2PCOHM7KY.png?auth=d9d85e89a161cf8e580957832bb86b38c04d318a4195186bbabc1156b3f4d9b2&width=1280&smart=true",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
+    },
+    {
+      "id": "82ca8c5d96fbe930",
+      "title": "Stahl Advances New ADM High School Construction in Iowa",
+      "summary": "Stahl Advances New ADM High School Construction in Iowa cedarnews.net",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaXdxNkdVdXVCNThvaVhhQWxKT3FhMGEyampNejh6cG41T1hMNmM3WWJJUUZ3RFc2ajhRTWtHNlpQNFNzVEZUc0VabkdFRWxDQS12c0xhWjkxb2F3N010TWgyZ3BENGN2aE9fUFRITnhKMEc5dmo1Rmk2Z3UwWF9rM3pIX244VkxVajZJYlhHcGlodw?oc=5",
+      "source": "cedarnews.net",
+      "feed": "Google News",
+      "published": "2026-12-13T13:15:41+00:00",
+      "category": "行业动态",
+      "region": "爱荷华",
+      "sector": "教育",
+      "image": "https://cedarnews.net/wp-content/uploads/2026/12/stahl-advances-adm.webp",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
+    },
+    {
+      "id": "352f6793684d6c5d",
+      "title": "Historic details take centre stage in school renovation",
+      "summary": "Historic details take centre stage in school renovation The Construction Specifier",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMW9Ya0NsekFwTmVZd19jT20tOWZHNkh5LTRoZjlhemFoNzBQVWQ2MDBzeFRxLTVJNVVqeFBNNWY5ZDVEOUpRZUJxQlpSRXlWTDF6dTBGUWlmZ0gzQXljNnZyeXRwNXE5bmk3WUIybHdSQm9NdkRoY3E2bENYVFRLZEVVOUhjYzh4UWRVajBiY0Ric25lWU10TVFn?oc=5",
+      "source": "The Construction Specifier",
+      "feed": "Google News",
+      "published": "2026-12-13T12:40:58+00:00",
+      "category": "行业动态",
+      "region": "国际 / 未识别",
+      "sector": "教育",
+      "image": "https://www.constructionspecifier.com/wp-content/uploads/2026/12/School-renovation.jpg",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
+    },
+    {
+      "id": "32c8a2406f37d71a",
+      "title": "Recreational Center with Affordable Housing Breaks Ground at 21-12 30th Road in Astoria, Queens",
+      "summary": "Recreational Center with Affordable Housing Breaks Ground at 21-12 30th Road in Astoria, Queens New York YIMBY",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMUJmU25La2FvVTZ1N1Nhb29MQ1VodWVSRlU5dkxsSDFQUVNhVlY4aVFjN0x5aFI1a1hYU1JUSV9TeWpNdlluaDUyaG5uN2o0NkNhV0FDR05sRmtYQ21Zc19GTEhhSWk4M2xFeWpRalM4azJ6aFE2V3NZTlZZTFJZVEVTc0xPeWZZWnExRzVMNk5oN3NrTXdkRkhja0wxWFNjLV9DUmd3V0JIM1RVcm5hbXdzNFkyX1VXako0TXY3QTdTX0ZUSXBjZDRFWF8?oc=5",
+      "source": "New York YIMBY",
+      "feed": "Google News",
+      "published": "2026-12-13T12:30:19+00:00",
+      "category": "开工建设",
+      "region": "美国其他",
+      "sector": "住宅",
+      "image": "https://newyorkyimby.com/wp-content/uploads/2026/11/boys-girls-club-astoria-queens-planetarium.webp",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
+    },
+    {
+      "id": "73004e6a5480a9a3",
+      "title": "Spotlight On Saudi Arabia: Building A National Fintech Ecosystem By Design",
+      "summary": "Spotlight On Saudi Arabia: Building A National Fintech Ecosystem By Design jawlah.co",
+      "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE5ienVSVkkxYWp5VXlPb2VOOHJma09oVTRsenB4dDZSWFE1VFZWX1hTbV84dHlYbkRfenlvdDJFQQ?oc=5",
+      "source": "jawlah.co",
+      "feed": "Google News",
+      "published": "2026-12-13T11:40:20+00:00",
+      "category": "设计发布",
+      "region": "国际 / 未识别",
+      "sector": "综合项目",
+      "image": "https://jawlah.co/wp-content/uploads/2026/12/C-Brooke-photo.jpg-1.jpeg",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
+    },
+    {
+      "id": "7b71a83f6709750f",
+      "title": "Guwahati Airport Terminal 2 wins 2026 Prix Versailles award for blending Assam’s culture with modern design",
+      "summary": "Guwahati Airport Terminal 2 wins 2026 Prix Versailles award for blending Assam’s culture with modern design News9live",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOGdudTdWTFprSjJJc2Z1aHVvQWx1aEZkVmVMY1h1bG56d0F2cEVkRzNEMUt2Zm13QXprSThTbWwyMzdkdUV4ZlNDNk1icUhnZ1FwSDZIbERGNjdwa09USndZZG5lZGZyOG9teFBDMHNqbkZWZ216WldmSlBoaHJmbFB4M1RWZV9WNFI0Ylk1NDNpcy04ZVZ1eGdBTTY3UVhzZi1uU3VQR2FZNjVSNTY2OFk2TFdZUdIBuwFBVV95cUxPMlZDV0JLUTdXOUhxOVBqbXlNMDhyVHBFMjBJbDJnd3hmbHd4aGlRQTA5NExtUGo1TlU4MjRVZ0p1Z2J0cy1rSzdNeFkxUW1heEgzZTljQmFPVE9sSmNxSldFcnJqWTRHVENwNXJRdDZtVE8zZDdXeERyT3FSTjcwZkR3VFhKNElNakg0T1hvX2VEeXFpa0tyZ0dTZHNPQkRZYUVZb1hqR0tfcll5VldXZ1Z1QWhSQktOSFVR?oc=5",
+      "source": "News9live",
+      "feed": "Google News",
+      "published": "2026-12-13T10:45:54+00:00",
+      "category": "设计发布",
+      "region": "国际 / 未识别",
+      "sector": "交通基础设施",
+      "image": "https://images.news9live.com/wp-content/uploads/2026/12/Guwahati-Airport-2026-Prix-Versailles-award.jpg",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
+    },
+    {
+      "id": "dc693d9d52d19b3c",
+      "title": "Scottish 19th century church on sale for £45,000 in 'rare' renovation opportunity",
+      "summary": "Scottish 19th century church on sale for £45,000 in 'rare' renovation opportunity Daily Record",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWHczQ2pDdEsyMU5tZnFwMG1iUHpaRmhFbDdGb2ZGeU9ERFBZeG9mdFgwRUJuVDRUNXFSZFJiZy02Z0VKQzRnUDVsWGctc3J1NHdlUkFDTWVMUERPM2pzNFUzeWlGeTdYLWVQeHpmZ0NiYnVhWDRITzg5Ulo5Mm9OUDY3ZUZTa3V1RFg1U2xWTmQyQU93X0ZnONIBkwFBVV95cUxNNm1sWjJPTjlVUWZfVWpMUUFMRXZGaElhbkppWlBXTEVhNHZlaExKakZGXzZ2VlRZWFRwbTRab1J1QjZXWjFMVDZsRjY5RHdEMk1tbU5XQTVMMmNTNFIzUk8xTFRYXzVFbkMtLVRKSENGeGI4ZGFuNWpuZzZDekZmNDZubGMzMUJ5cGpVSVVja2ViOEE?oc=5",
+      "source": "Daily Record",
+      "feed": "Google News",
+      "published": "2026-12-13T10:31:00+00:00",
+      "category": "行业动态",
+      "region": "国际 / 未识别",
+      "sector": "综合项目",
+      "image": "https://i2-prod.dailyrecord.co.uk/article37967560.ece/ALTERNATES/s1200d/0_church-1.jpg",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
+    },
+    {
+      "id": "4a7c65c95f9c044b",
+      "title": "Saudi Arabia Opens a New Building Permit Route for Projects of 20 Homes or More",
+      "summary": "Saudi Arabia Opens a New Building Permit Route for Projects of 20 Homes or More houseofsaud.com",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBnS1EwVGRBb191UmNJZ2xvZDl1d0xEbkRBVXFGLXJyenBHc0JLUXBzRzloS1ZGelJYRTgydk5nN01hWkF6NmFNYjRRSS1ORWlsajEyWHBDaVJKVmR1Y2xYREkwS0FjTDFDUHBVR1Q2cUI1cTE5R195WQ?oc=5",
+      "source": "houseofsaud.com",
+      "feed": "Google News",
+      "published": "2026-12-13T10:25:00+00:00",
+      "category": "审批落地",
+      "region": "国际 / 未识别",
+      "sector": "住宅",
+      "image": "https://houseofsaud.com/wp-content/uploads/2026/12/saudi-arabia-etmam-building-permits-20-homes-illustration.jpg",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
+    },
+    {
+      "id": "bfee373ad015e7f9",
+      "title": "Construction update: EverBank Stadium roof structure advances",
+      "summary": "Construction update: EverBank Stadium roof structure advances The Florida Times-Union",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORFhWSlk1eGdzZTRzTUREdXhkcFdEcEhtNEhBSUxCRkRzS2ZHeEd2c3laUnNLMExiaFBxb1lLR0N3UHpOZlVKTnR4ZmotbGJLMlBRby1CcWpLQm1lY3o5OHQ1VG1raTZKWnptZmZNY2ZmM3o4d044N3puQ3o1WUdtWFpDbUtoczkteWRwTzZNbkF5UHFaNGR3enVpTEJKa2I0eVh2ZnFMLWYzT0RsdEpNcWxJWk4xNUMtelRuQzVqNXJLbjdNZFFLZTBzT1B5M2ZJSkdYeQ?oc=5",
+      "source": "The Florida Times-Union",
+      "feed": "Google News",
+      "published": "2026-12-13T10:06:06+00:00",
+      "category": "行业动态",
+      "region": "美国其他",
+      "sector": "体育",
+      "image": "",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
+    },
+    {
+      "id": "b550309ae2636f71",
+      "title": "Sunset Apartment / Atelier d'Architecture Gardera-Pastre",
+      "summary": "Located at the foot of the cliffs overlooking Biarritz's Côte des Basques, Sunset is the renovation of a 57-square-metre apartment within a building dating back to the early 1970s. Originally designed to accommodate both private r",
+      "url": "https://www.archdaily.com/1189715/sunset-apartment-atelier-darchitecture-gardera-pastre",
+      "source": "ArchDaily",
+      "feed": "ArchDaily",
+      "published": "2026-12-13T10:00:00+00:00",
+      "category": "行业动态",
+      "region": "国际 / 未识别",
+      "sector": "住宅",
+      "image": "https://images.adsttc.com/media/images/6b11/914e/1c13/4b00/01b8/776f/newsletter/_MG_0410-HD__emmymartens.jpg?1796313491"
+    },
+    {
+      "id": "586535ce3b683193",
+      "title": "Arkansas School for Mathematics, Sciences and the Arts breaks ground on $4.25 million recreation project",
+      "summary": "Arkansas School for Mathematics, Sciences and the Arts breaks ground on $4.25 million recreation project The Arkansas Democrat-Gazette",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQS1FQMTYtMEdCMzdqcE5qWTZ4ZDZvQXNNSTVXdENWZjRDVDVhOFBiSGJ6ZnhMOXNod185bUNRUUJoenVUeFhIU1UzUkZDUzdWYnA5S2hnRlZ2ZDhtOC10VFpXRUpOdnlEMkJnbVF5MllyNkpTRjZFdEhIWGJ4b2x0UTZPMU82TGRoWmRZZjhIWHQ?oc=5",
+      "source": "The Arkansas Democrat-Gazette",
+      "feed": "Google News",
+      "published": "2026-12-13T05:10:00+00:00",
+      "category": "开工建设",
+      "region": "国际 / 未识别",
+      "sector": "教育",
+      "image": "https://wehco.media.clients.ellingtoncms.com/img/photos/2026/12/13/ASMSA_crop_t1200.jpg?57a0c2296240c280e9492005c3cad63e7cbe80f4",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
+    },
     {
       "id": "cd47177994d75986",
       "title": "5 art installations unveiled at new Des Moines airport terminal",
@@ -26,7 +455,7 @@ window.ARCH_RADAR_DATA = {
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNN0lBRmhoQm44T2FldmVGeUVsREw0ZUFHdHpMZ3Y4ZGlUWHl5bFRCYkFhNWN3c2NxekFFdjd0TmN6Z1E5cXNBdTcyMWR6eWprbDBWSVA0TlZ2VVJqU3loR2RCSWE0V3BHN3lrQTJ1blZHNVg2NGR0VXY1WFAyQU5ZaGlZbWY3SjhSZ1NXTm9BLW5GMnV0ekM5RlhjcGpnSjgxaXotU3FZaGxOdUMyRnc?oc=5",
       "source": "Lehigh Valley Press",
       "feed": "Google News",
-      "published": "2026-12-13T04:30:00+00:00",
+      "published": "2026-12-13T04:35:45+00:00",
       "category": "开工建设",
       "region": "国际 / 未识别",
       "sector": "医疗",
@@ -68,7 +497,7 @@ window.ARCH_RADAR_DATA = {
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQM0daM3JxZkd0WXlqMnpIalN1NXFZZElieExzX3FneXBKYmszV2dVUGlnZFRqZmtzenlWM2JNNmc3U0VJUVlERm9RejhnQ1YtMTBWXzRZbzFsNUoxZEJWUFhOMkJQWUJRN2FDaHR6NDM1N1ZnSHJLd045QUdkcnRvZENoc005WWtWV0JfMEZFZW1OTTlWck1uQjZ0SzFaWE5ZWjFBSWlFdzhXV2tuQzJfZDAxcDh6Q3BoM2dtVFVhaEZMU0FmdFJ1N3ZLTE9YcXhyMEhuMjZucUhyZnRTOXgydQ?oc=5",
       "source": "Treasure Coast News",
       "feed": "Google News",
-      "published": "2026-12-13T01:29:00+00:00",
+      "published": "2026-12-13T01:30:09+00:00",
       "category": "开工建设",
       "region": "美国其他",
       "sector": "体育",
@@ -170,20 +599,6 @@ window.ARCH_RADAR_DATA = {
       "region": "国际 / 未识别",
       "sector": "综合项目",
       "image": "https://i.guim.co.uk/img/media/77f37467102881288856a80b0eb65f75b267f5fb/165_0_2651_2121/master/2651.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=ce006fcbc7f939f5d41e7597c39cc372",
-      "image_checked_at": "2026-12-13T05:37:32+00:00"
-    },
-    {
-      "id": "7795626f0ff0a59a",
-      "title": "$15M Santa Barbara Family Village Sets Dec. 14 Groundbreaking",
-      "summary": "$15M Santa Barbara Family Village Sets Dec. 14 Groundbreaking edhat",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRmNPUjBaUVVNcHlxUERKU0pSampzTk1NZXlHNDRmZ09LTm5GY1ZFV29OZlBQdDhseXpKd0VLWkxVUGJuZ2s3eEFfTFRxUTJsQVd4ekJpa01jbWw2bEdNbDlZUG9TR2RMamdYeUhwajUyNm5lMmxXVnJGeTJKejQ4cXNTTmo?oc=5",
-      "source": "edhat",
-      "feed": "Google News",
-      "published": "2026-12-12T19:51:33+00:00",
-      "category": "开工建设",
-      "region": "国际 / 未识别",
-      "sector": "综合项目",
-      "image": "",
       "image_checked_at": "2026-12-13T05:37:32+00:00"
     },
     {
@@ -547,6 +962,20 @@ window.ARCH_RADAR_DATA = {
       "image": "https://images.adsttc.com/media/images/6b10/261b/85f0/4701/8a3d/c228/newsletter/from-moscows-plans-to-fosters-renderings-a-century-of-outsourced-kazakh-identity_13.jpg?1796220496"
     },
     {
+      "id": "994cef64520b39d5",
+      "title": "Construction Begins on Detroit City FC’s AlumniFi Field",
+      "summary": "Construction Begins on Detroit City FC’s AlumniFi Field TicketNews",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUEM2MEY2aHpRWXZXQVpSVGdidFc5eDhtNkJsNjdGR3JPR1R5c05KV3NjakcwZjI4TExRYlJWOWRRWWF6SnVmTTVaOWZYclVxcjZxZmFrRjRmQzZWQ1EzbmpBNndFNzRBRVFFdGtKdXZwYlNGUjRQYlNHaFlKTHdabm9CamE1eFdsOE9SMi1OQ0c5Q1p5?oc=5",
+      "source": "TicketNews",
+      "feed": "Google News",
+      "published": "2026-12-12T07:00:30+00:00",
+      "category": "开工建设",
+      "region": "美国中西部",
+      "sector": "综合项目",
+      "image": "https://www.ticketnews.com/wp-content/uploads/2026/07/Detroit-City-FCs-AlumniFi-Field.webp",
+      "image_checked_at": "2026-12-03T16:35:58+00:00"
+    },
+    {
       "id": "78f0b0d3ab148e97",
       "title": "Sole DXB 2027: The Architecture Behind Dubai's Street-Culture Festival",
       "summary": "Sole DXB 2027: The Architecture Behind Dubai's Street-Culture Festival AD Middle East",
@@ -631,9 +1060,9 @@ window.ARCH_RADAR_DATA = {
     {
       "id": "75c964c40d3f2b0b",
       "title": "New development, Amazon facility; see the top stories in Conroe, Montgomery",
-      "summary": "New development, Amazon facility; see the top stories in Conroe, Montgomery Community Impact",
+      "summary": "New development, Amazon facility; see the top stories in Conroe, Montgomery Community Impact Newspaper",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZXZhUF9taUJhd3RoeEdsa2RkU3diSEVNNjhIX3hnbEZsX1NMLU4xMWRwU1k0NXIzVjQ0S2RaM3JsQWItVTltU1hUOEZOV1hPQW5KVVZBcnN1OUU1SHdqS3NfbldrYUwtRDM0TE9KbnpnTDMzMEdlUUtiZVhGWDlDQ1JvWGdqUGJOeDB5UWhTdHRCZGdyd3p1R01meGJjN2loVnZFeWxEOVFlVXRUTmlrY3JPTXA1RldvcGllWUZpaUxrSXVwS0ZEb2pR?oc=5",
-      "source": "Community Impact",
+      "source": "Community Impact Newspaper",
       "feed": "Google News",
       "published": "2026-12-12T05:00:00+00:00",
       "category": "行业动态",
@@ -753,6 +1182,20 @@ window.ARCH_RADAR_DATA = {
       "sector": "综合项目",
       "image": "https://images.highwise.com/stories/554685-1797039985236.jpg",
       "image_checked_at": "2026-12-12T07:04:43+00:00"
+    },
+    {
+      "id": "90266bfd1116abce",
+      "title": "County prepares for new building fees",
+      "summary": "County prepares for new building fees News-Topic",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZEVyX3lkNEtMOFc5WEFVRHlqeGRieVFIT2hpTlM3VzhQb2hvVHhUSGx5Z2tZdkhsOWpkcUVkdVd3VVI4NC1tdV9LdW1TMTJBSEVuU0RTWnRwYVRxcV9TVGw1elg2VElieUo5ZEZ5TXM4QUFocHlPb1dJU1RuY2dLemJwTlM4bzJTcmR1NmJWVk5QUDVCcVdxWkVUSWxjQ21ySEhCYm5YZmJ2azA0bXRrWVJTSUdEcHliMTdrM21CZTFKQU9J?oc=5",
+      "source": "News-Topic",
+      "feed": "Google News",
+      "published": "2026-12-12T01:34:00+00:00",
+      "category": "行业动态",
+      "region": "国际 / 未识别",
+      "sector": "综合项目",
+      "image": "https://bloximages.newyork1.vip.townnews.com/newstopicnews.com/content/tncms/assets/v3/editorial/f/2a/f2ad1ae9-a75f-599a-a9c0-8240cc92449b/6b1de13e07f73.image.jpg?crop=733%2C386%2C0%2C180",
+      "image_checked_at": "2026-12-13T05:37:32+00:00"
     },
     {
       "id": "25335e3cdb3e4dc3",
@@ -1174,20 +1617,6 @@ window.ARCH_RADAR_DATA = {
       "image_checked_at": "2026-12-12T07:04:43+00:00"
     },
     {
-      "id": "994cef64520b39d5",
-      "title": "Construction Begins on Detroit City FC’s AlumniFi Field",
-      "summary": "Construction Begins on Detroit City FC’s AlumniFi Field TicketNews",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUEM2MEY2aHpRWXZXQVpSVGdidFc5eDhtNkJsNjdGR3JPR1R5c05KV3NjakcwZjI4TExRYlJWOWRRWWF6SnVmTTVaOWZYclVxcjZxZmFrRjRmQzZWQ1EzbmpBNndFNzRBRVFFdGtKdXZwYlNGUjRQYlNHaFlKTHdabm9CamE1eFdsOE9SMi1OQ0c5Q1p5?oc=5",
-      "source": "TicketNews",
-      "feed": "Google News",
-      "published": "2026-12-11T20:18:01+00:00",
-      "category": "开工建设",
-      "region": "美国中西部",
-      "sector": "综合项目",
-      "image": "https://www.ticketnews.com/wp-content/uploads/2026/07/Detroit-City-FCs-AlumniFi-Field.webp",
-      "image_checked_at": "2026-12-03T16:35:58+00:00"
-    },
-    {
       "id": "1bfc659ad9f7bf57",
       "title": "Developer Seeks Zoning Approval for 20-Unit Apartment Building on W. Warren Blvd. in Chicago",
       "summary": "Developer Seeks Zoning Approval for 20-Unit Apartment Building on W. Warren Blvd. in Chicago Wisevoter",
@@ -1244,18 +1673,32 @@ window.ARCH_RADAR_DATA = {
       "image_checked_at": "2026-12-12T07:04:43+00:00"
     },
     {
-      "id": "f1171ceb0edb1c53",
+      "id": "09b882d4426fefde",
       "title": "Taking the plunge: Oregon Community Splash Pad groundbreaking is Dec. 17",
-      "summary": "Taking the plunge: Oregon Community Splash Pad groundbreaking is Dec. 17 fitchburgstar.com",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZWFtWU9PWjRhOHRLV2d6bTZyelpWLXIwc21jbWhIYjBDZjFBNEx3VzhhbkFCT3FoZThPZXJjZG0xc3R1cjJjZmNhcmJCQnBndTNMVkNmeEhmV2RqMTdRTHBzRUJaRjZOeWVPWDdudXRLMG01ZmZrWEZXNE0wZm9pdU1NZU9fUGUzYVpWc1M4WmZyX19Ld280YTVXX1oxSlFma0c0RlRVTHVIT3BaUGF1dzJsSDAzTXdPOWVzWTB0bTJVQmxMdlUzMFpBREpPY29PaGk1aGJ1TQ?oc=5",
-      "source": "fitchburgstar.com",
+      "summary": "Taking the plunge: Oregon Community Splash Pad groundbreaking is Dec. 17 Oregon Observer",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbnlvMlg4RWg1d08tYmEyOTZjMzlzVTQ5TzlKMXpEOXgwQTE5SGIwNk9jTC1KREowU2JodVJzQ0xoaEVJWE9zblRXTDhreFdMaEdWS0kzTTVGNDJiSmV0VXpWUTRSeXNKQllmcG5OaFRHQVA2djdEQWk2aTJCMXRpcXM4Zmx2YXNLWEhxR3hwcXg3YnpYUGNUYnN5bGI4Vm5PeU5pNlFDT3NHVHFQTTAzaWdkUmhsZUVMUEVBc0pjOERKYV9JSjRtZVBMZUFnUVlJakZ6eTFuOGs?oc=5",
+      "source": "Oregon Observer",
       "feed": "Google News",
-      "published": "2026-12-11T19:36:00+00:00",
+      "published": "2026-12-11T19:38:00+00:00",
       "category": "开工建设",
       "region": "美国其他",
       "sector": "综合项目",
-      "image": "https://bloximages.newyork1.vip.townnews.com/fitchburgstar.com/content/tncms/assets/v3/editorial/3/2a/32ab6626-28a2-4f72-9ffc-49b71e41f6a4/6b1c5114c99c2.image.png?crop=764%2C401%2C16%2C0",
-      "image_checked_at": "2026-12-12T07:04:43+00:00"
+      "image": "https://bloximages.newyork1.vip.townnews.com/oregonobserver.com/content/tncms/assets/v3/editorial/9/69/96908c6a-693d-4ed4-b46f-41f805efa817/6b1c517e8ca00.image.png?crop=764%2C401%2C16%2C0",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
+    },
+    {
+      "id": "ef42a1d3d3bc1805",
+      "title": "Michigan State approves $500 million in upgrades to Spartan Stadium",
+      "summary": "Michigan State approves $500 million in upgrades to Spartan Stadium MLive.com",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUVFneXd3bnc3UU0xS2FUa0VSTFZQSXhMQUhaT1hzQmlIWXlFVGRBUDJXTG50RjVGZHU2Z3cycElPNUtnVUpVdzJjeWhMVUtXcTZLRWstRzduT2lXUkxnTjRqSVdfMkRDcjNvYXRWelZmbU5GMTNuS3lfWks5aWpad0Q5ZVdjUG92M0pJU3VWQUhqLXRFam1kQ0RWaEIwa2hKTWJSZjZacENueHBaS3V2b21kdlZSbjAweFFz?oc=5",
+      "source": "MLive.com",
+      "feed": "Google News",
+      "published": "2026-12-11T19:32:00+00:00",
+      "category": "行业动态",
+      "region": "美国中西部",
+      "sector": "体育",
+      "image": "https://www.mlive.com/resizer/v2/AUJGEJMOEZFZ7CCTDQ5DRLTZFA.jpg?auth=84c5428bfaea43faeef9f5ca24f0dbc58c2a9aec4e15d5d6877b970bc5482434&width=1280&smart=true",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "fcb746b423ab2862",
@@ -1368,6 +1811,20 @@ window.ARCH_RADAR_DATA = {
       "sector": "综合项目",
       "image": "https://img.bdcnetwork.com/files/base/ebm/bdcnetwork/image/2026/12/6b1c49554891248c7804472c-dreamstime_m_491011049.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630",
       "image_checked_at": "2026-12-12T07:04:43+00:00"
+    },
+    {
+      "id": "5e7fac1ad8e3ffe1",
+      "title": "Signature suburban Cincinnati mixed-use project wins key approval, but 'going to need some support'",
+      "summary": "Signature suburban Cincinnati mixed-use project wins key approval, but 'going to need some support' The Business Journals",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcUNhWTFoZWdkWWpfMWJ4MjlzMzh5MW1PSzJQVGQycFVlaFRscW9nV2NMNUZGamVRS0lYTDNfM0h1SWFTcUwxQ0R2c09DMU1QNmV4cjVNdThUZjlrV1lfd2lISHVzV055Q2JVbmw5OHVMeWxucWV3VEdIbDlpaFRZVjR1VXFxSE9YUUdtZU5UNndtbWluZ3lDZVFKOUw3TFgwTDNOTmp2NVQxRHJfY1E?oc=5",
+      "source": "The Business Journals",
+      "feed": "Google News",
+      "published": "2026-12-11T18:50:00+00:00",
+      "category": "审批落地",
+      "region": "国际 / 未识别",
+      "sector": "城市更新",
+      "image": "",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "dcc3763f93d48003",
@@ -1486,8 +1943,8 @@ window.ARCH_RADAR_DATA = {
       "title": "McGough Construction Chosen for $500M South Dakota Hospital",
       "summary": "Construction of the 168-bed Black Hills Medical Center campus is slated to start in 2027 and complete in 2030.",
       "url": "https://www.enr.com/articles/64526-mcgough-construction-chosen-for-500m-south-dakota-hospital",
-      "source": "Engineering News-Record",
-      "feed": "Engineering News-Record",
+      "source": "ENR · Midwest",
+      "feed": "ENR · Midwest",
       "published": "2026-12-11T17:50:00+00:00",
       "category": "行业动态",
       "region": "美国中西部",
@@ -1746,6 +2203,20 @@ window.ARCH_RADAR_DATA = {
       "image_checked_at": "2026-12-12T07:04:43+00:00"
     },
     {
+      "id": "b44b542e9185ddee",
+      "title": "Union threat puts new WA hospital construction in jeopardy",
+      "summary": "Union threat puts new WA hospital construction in jeopardy The West Australian",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQSGJCLVlqV0lEdDZEdnhTUlpqZVM0N2pWNTBIMDUtN2dKMzdDZ3JyZXJJZmJET015YWdkMnlnRm84RGl3ZmRhNGZvSmNNc2FHUkJZOUkxOWJodVBTRnZqSEpQWHdUckt4M1FZRU4wSUdYUTk0WE5fY2l4RHNySFRpNy1aX3d6YUhWVGo5QndMRkcxekplcHBwYW1nM1dlUTZ1cjJ5WUJycGRKTlF3bTQtS0dlLTYtOWJ0dlJkcW5qcVlyTURjc1JqOUwxQTA4VnJ4R2k4QzhucHZyWWpMdEF3TjdWdjQ2dWNkMmtaUFV6RGNlWVpscGpj?oc=5",
+      "source": "The West Australian",
+      "feed": "Google News",
+      "published": "2026-12-11T16:01:00+00:00",
+      "category": "行业动态",
+      "region": "国际 / 未识别",
+      "sector": "医疗",
+      "image": "https://images.thewest.com.au/publication/C-23286863/289dbfbbe30f5243e4dd23e7b249df2e2e732710-16x9-x588y80w2885h1623.jpg?imwidth=1200",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
+    },
+    {
       "id": "ddb4ea7005735ea3",
       "title": "Ford opens $2.1M community center in West Tennessee",
       "summary": "Ford opens $2.1M community center in West Tennessee The Business Journals",
@@ -1814,6 +2285,20 @@ window.ARCH_RADAR_DATA = {
       "sector": "商业办公",
       "image": "",
       "image_checked_at": "2026-12-12T07:04:43+00:00"
+    },
+    {
+      "id": "02790212d055ea68",
+      "title": "Regional Economic Conditions: Construction",
+      "summary": "Regional Economic Conditions: Construction Federal Reserve Bank of Minneapolis",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOU3lmeHRKREFDWVFqMF9oMGRGVUR6MlFpbk93a1JUdjFmNWFYeDdUWWRVV210WUtBaGd6bU1jczh0dGFudUV3Z1hjcWZmc1Z6aVNYR3h4YTQwMDdMbm5TVjhxNjhqMnJXZXl1d1VscDdxTVF5RmdjM3FRNFNxV0Q4VHdVcDJkaENXSnJQTFNacmwwc2FTMnVaNg?oc=5",
+      "source": "Federal Reserve Bank of Minneapolis",
+      "feed": "Google News",
+      "published": "2026-12-11T15:00:00+00:00",
+      "category": "行业动态",
+      "region": "美国中西部",
+      "sector": "综合项目",
+      "image": "https://www.minneapolisfed.org/-/media/assets/events/2026/regional-economic-conditions-construction-december/regional-economic-conditions-construction-key.jpg?rev=20de3e1e2bdf4d92b357e209a874c135",
+      "image_checked_at": "2026-12-11T07:08:45+00:00"
     },
     {
       "id": "57865c51b16cbf32",
@@ -2054,18 +2539,18 @@ window.ARCH_RADAR_DATA = {
       "image_checked_at": "2026-12-12T07:04:43+00:00"
     },
     {
-      "id": "02790212d055ea68",
-      "title": "Regional Economic Conditions: Construction",
-      "summary": "Regional Economic Conditions: Construction Federal Reserve Bank of Minneapolis",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOU3lmeHRKREFDWVFqMF9oMGRGVUR6MlFpbk93a1JUdjFmNWFYeDdUWWRVV210WUtBaGd6bU1jczh0dGFudUV3Z1hjcWZmc1Z6aVNYR3h4YTQwMDdMbm5TVjhxNjhqMnJXZXl1d1VscDdxTVF5RmdjM3FRNFNxV0Q4VHdVcDJkaENXSnJQTFNacmwwc2FTMnVaNg?oc=5",
-      "source": "Federal Reserve Bank of Minneapolis",
+      "id": "216b8351a265b3ed",
+      "title": "GMTF begins construction of Western North’s first oxygen plant at Sefwi Wiawso Hospital",
+      "summary": "GMTF begins construction of Western North’s first oxygen plant at Sefwi Wiawso Hospital CitiNewsroom.com",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWFNmSndhSEloWjZGcEo5UUVYQXFSR1J2ZXZWVXlwTGlmdlNRZUd4TDM1WHNLQXY1NVdfYVZpbldwLXlGOWVqMXJVOGdlanpORFUyYWJNRlpDWHNrTHZFRWtVclc4NDM2VDRhanVZRnBObHJXTzhrZm8xLUtaUE9DS3prMDBHMDl3a1lCWExvT081ZGI0T1NjNUo4RVlzbGRYLXdUUVJnTnpaR0VWSllMZUoybzNrX1RiaDFPaVhVT1Y1dw?oc=5",
+      "source": "CitiNewsroom.com",
       "feed": "Google News",
-      "published": "2026-12-11T13:49:50+00:00",
-      "category": "行业动态",
-      "region": "美国中西部",
-      "sector": "综合项目",
-      "image": "https://www.minneapolisfed.org/-/media/assets/events/2026/regional-economic-conditions-construction-december/regional-economic-conditions-construction-key.jpg?rev=20de3e1e2bdf4d92b357e209a874c135",
-      "image_checked_at": "2026-12-11T07:08:45+00:00"
+      "published": "2026-12-11T13:44:20+00:00",
+      "category": "开工建设",
+      "region": "国际 / 未识别",
+      "sector": "医疗",
+      "image": "https://www.citinewsroom.com/wp-content/uploads/2026/12/sefwi-2-1024x683.jpg",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "fe171fcc3181d9f8",
@@ -2310,6 +2795,20 @@ window.ARCH_RADAR_DATA = {
       "image_checked_at": "2026-12-12T07:04:43+00:00"
     },
     {
+      "id": "e0ea88a46391a3cd",
+      "title": "GMTF breaks ground for new medical oxygen plant at Komfo Anokye Teaching Hospital",
+      "summary": "GMTF breaks ground for new medical oxygen plant at Komfo Anokye Teaching Hospital Graphic Online",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdDRXcjhwRnhMaFBKeTd6YkN4T1NEcjd1elpHVXNpUnFoUE9XLUh1dXRiajNaYTE4Z2swQlgzX2FIYUZlRWlnSTlDSWxvSURGektwRm5WNDY3YkFzQ2xoV0M3bHd5WVZXemY1NnhnUjVCVnVUZ3lpNTJhNEZfdk1UaTJNNDBoTk90TzBDekNmZ0VIa1NXYUozZTM5VlZTbElCc2hjVEIyVTFPUEthMlRFNGQxcXVrNFJidWdNeU5rOWRKandPMmxTZV9QSQ?oc=5",
+      "source": "Graphic Online",
+      "feed": "Google News",
+      "published": "2026-12-11T12:45:41+00:00",
+      "category": "开工建设",
+      "region": "国际 / 未识别",
+      "sector": "医疗",
+      "image": "https://www.graphic.com.gh/images/2026/Dec/02/WhatsApp%20Image%202026-12-11%20at%2012.35.35.jpeg",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
+    },
+    {
       "id": "889d0df1e548a149",
       "title": "Construction Begins on International Swimming Hall of Fame at $220 Million Water District Fort Lauderdale",
       "summary": "Construction Begins on International Swimming Hall of Fame at $220 Million Water District Fort Lauderdale Florida YIMBY",
@@ -2336,6 +2835,20 @@ window.ARCH_RADAR_DATA = {
       "sector": "住宅",
       "image": "https://gray-wvue-prod.gtv-cdn.com/resizer/v2/https%3A%2F%2Fdo0bihdskp9dy.cloudfront.net%2F12-11-2026%2Ft_97886be7222c4c03bce9a642a2247339_name_file_1280x720_2000_v3_1_.jpg?auth=ea65ff493dbbe0f0c9b085af94ea9a9d262e9ad2d663f0dc23dd4b45989fd226&width=1200&height=600&smart=true",
       "image_checked_at": "2026-12-11T07:08:45+00:00"
+    },
+    {
+      "id": "a771fc2555887078",
+      "title": "Palm Beach author James Patterson gives $50M to Manhattan University",
+      "summary": "Palm Beach author James Patterson gives $50M to Manhattan University Palm Beach Daily News",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZHVlbWtNbnBUZjdxQkU5azV5Y3RGZDlzdk53bG81QS1IRGdoUzhIeVVqTnlwZ0RVZjdvV08tdWNVZVFQdFRKOEt4WlhuenlBa0JTLTdOWU5pY2UzTU9maUJlUkNjRG5yaXprY1BtZE03MEJLQjk1bHU1WjhHVDdINU83am1MTk43N3hHbVB6RnU2ckpGelprejBUTnNTM0xKRlJYb0Q3SDJtekNXdlBULW5wYW04VjBJVkpBQWM3X25hUVBWRS1USnN3b2NucjFJUUFpRFoxUV92cWRJaEFGbmlIM0VGWHM?oc=5",
+      "source": "Palm Beach Daily News",
+      "feed": "Google News",
+      "published": "2026-12-11T12:15:00+00:00",
+      "category": "行业动态",
+      "region": "国际 / 未识别",
+      "sector": "教育",
+      "image": "",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "5724e85d439bec1c",
@@ -2379,18 +2892,18 @@ window.ARCH_RADAR_DATA = {
       "image": "https://images.adsttc.com/media/images/6b1a/f537/1c13/4b00/01b8/9dbe/newsletter/02_-_Lantern_House_South_Elevation_copy.jpg?1796929104"
     },
     {
-      "id": "65c8473ad1cd0b5c",
+      "id": "5bae38b0043be722",
       "title": "Pop-up gallery opens at train station this weekend",
-      "summary": "Pop-up gallery opens at train station this weekend Westmorland Gazette",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNS1DcEhoUlFqVXAwYTU4c2pBM2hrVWMtSWtiV1lvdXd2bjZtUHpVS1hJYXdVaG9UaVd1UDVSVTdhZWQ1OFlLclU5d3hWYm55cm9Xb3hjcF9ZSjBvWVFXNXVWdzh1Wmxtc2ZJYzZGVURlYlJ5eG00S0J3dUNIS0Q3VURTcERzc1FRY1RfemFhSXZqdDE5OGlPZjZkUkV2ekxweFZEM2dPMA?oc=5",
-      "source": "Westmorland Gazette",
+      "summary": "Pop-up gallery opens at train station this weekend NW Mail",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRDg0UnhYRmk4ak1TX1Q1THgtUXR4QzdEcXNBNFc3TG9ZS0dTaGJGSXp4bXdqM2RKUEo0emtVMzQ2SXdRbFNxdVNQSzd3NjFvSlVLaGtpVm10NlFsSzRKV2JpbWw0SjZLLVNKU0FMcFBoalEtSE0xLXMyQ3MxVmdXTDFoZkpMOUhHM2hnTE0zTmRUMUlG?oc=5",
+      "source": "NW Mail",
       "feed": "Google News",
       "published": "2026-12-11T12:00:00+00:00",
       "category": "项目竣工",
       "region": "国际 / 未识别",
       "sector": "文化公共",
-      "image": "https://www.thewestmorlandgazette.co.uk/resources/images/21830296.jpg?type=og-image&xType=320&yType=0",
-      "image_checked_at": "2026-12-12T07:04:43+00:00"
+      "image": "https://www.nwemail.co.uk/resources/images/21830296.jpg?type=og-image&xType=320&yType=0",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "5d5915742d6f7067",
@@ -2654,6 +3167,48 @@ window.ARCH_RADAR_DATA = {
       "image_checked_at": "2026-12-12T07:04:43+00:00"
     },
     {
+      "id": "4681d9a6b626d841",
+      "title": "Watch Preparing for Rays' new stadium construction - FOX LOCAL Tampa Bay",
+      "summary": "Watch Preparing for Rays' new stadium construction - FOX LOCAL Tampa Bay FOX One",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVmJYNldjdHluX202MkN0QWhpWHRWMFJoVXplaFpDVHAyUDA4TndydGhhQ3NKUDllTWRzMWMxWkxGbXlYdVlTTXRwSVpYeVhsUUt3ZHAwWTV1WE5xTGhhT3VUUHR5S2VaODJnTmxtRERYd1ZXSjlfdjBkWFFpelZzTXhrWG5ONnhPNUJ3Q0cyUEVFTTRQY3Q1YUdIaw?oc=5",
+      "source": "FOX One",
+      "feed": "Google News",
+      "published": "2026-12-11T08:00:00+00:00",
+      "category": "行业动态",
+      "region": "国际 / 未识别",
+      "sector": "体育",
+      "image": "https://static-media.fox.com/fmcv3/prod/fts/4vmph2so3tqxsj9u/piq4dd2jcl1zxju5.jpg",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
+    },
+    {
+      "id": "c70abc33e439303f",
+      "title": "Commercial building ranges from churches to aquatics center",
+      "summary": "Commercial building ranges from churches to aquatics center SCBiz",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9TWXFBZzQ0WmxSUlVIdjFBUkd4bG80Y05peFREUkthd1U0SjV5bTA2XzFyZUkyTmRFdzdNdmhwajByMUtKc282N2tPN2VfbkNRR0hkRUh2WEE0cWNXRDhFcWlXbWZKSDg?oc=5",
+      "source": "SCBiz",
+      "feed": "Google News",
+      "published": "2026-12-11T08:00:00+00:00",
+      "category": "行业动态",
+      "region": "国际 / 未识别",
+      "sector": "商业办公",
+      "image": "",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
+    },
+    {
+      "id": "834a1338eec1e499",
+      "title": "Frank Gehry | Buildings, Architecture, Buildings, Guggenheim Museum Bilbao, Pritzker Pavilion, Style, & Facts",
+      "summary": "Frank Gehry | Buildings, Architecture, Buildings, Guggenheim Museum Bilbao, Pritzker Pavilion, Style, & Facts Britannica",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5rQ2pqckdTWU1EMW5qSmdiazgxUHJPMS10cHlqX0xfWHhOYjBlcUJHM0xYbUQ0ZXF0Qnozb2pmN2ZyaDhjRTVaYnc0cmVxenE0WVU4ZUFJU0dlLWUw?oc=5",
+      "source": "Britannica",
+      "feed": "Google News",
+      "published": "2026-12-11T08:00:00+00:00",
+      "category": "行业动态",
+      "region": "国际 / 未识别",
+      "sector": "文化公共",
+      "image": "",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
+    },
+    {
       "id": "048adc6e695ab3e1",
       "title": "Project Architect in Crystal Lake, IL for DDCA Architects, a Direct Design Ltd. company",
       "summary": "Project Architect in Crystal Lake, IL for DDCA Architects, a Direct Design Ltd. company AIA Career Center",
@@ -2901,19 +3456,6 @@ window.ARCH_RADAR_DATA = {
       "image_checked_at": "2026-12-11T07:08:45+00:00"
     },
     {
-      "id": "69040fe40968315d",
-      "title": "99 Practices, One Archive: Built99 Maps Contemporary Architecture in India",
-      "summary": "Opening with a clear declaration printed onto its first page, the inaugural Built99 hardcover positions itself not as a decorative coffee table book, but as a permanent global archive of contemporary Indian architecture . Featurin",
-      "url": "https://www.archdaily.com/1190044/99-practices-one-archive-built99-maps-contemporary-architecture-in-india",
-      "source": "ArchDaily",
-      "feed": "ArchDaily",
-      "published": "2026-12-11T05:00:00+00:00",
-      "category": "行业动态",
-      "region": "国际 / 未识别",
-      "sector": "综合项目",
-      "image": "https://images.adsttc.com/media/images/6b19/a7c1/205a/8d52/a6f6/f25f/newsletter/99-practices-one-archive-built99-maps-contemporary-architecture-in-india_6.jpg?1796843463"
-    },
-    {
       "id": "640fa8b29cab5633",
       "title": "Schoolgirl's festive drawing wins MP's Christmas competition",
       "summary": "Schoolgirl's festive drawing wins MP's Christmas competition Bucks Free Press",
@@ -2928,20 +3470,6 @@ window.ARCH_RADAR_DATA = {
       "image_checked_at": "2026-12-12T07:04:43+00:00"
     },
     {
-      "id": "54a6f5b38aa8f30f",
-      "title": "County Durham pupils win Ducati design challenge with villain's bike",
-      "summary": "County Durham pupils win Ducati design challenge with villain's bike The Northern Echo",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbnJNcDhmZGdHb3d0SFFfVWtQeEdmRUZhZnBqYkZQYm9lY015MHhSdzNpSWhUX2pTb2RERF9DcjAxdUtqOWJmR0JTTU1aaE9SRVN0RnZqdndZRWtsQi0xc0FqVHpYYVc0MTg3X3B5ZlBXWHF1YTRjd0RRYzBEUmdkd0NweVdqMGxLSjNTSVRsczl6NTQtQk5iWkt6VTlrTmFTWlU3Slp1bHV2dw?oc=5",
-      "source": "The Northern Echo",
-      "feed": "Google News",
-      "published": "2026-12-11T05:00:00+00:00",
-      "category": "设计发布",
-      "region": "国际 / 未识别",
-      "sector": "综合项目",
-      "image": "https://www.thenorthernecho.co.uk/resources/images/21826395.jpg?type=og-image",
-      "image_checked_at": "2026-12-11T07:08:45+00:00"
-    },
-    {
       "id": "b32d663837cc53ef",
       "title": "Colegrave Primary opens new inclusive school building after 15 years",
       "summary": "Colegrave Primary opens new inclusive school building after 15 years London Now",
@@ -2953,6 +3481,33 @@ window.ARCH_RADAR_DATA = {
       "region": "国际 / 未识别",
       "sector": "教育",
       "image": "https://www.london-now.co.uk/resources/images/21827542.jpg?type=og-image",
+      "image_checked_at": "2026-12-11T07:08:45+00:00"
+    },
+    {
+      "id": "69040fe40968315d",
+      "title": "99 Practices, One Archive: Built99 Maps Contemporary Architecture in India",
+      "summary": "Opening with a clear declaration printed onto its first page, the inaugural Built99 hardcover positions itself not as a decorative coffee table book, but as a permanent global archive of contemporary Indian architecture . Featurin",
+      "url": "https://www.archdaily.com/1190044/99-practices-one-archive-built99-maps-contemporary-architecture-in-india",
+      "source": "ArchDaily",
+      "feed": "ArchDaily",
+      "published": "2026-12-11T05:00:00+00:00",
+      "category": "行业动态",
+      "region": "国际 / 未识别",
+      "sector": "综合项目",
+      "image": "https://images.adsttc.com/media/images/6b19/a7c1/205a/8d52/a6f6/f25f/newsletter/99-practices-one-archive-built99-maps-contemporary-architecture-in-india_6.jpg?1796843463"
+    },
+    {
+      "id": "54a6f5b38aa8f30f",
+      "title": "County Durham pupils win Ducati design challenge with villain's bike",
+      "summary": "County Durham pupils win Ducati design challenge with villain's bike The Northern Echo",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbnJNcDhmZGdHb3d0SFFfVWtQeEdmRUZhZnBqYkZQYm9lY015MHhSdzNpSWhUX2pTb2RERF9DcjAxdUtqOWJmR0JTTU1aaE9SRVN0RnZqdndZRWtsQi0xc0FqVHpYYVc0MTg3X3B5ZlBXWHF1YTRjd0RRYzBEUmdkd0NweVdqMGxLSjNTSVRsczl6NTQtQk5iWkt6VTlrTmFTWlU3Slp1bHV2dw?oc=5",
+      "source": "The Northern Echo",
+      "feed": "Google News",
+      "published": "2026-12-11T05:00:00+00:00",
+      "category": "设计发布",
+      "region": "国际 / 未识别",
+      "sector": "综合项目",
+      "image": "https://www.thenorthernecho.co.uk/resources/images/21826395.jpg?type=og-image",
       "image_checked_at": "2026-12-11T07:08:45+00:00"
     },
     {
@@ -3053,10 +3608,10 @@ window.ARCH_RADAR_DATA = {
       "image_checked_at": "2026-12-11T07:08:45+00:00"
     },
     {
-      "id": "8b4c88841ebc52d8",
+      "id": "eec06077b732ddc3",
       "title": "12-unit housing development underway in Negaunee",
       "summary": "12-unit housing development underway in Negaunee Upper Michigan's Source",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMkV2ejZRcE5XVlF6c0k4cHIyRFgwc2FnNUVJNDNiakNJRGpoTG9vYVItZ3JFelc3Q25KcVN5d0tBWmRneXJTYmlsUEwxcDJWSzlGV3hDMFdUQllvUEFNOHRoT0xIcEg3QTRjMUZMTUdiVkQ3bXZfSmNnN0JuVkVPZHlydmFlRVMycW51UkJiSklxcHludFpnQTlB?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMkV2ejZRcE5XVlF6c0k4cHIyRFgwc2FnNUVJNDNiakNJRGpoTG9vYVItZ3JFelc3Q25KcVN5d0tBWmRneXJTYmlsUEwxcDJWSzlGV3hDMFdUQllvUEFNOHRoT0xIcEg3QTRjMUZMTUdiVkQ3bXZfSmNnN0JuVkVPZHlydmFlRVMycW51UkJiSklxcHludFpnQTlB0gGuAUFVX3lxTE5UN1p2dU9yOVY1LVdMWWc4RzFVc1ZScG05R0Z4dE02cmJlbFdzb2d1UXhLUmZBTWtnYjBXUXBkX0RfSjB2Q195SDh3UThSekVJVEhzb20ycU9nb0ctM1UwRHBDRmx6cVFEMnlsTUVtblYtYlJ0MWFFRUpDM3E2SU5lc2VOVVhjUUJJejhGY0dYdjVXWmM4YTN1NmJ0NllIWnRlaXIya0ZPdHFMVkVfQQ?oc=5",
       "source": "Upper Michigan's Source",
       "feed": "Google News",
       "published": "2026-12-11T03:21:00+00:00",
@@ -3064,7 +3619,7 @@ window.ARCH_RADAR_DATA = {
       "region": "美国中西部",
       "sector": "住宅",
       "image": "https://gray-wluc-prod.gtv-cdn.com/resizer/v2/CANU4PIPYFCJNPH6SJLPC5YZFM.JPG?auth=c0edfcc4ca0b361a53e8f3165edba816587aa970bc272b83dd56328d42744533&width=1200&height=600&smart=true",
-      "image_checked_at": "2026-12-11T07:08:45+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "4d49bf32bebb3725",
@@ -3115,7 +3670,7 @@ window.ARCH_RADAR_DATA = {
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcUlGdG1Lcl9uYlM4Y3d1Yi1TOThzQWJOREc4MVY1NV9aN0U4WU5KX3haSFROV2xMcnlMbDNDNEJRd2d0blcyU1A5MnZPdXcySWNESG1jR0M5LWIyRVMxVGVQQmVIdnRCTDIwbGdIeEFGQlJvOWxLNjhlcnEwa1ZQN3RadkhwNWJJV2lIdFhOTmRtanY3MUlXR1RoNUR4MkJlMEd2by1acUpTeEVCQXFDLS1rdnlEU01oekhwMDROVTlBcUF0MjdDUkVITm4xQWhZSnFz?oc=5",
       "source": "Northeast Radio SD",
       "feed": "Google News",
-      "published": "2026-12-11T02:21:41+00:00",
+      "published": "2026-12-11T02:35:47+00:00",
       "category": "设计发布",
       "region": "国际 / 未识别",
       "sector": "综合项目",
@@ -3191,6 +3746,20 @@ window.ARCH_RADAR_DATA = {
       "sector": "综合项目",
       "image": "",
       "image_checked_at": "2026-12-11T07:08:45+00:00"
+    },
+    {
+      "id": "3603f358e0ee8e26",
+      "title": "Millikan High Aquatic Center Approved, Construction Expected to Start in 2027",
+      "summary": "Millikan High Aquatic Center Approved, Construction Expected to Start in 2027 Hoodline",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWDIySGdEejhrdlJQUnZDajVJbUNOLWt4V0dacEtmRkVhQmVPYjhGMFJ2ZTJHaGZ4ejBiMFVNZHRhSFVnQTlYQlJhYlFHUFFGRmh2ZHRNWVV2OXIxblZFZmVFSmVzMGZ4VENSRDJfLUNHenFXZ0FpV0lROWQ5SnhWN0stVFZCZWVxZC01NllqSExyMHhMX3dPRXhHZWh4YnJDaDNEMWZzalh0Zw?oc=5",
+      "source": "Hoodline",
+      "feed": "Google News",
+      "published": "2026-12-11T01:18:48+00:00",
+      "category": "审批落地",
+      "region": "国际 / 未识别",
+      "sector": "体育",
+      "image": "https://img.hoodline.com/2026/12/millikan-high-aquatic-center-approved-construction-expected-to-start-in-2027.webp",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "59ca4c338dc0b45c",
@@ -3317,6 +3886,20 @@ window.ARCH_RADAR_DATA = {
       "sector": "教育",
       "image": "https://wsvn.com/wp-content/uploads/sites/2/2026/12/121026-Chevron-Sunshine-Gasoline-marks-completion-of-100K-Fuel-Your-School-with-11K-STEM-lab-at-Auburndale-Elementary.png",
       "image_checked_at": "2026-12-11T07:08:45+00:00"
+    },
+    {
+      "id": "1dc4a648bf14bd6e",
+      "title": "Iowa DOT plans 5 overnight I-80/35 closures through mid-December",
+      "summary": "Iowa DOT plans 5 overnight I-80/35 closures through mid-December The Des Moines Register",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOcDN2RFp2Q1NwNl9hQmdLbXZYV0tKMndDeWw4aHJRV1dZUmwwT0FITkpBSUhldzVUVDdNWGtoajNudVJoenpYMmNkaE53MlJLdmtVZG1Bb3JRSFJvWUMxNG5mRzBpX1h2Tkk5TlVoeHE3M3R5Qkdha1lQd2ZoU2Q0dG1XMk55V1pYUkRpLVZEN1FielJEak4waktTdmV3SWpNTlRnandHX3pfNEpyNG1OMU96WTZYbTY5bjdVOHZSTDd2YnVoakxPYXQ1cmx2YnJNeGNHVXNzLVVIYjEw?oc=5",
+      "source": "The Des Moines Register",
+      "feed": "Google News",
+      "published": "2026-12-10T23:37:00+00:00",
+      "category": "行业动态",
+      "region": "爱荷华",
+      "sector": "综合项目",
+      "image": "",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "8a80eedda11b2972",
@@ -3571,6 +4154,20 @@ window.ARCH_RADAR_DATA = {
       "image_checked_at": "2026-12-12T07:04:43+00:00"
     },
     {
+      "id": "ab34a2c2a1909655",
+      "title": "Permit filed to repair collapsed building awning near Flamingo, Jones",
+      "summary": "Permit filed to repair collapsed building awning near Flamingo, Jones FOX5 Vegas",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcDdnLVcxZEdHWmxocEtMNkFVQjdmd2lPRGp1dHI2dlJma2REaEx4SzB5Rzg1UEZZQTdfYVUySkJtd2t4VjFIWGs0VUJFVTdjTXF5NDR5ekxneGxXbjdwek9uc3NYYnRqMjlEeTJiaW1iSy01Smh2NW8wYTFVMklrelhSZlc5RlU3Q2FUSkxucVBvOVE0Zi1TcmJ1N0tZZGN0VkJVOXV30gG6AUFVX3lxTE12cjlXcXNkS3VBQUt5MUd6Y2RPZ0VQbWp5YUpNdG5DLUdlV1kzci1qekdNVWxBVS02N1ZFT0lMWVRra1lTUHpZcFNsNVRLZFctcVRIQklXRW5ieXlMWGtSOVBHOXZVOHFkMF9QOEV4U0I0amcybTZOU3AzRjk1RXhIaE9CUXJNMVd3Z19sWkJ2blBITlZjQ3ktQjVyWWRWams4TVZzTDRFRWZ2bGxIZVJZZmZHOS1FUXcyZw?oc=5",
+      "source": "FOX5 Vegas",
+      "feed": "Google News",
+      "published": "2026-12-10T21:33:00+00:00",
+      "category": "审批落地",
+      "region": "国际 / 未识别",
+      "sector": "综合项目",
+      "image": "https://gray-kvvu-prod.gtv-cdn.com/resizer/v2/D25MOZV7VREWFFIBIWKTB2YNOI.png?auth=1b5a14d21d90969f14a08e2ae1dd73bee3f2271fd2619e1f87887e1d1c2758ce&width=1200&height=600&smart=true",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
+    },
+    {
       "id": "5b7649508403e68a",
       "title": "How ENR Editors Deliver What You Need With Help From AI",
       "summary": "No one should be surprised that artificial intelligence plays a growing role in ENR’s journalism.",
@@ -3596,6 +4193,20 @@ window.ARCH_RADAR_DATA = {
       "sector": "综合项目",
       "image": "https://s.yimg.com/lo/mysterio/api/a85146f3344ada5b411377caf5641c7c6f6874ed5b51e860e4f2dd9ee33042ef/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmilwaukee_journal_sentinel_natl_articles_362%2Ff4c138cbac446f19d5e46e8ae88fe007.jpg",
       "image_checked_at": "2026-12-11T07:08:45+00:00"
+    },
+    {
+      "id": "e14d9785f502916b",
+      "title": "Construction of seven-story hotel begins in Knoxville’s Old City",
+      "summary": "Construction of seven-story hotel begins in Knoxville’s Old City WATE 6 On Your Side",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMEV3RFhIdWRTYVNCX3F4V3NFVWdmZWZuV2JVWEtGYjAzRm8ycGRuZlUzNERieFQtM3BKUTJ4bmQxRWF3LTRSeGp3RjRwOGVHUW5RSXdqT2Rlb0xyOUNUM3VSZXptMmdLNWtlaHY1YTg1SXBqNUhsREZiZkVVdGdoZmJwa0FJbWstYXfSAY8BQVVfeXFMTmJiT1dyeDNNMDdVY01jenRBcWxHMzlyUFc1UjJRa21qeTVsSFBJTnkxSEw3dllsSERpbTAzcTNzMlpQbnNrbG9QQ1dKMFB4d3FCaXZ4Ukg2Q2xMUEpDek11dHFIY2M3a0sxRjdWeXhXY1pyZ0NWUjFaSW9hbGRYcTVYVzJjNHczdUhlZ2hTS2M?oc=5",
+      "source": "WATE 6 On Your Side",
+      "feed": "Google News",
+      "published": "2026-12-10T21:10:53+00:00",
+      "category": "行业动态",
+      "region": "国际 / 未识别",
+      "sector": "商业办公",
+      "image": "",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "3984dbd219c6cf40",
@@ -3724,6 +4335,20 @@ window.ARCH_RADAR_DATA = {
       "image_checked_at": "2026-12-11T07:08:45+00:00"
     },
     {
+      "id": "621dee990de9c286",
+      "title": "Athletics' Grand Vision For Their New Las Vegas Ballpark Is Already Unraveling As Development Partner Sues Team",
+      "summary": "Athletics' Grand Vision For Their New Las Vegas Ballpark Is Already Unraveling As Development Partner Sues Team BroBible",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVEhlNWlUT3JqaFI0OFktZ0RfcVk0VGcxaTZ3b0VZN2ZFTzBGV3VkanhZdV9JWmdKT0sxZDFmQVlxN0ljdkhoTlZQb3dZN1NveTBYS3p4Nk1sOTJieExnM0lnaW9tRmNqNmhHdlJ1Q1AwR3Bicks1NkYwNExnNjdHVXZscXI1dw?oc=5",
+      "source": "BroBible",
+      "feed": "Google News",
+      "published": "2026-12-10T19:52:22+00:00",
+      "category": "行业动态",
+      "region": "国际 / 未识别",
+      "sector": "综合项目",
+      "image": "https://brobible.com/wp-content/uploads/2026/12/las-vegas-as-stadium-construction.jpg?resize=1200,675",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
+    },
+    {
       "id": "5042a029bee84d56",
       "title": "Demolition Permit Issued for Former Bank Building at 2137 W. Irving Park for Planned 24-Condo Development",
       "summary": "Demolition Permit Issued for Former Bank Building at 2137 W. Irving Park for Planned 24-Condo Development Wisevoter",
@@ -3749,6 +4374,20 @@ window.ARCH_RADAR_DATA = {
       "region": "国际 / 未识别",
       "sector": "商业办公",
       "image": "https://www.enr.com/ext/resources/2026/12/10/Former-Pfizer-Bldg-Fire.webp?t=1796932805"
+    },
+    {
+      "id": "f65a3e88b67f8a4a",
+      "title": "New Building Permit Filed for 410 E 115th St in East Harlem, Manhattan",
+      "summary": "New Building Permit Filed for 410 E 115th St in East Harlem, Manhattan Marketproof",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNLWhIVlJheUNVZ19mQkhiLXd5RGhpZFFOMHd0bXcwSXV0VUpSUEJtaGZEd2ZhU1JRbTA5blJkWVZLRDR5bVRMdXpJVUI0eWhPZzBmQndKS0hpQ045cmwxRFZFQ2VQWUVfQlhpcER2dG85OEE4S2l2eUxsbzExbTV1R1VYZkxxWmQ2cFhzWXpqdXFONnBmWFZRNm50ZTl2YXMt?oc=5",
+      "source": "Marketproof",
+      "feed": "Google News",
+      "published": "2026-12-10T19:46:07+00:00",
+      "category": "审批落地",
+      "region": "国际 / 未识别",
+      "sector": "综合项目",
+      "image": "",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "cd491b3b3ea7343d",
@@ -3777,6 +4416,20 @@ window.ARCH_RADAR_DATA = {
       "sector": "体育",
       "image": "https://images.sidearmdev.com/resize?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fgatorzone.com%2Fimages%2F2026%2F12%2F10%2F1920x1280.png&width=1600&type=jpeg",
       "image_checked_at": "2026-12-11T07:08:45+00:00"
+    },
+    {
+      "id": "12f9496841e59764",
+      "title": "Encalm Opens 10-Key Transit Nap Facility Near Delhi Airport Terminal 3",
+      "summary": "Encalm Opens 10-Key Transit Nap Facility Near Delhi Airport Terminal 3 deeparrival.com",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUnpLeWdQcWxyN0tiVkdCdmZxTGFxemhjNnppYUhaZFE0dzVHLUJ6ci1jaUdZeGtUcGltdnRRVk1HODdZSmd4NUtpUEthb3RyOWVmQl9mWGdvTVFwNTh4X3dDODNpYWJfNWRRN2c4dlRXQ1NjRDRLNU9vRzEtdjZpUk1yei10RGtqVkhxNm93?oc=5",
+      "source": "deeparrival.com",
+      "feed": "Google News",
+      "published": "2026-12-10T19:14:22+00:00",
+      "category": "项目竣工",
+      "region": "国际 / 未识别",
+      "sector": "交通基础设施",
+      "image": "https://deeparrival.com/wp-content/uploads/2026/10/da-news-f85d5ce31de632b76bf49545b242080aed6de5ceaa4e360fccbdeeeef4558313-4faadbd5dd8fffd9.jpg",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "c4a76891daa29d7a",
@@ -3821,6 +4474,48 @@ window.ARCH_RADAR_DATA = {
       "image_checked_at": "2026-12-11T07:08:45+00:00"
     },
     {
+      "id": "c30c2841e617d73c",
+      "title": "Millat Says Dhaka Airport Terminal 3 Opens With 20 Flights",
+      "summary": "Millat Says Dhaka Airport Terminal 3 Opens With 20 Flights deeparrival.com",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYUlMWmkzV3lsMERYS0F2bTRBaEM5Z084QWJGUVJ0dTFVek0wTXBxajNCVGYzY2VQcjFROE94RTdSLVdwczdKSDFmUXBkOE1Qd2N1bHJEUXFjdW05dFhRYm1obTlpS3hISFpWV3RnNnNGQTdtU2ZiRDBvOHFrVXo4Zg?oc=5",
+      "source": "deeparrival.com",
+      "feed": "Google News",
+      "published": "2026-12-10T19:06:14+00:00",
+      "category": "项目竣工",
+      "region": "国际 / 未识别",
+      "sector": "交通基础设施",
+      "image": "https://deeparrival.com/wp-content/uploads/2026/09/da-news-489a0f436cdc016b7593680b55dcc77f1dc989616706d88928bb6fcc075e24fa-bb511d4d0d162363.jpg",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
+    },
+    {
+      "id": "be1c6c267e7ae0ff",
+      "title": "New Building Permit Filed for 207 W 127th St in Harlem, Manhattan",
+      "summary": "New Building Permit Filed for 207 W 127th St in Harlem, Manhattan Marketproof",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWVZnbUE5Z3pMRkZWVWlRejBEZjVkeHZVX0pWZ29udlFuNk85Zkh5cml1Y1A3MTdGMUtqbHVDdmtsSUIzWTNpcC1ST21VbEtDQmluOXVIT3NTajRpd2NvMkMtdk9fc0pOSDF2SE5XOWt6bnZxbmVha09UZ1BteEh4TFVwNWlvdGlGWFV4MmF4OElEZkdsemRVV3p3?oc=5",
+      "source": "Marketproof",
+      "feed": "Google News",
+      "published": "2026-12-10T19:01:25+00:00",
+      "category": "审批落地",
+      "region": "国际 / 未识别",
+      "sector": "综合项目",
+      "image": "",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
+    },
+    {
+      "id": "c42eb4f5bf57a7cf",
+      "title": "New Building Permit Filed for 50 Mollenhauer Drive in Williamsburg, Brooklyn",
+      "summary": "New Building Permit Filed for 50 Mollenhauer Drive in Williamsburg, Brooklyn Marketproof",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTDVsaHJlMG53SkFodzFBeDI0QkFncG1qTnQ5QzZOdGJocEhmRmVPVWVVaklFV1l1ZVlxczQtYnRXaW9BMU9WbmpQR3hLMFpUaHVvZmFzVElVV0tERmd0eDUzMlZ3Z0hEaXRCYi1sMnZ0eTBfVTlqUEloaWgzSkdYdDBKSVhUYV9Rb1NWbDJNVGxHUnJ6MXBzX0dQU1RyY0ZrRjdXWWp1WXg?oc=5",
+      "source": "Marketproof",
+      "feed": "Google News",
+      "published": "2026-12-10T19:01:24+00:00",
+      "category": "审批落地",
+      "region": "美国其他",
+      "sector": "综合项目",
+      "image": "",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
+    },
+    {
       "id": "bf41e361ce7336d2",
       "title": "FHLBank Pittsburgh Awards $83.4 Million In Grants To Support 97 Affordable Housing Projects And 2,586 Homes",
       "summary": "FHLBank Pittsburgh Awards $83.4 Million In Grants To Support 97 Affordable Housing Projects And 2,586 Homes Pulse 2.0",
@@ -3861,6 +4556,20 @@ window.ARCH_RADAR_DATA = {
       "sector": "住宅",
       "image": "https://cdn.abcotvs.com/dip/images/20142621_121026-kgo-ai-housing-img.jpg?w=1600",
       "image_checked_at": "2026-12-11T07:08:45+00:00"
+    },
+    {
+      "id": "bc7d9c9add8bd915",
+      "title": "New Building Permit Filed for 41 Bay 22nd St in Bath Beach, Brooklyn",
+      "summary": "New Building Permit Filed for 41 Bay 22nd St in Bath Beach, Brooklyn Marketproof",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTUlaVjlLVmlDV1JhZkxFbHJ6TUtaLS16a3pyRXJLMDRuTEdaR25LRUt0bmpZSjNhaTJEUDNXaE1OWkkwSVFDYmszdE9JYTJVTWJnWE4tNlJZTlBqRWd1eC02N2lPUzFmaG9pUTRRb0o2Z1Atb0JjbEpuNENqNVRfUEw3LVhHWS1OV1doY3JxZTRONGFwZ3I4aF9QUGxhQQ?oc=5",
+      "source": "Marketproof",
+      "feed": "Google News",
+      "published": "2026-12-10T18:31:24+00:00",
+      "category": "审批落地",
+      "region": "美国其他",
+      "sector": "综合项目",
+      "image": "",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "349f2bf948caed3e",
@@ -3917,6 +4626,34 @@ window.ARCH_RADAR_DATA = {
       "sector": "住宅",
       "image": "https://img.tradearabia.com//source/TA/2026/12/10/TA_20261210153247.jpg",
       "image_checked_at": "2026-12-12T07:04:43+00:00"
+    },
+    {
+      "id": "d13670b6cd3873ed",
+      "title": "LOOK: UF releases new renderings for Ben Hill Griffin Stadium renovation",
+      "summary": "LOOK: UF releases new renderings for Ben Hill Griffin Stadium renovation 247Sports",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMnFqOWFEV25va21YTnNXNFl5amRXRE52dmdKTnRVQ0dpUlk1MEsxcUVBaHQxZ1ZyazFockl0a2liUjBSMkhWeTQ4c3BSSC1fMF95SVUyR2dXZzA0b01OMW40TTh3MDREb3R3TkRBNzdtckRPTzVmaS14OHJET2xiZkU1cmNQMzdHSFNodHFXZzJlMmRtbWoyWW5OMVh4UVBlMXZ4c2QweWZLYjVXamp6dUJoQVFmbkxoczhhU1A1VnJSYTdTLXFMS0lTNlZxeFhJZEE?oc=5",
+      "source": "247Sports",
+      "feed": "Google News",
+      "published": "2026-12-10T18:11:00+00:00",
+      "category": "设计发布",
+      "region": "国际 / 未识别",
+      "sector": "体育",
+      "image": "",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
+    },
+    {
+      "id": "6297bf7c713a4017",
+      "title": "Planning Commission approves 180 condos along Menifee Road",
+      "summary": "Planning Commission approves 180 condos along Menifee Road Menifee 24/7",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdDRHeVU2R29hQ0M4c1hQbk5JbGlDUVN3clQtcF9MSVJtMHo1c1JQSGNGam13OGZSeGdzQlplbkpIRncwR0xPbEFnRFJhdTBuZElQS24tSVE1V1RoQ2NWRllnSjNXRlN4bTB3VHh5VUtjQ2Z6T1V5MUMyeHlfUEJlV2FkT1BXT3BYd0RPb1hSXzlHcGJBNVJPWllB?oc=5",
+      "source": "Menifee 24/7",
+      "feed": "Google News",
+      "published": "2026-12-10T18:09:58+00:00",
+      "category": "设计发布",
+      "region": "国际 / 未识别",
+      "sector": "综合项目",
+      "image": "https://menifee247.com/wp-content/uploads/2026/12/waring.jpg",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "8884f93e2ebefc65",
@@ -4003,6 +4740,20 @@ window.ARCH_RADAR_DATA = {
       "image_checked_at": "2026-12-11T07:08:45+00:00"
     },
     {
+      "id": "f72166c45ee31a67",
+      "title": "First look: Williams-Brice Stadium begins new round of construction, renovations",
+      "summary": "First look: Williams-Brice Stadium begins new round of construction, renovations The State",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNS2IyZUtGRTRQTzZDdDZnZ2RSRDZ2Rzk0aDVERVd3cDd6N0psY3lWX2g5VEVkRkxnY2dmM1A2eTN6Z2FSN2N6b2VwYmxZYlBDVkVac3ZiSkdtMWM1dFFtaHNEeWVOVWJqSmdSZkd4OEZ2MWdaZTlDZjlwbGlVT2xncnhfN0ZuMVVlWHRTbDRGNFBYU293REtnYTZsRlFtVGZ3RkNxUG5B0gGmAUFVX3lxTE1xV191UzBzMFJUVW9qcmJNZ2RZRU9MamJ0MWRwU3NRdUw3SkYyNWV2dllDczVtNmZ3LXhCYmhQVm91ajNPdEk2T3pxZGNNUW93RV9HanN3QVVQaGF5UUJZM1VuVnlFMWdoTUVBTE9pSjdkRUlYb3NiNDdzYnRoM05iMDRfbF96MlhtWWhtOHdrY0prM1lTVFpWVzItVEh5VTlfdVVyN2c?oc=5",
+      "source": "The State",
+      "feed": "Google News",
+      "published": "2026-12-10T17:02:07+00:00",
+      "category": "行业动态",
+      "region": "国际 / 未识别",
+      "sector": "体育",
+      "image": "",
+      "image_checked_at": "2026-12-11T07:08:45+00:00"
+    },
+    {
       "id": "e6158214cb13b278",
       "title": "Cabinet approves proposal for new SEND secondary school in Swindon",
       "summary": "Cabinet approves proposal for new SEND secondary school in Swindon Swindon Link",
@@ -4073,6 +4824,20 @@ window.ARCH_RADAR_DATA = {
       "image_checked_at": "2026-12-11T07:08:45+00:00"
     },
     {
+      "id": "a9a1fe7fe68d2d6d",
+      "title": "Siakago Amsons Mama na Mtoto Kwanza Level 4 Hospital breaks ground in Embu County",
+      "summary": "Siakago Amsons Mama na Mtoto Kwanza Level 4 Hospital breaks ground in Embu County Capital FM Africa",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOVhxaU0xNm42SnZFeHhDRko5YnVkaHFmLVlEUVJSUy1GOVJyeVloSGdkNllFc3pIZEY5Vzh2RUlZNmtYaEszcjRaTDNlUlVuOVBMcUxRWWRZSTVaWW1sM25GcExmWS1OX3BKbERtSHA5WkEwalByRG1rNlQ3aFVhLWpxMXRFTVA5S1lKX2NxeDByTDFsMUZhUDNKQVM2Vlg5NzdwY3JkVXlkWTg?oc=5",
+      "source": "Capital FM Africa",
+      "feed": "Google News",
+      "published": "2026-12-10T16:28:25+00:00",
+      "category": "开工建设",
+      "region": "国际 / 未识别",
+      "sector": "医疗",
+      "image": "",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
+    },
+    {
       "id": "7694c0d86351cf7f",
       "title": "Lurie Children’s Celebrates Groundbreaking of New Community Hospital and Outpatient Center in Downers Grove",
       "summary": "Lurie Children’s Celebrates Groundbreaking of New Community Hospital and Outpatient Center in Downers Grove citybiz",
@@ -4084,20 +4849,6 @@ window.ARCH_RADAR_DATA = {
       "region": "国际 / 未识别",
       "sector": "医疗",
       "image": "https://www.citybiz.co/wp-content/uploads/2026/12/Lurie1.jpg",
-      "image_checked_at": "2026-12-11T07:08:45+00:00"
-    },
-    {
-      "id": "0009b7bfb6b2d671",
-      "title": "Construction of seven-story hotel begins in Knoxville’s Old City",
-      "summary": "Construction of seven-story hotel begins in Knoxville’s Old City WATE 6 On Your Side",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYmJPV3J4M00wN1VjTWN6dEFxbEczOXJQVzVSMlFrbWp5NWxIUElOeTFITDd2WWxIRGltMDNxM3MyWlBuc2tsb1BDV0owUHh3cUJpdnhSSDZDbExQSkN6TXV0cUhjYzdrSzFGN1Z5eFdjWnJnQ1ZSMVpJb2FsZFhxNVhXMmM0dzN1SGVnaFNLY9IBjwFBVV95cUxOYmJPV3J4M00wN1VjTWN6dEFxbEczOXJQVzVSMlFrbWp5NWxIUElOeTFITDd2WWxIRGltMDNxM3MyWlBuc2tsb1BDV0owUHh3cUJpdnhSSDZDbExQSkN6TXV0cUhjYzdrSzFGN1Z5eFdjWnJnQ1ZSMVpJb2FsZFhxNVhXMmM0dzN1SGVnaFNLYw?oc=5",
-      "source": "WATE 6 On Your Side",
-      "feed": "Google News",
-      "published": "2026-12-10T16:10:53+00:00",
-      "category": "行业动态",
-      "region": "国际 / 未识别",
-      "sector": "商业办公",
-      "image": "https://www.wate.com/wp-content/uploads/sites/42/2026/11/Moxy-Knoxville-Rendering-Email.jpg?w=1280",
       "image_checked_at": "2026-12-11T07:08:45+00:00"
     },
     {
@@ -4212,20 +4963,6 @@ window.ARCH_RADAR_DATA = {
       "image_checked_at": "2026-12-12T07:04:43+00:00"
     },
     {
-      "id": "d38d4a6049d61373",
-      "title": "7th SFG(A) breaks ground for new Soldier housing [Image 3 of 7]",
-      "summary": "7th SFG(A) breaks ground for new Soldier housing [Image 3 of 7] DVIDS",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMFJkc2xxam9nODl3NW5sQlVqMHktb01BSTJBQlhkbnctMUFaSlYtQnNFQjlDanFKUVZPMm1pdWNnVWtrSFF4TldKLVFHaElKcncwTEpnbXlOMENCQ1dkelhhWk1CNVNrLUNmN2dFaE52X0pqcDB5TEhaUHFlTzRFajg0QUI4ZTE2aEE?oc=5",
-      "source": "DVIDS",
-      "feed": "Google News",
-      "published": "2026-12-10T15:34:00+00:00",
-      "category": "开工建设",
-      "region": "国际 / 未识别",
-      "sector": "住宅",
-      "image": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10148504/1000w_q95.jpg",
-      "image_checked_at": "2026-12-12T07:04:43+00:00"
-    },
-    {
       "id": "c7506d40fb6f80fb",
       "title": "7th SFG(A) breaks ground for new Soldier housing [Image 6 of 7]",
       "summary": "7th SFG(A) breaks ground for new Soldier housing [Image 6 of 7] DVIDS",
@@ -4238,6 +4975,20 @@ window.ARCH_RADAR_DATA = {
       "sector": "住宅",
       "image": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10148510/1000w_q95.jpg",
       "image_checked_at": "2026-12-11T07:08:45+00:00"
+    },
+    {
+      "id": "d38d4a6049d61373",
+      "title": "7th SFG(A) breaks ground for new Soldier housing [Image 3 of 7]",
+      "summary": "7th SFG(A) breaks ground for new Soldier housing [Image 3 of 7] DVIDS",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMFJkc2xxam9nODl3NW5sQlVqMHktb01BSTJBQlhkbnctMUFaSlYtQnNFQjlDanFKUVZPMm1pdWNnVWtrSFF4TldKLVFHaElKcncwTEpnbXlOMENCQ1dkelhhWk1CNVNrLUNmN2dFaE52X0pqcDB5TEhaUHFlTzRFajg0QUI4ZTE2aEE?oc=5",
+      "source": "DVIDS",
+      "feed": "Google News",
+      "published": "2026-12-10T15:34:00+00:00",
+      "category": "开工建设",
+      "region": "国际 / 未识别",
+      "sector": "住宅",
+      "image": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10148504/1000w_q95.jpg",
+      "image_checked_at": "2026-12-12T07:04:43+00:00"
     },
     {
       "id": "c6fc331cba7504e0",
@@ -4308,6 +5059,20 @@ window.ARCH_RADAR_DATA = {
       "sector": "文化公共",
       "image": "https://img.bdcnetwork.com/files/base/ebm/bdcnetwork/image/2026/12/6b1abc907db74802c3a08eb7-1suzhoumocabysuzhoumoca_photo_courtesy_suzhou_moca.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630",
       "image_checked_at": "2026-12-11T07:08:45+00:00"
+    },
+    {
+      "id": "4c9376c145669ca1",
+      "title": "Dublin Considers Train Station Design, Plans for 237-Acre Site",
+      "summary": "Dublin Considers Train Station Design, Plans for 237-Acre Site Columbus Underground",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVmtISnVNSWp0dExYYzJiWnZQd01RaXdPUUVMMVlQc1hXbzBHZ04yVmQ4alRSTzRXaGtROVoxcXFXSjcxQmVyS29qUGh2N0R2YThwUkFKMm9VLXhtZGNLTDU2QVJ3T1YxdHljQ0tqOXVjYUliUWpwTW42MG1rc010UVQ2QVdpLVRxS2RqbEZzT05zV3Npd1ZNTWZWZTdyUzg?oc=5",
+      "source": "Columbus Underground",
+      "feed": "Google News",
+      "published": "2026-12-10T15:06:17+00:00",
+      "category": "设计发布",
+      "region": "国际 / 未识别",
+      "sector": "交通基础设施",
+      "image": "https://cdn.columbusunderground.com/wp-content/uploads/2026/12/Dublin-train-station-Dec-2026-2.jpg",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "f3dc91a92da7cd2c",
@@ -4519,6 +5284,20 @@ window.ARCH_RADAR_DATA = {
       "image_checked_at": "2026-12-11T07:08:45+00:00"
     },
     {
+      "id": "249bd6f8a20efbc8",
+      "title": "4-Story Bucktown Apartment Complex To Replace Industrial Building On Damen",
+      "summary": "4-Story Bucktown Apartment Complex To Replace Industrial Building On Damen Block Club Chicago",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMVQzTnBxbGE4RWFPRDZLX0xHOThCTVNyc0tFb2lLRW4zOUZQRFlfWnlzbi02alRKRmFBQVp5RV9PN0JKMTI4QkNDX1RzOW9EdnpDMDVVREhMendYUnRxTlByTVdUbmRwTXpRYUxJeTVnY2lUZWR3bWlUSDZSQzVoS3YxTlRsUVdMSlJYRWx4Q3RzLTJuc2JtdG9GS09qYzRxaFVGbE9Ic2twdVJVUHRWbUs5WV9xbjR1S0xVRWZBcWJERXg3Q1IyTEVWbjRvSG8?oc=5",
+      "source": "Block Club Chicago",
+      "feed": "Google News",
+      "published": "2026-12-10T13:25:00+00:00",
+      "category": "行业动态",
+      "region": "美国中西部",
+      "sector": "住宅",
+      "image": "https://bcc-newspack.s3.amazonaws.com/uploads/2026/12/IMG_8238.jpg",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
+    },
+    {
       "id": "f3c4364a6a6953b8",
       "title": "Robertson wins Glasgow Airport terminal revamp",
       "summary": "Robertson wins Glasgow Airport terminal revamp Construction Enquirer",
@@ -4602,18 +5381,18 @@ window.ARCH_RADAR_DATA = {
       "image_checked_at": "2026-12-11T07:08:45+00:00"
     },
     {
-      "id": "171510af4d9f9d29",
+      "id": "8e5117ce81f3b137",
       "title": "Decision made on huge new development on Limerick’s riverside",
-      "summary": "Decision made on huge new development on Limerick’s riverside Ireland Live News",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSk01clB1aWpQUG8wRmo4eEpsRklXZUlHSmVyWldNUjdGeDJiNGYxME1OSTBVUmN6S0s1MkI5cFl1UnRPQVJpY0xYeFg2RllUcTdScGtiVk9ldDVDQWNYWFVXYW5nWmlSbVdHSFFTQlNPV3Ztd1ZRUHJfUFlyaUVEaG5YdFJ6UFcxdWMwZ2dqR2JOQWZwaEVQT1A1M3FlWnRQdDhOQkhZMWtBM3N1aXlLYXUybUdsZHQxM0Mw?oc=5",
-      "source": "Ireland Live News",
+      "summary": "Decision made on huge new development on Limerick’s riverside Limerick Leader",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeHRUTE9QekFybHl3UVFXaXM0QndPWHpmRHliSlpRUGRzQ19GcVRFeWl3b0NlRUFpWm44dnVpZEJDUVl4WlR4X25Bc1JpRlFYamJWSUVfUmxvYk42d0s4cnlPY3owcnVMRlpZbHFKVXpwSUZPSDZYZlZOUEF3Tm4wZXE5cmsxQkNmeDVkUDVVNjVEQU03WVNrUWJGdVRUc3FyeVlEc041andJeVFSdUhkd0Z3?oc=5",
+      "source": "Limerick Leader",
       "feed": "Google News",
       "published": "2026-12-10T12:51:00+00:00",
       "category": "行业动态",
       "region": "国际 / 未识别",
       "sector": "综合项目",
-      "image": "https://www.ireland-live.ie/webimg/b25lY21zOmI3M2VhZDJjLWRjMDItNGZkMi04OTFjLTA5MjkxYWM5MzFjMDpiYmQ0ODkxYy0wYjRiLTRkNDktOGY4Ny02ZWUxZDdjZDU3YmM=.jpg?crop=3:2,smart&trim=&width=1200&auto=webp&quality=75",
-      "image_checked_at": "2026-12-13T05:37:32+00:00"
+      "image": "https://www.limerickleader.ie/webimg/b25lY21zOmI3M2VhZDJjLWRjMDItNGZkMi04OTFjLTA5MjkxYWM5MzFjMDpiYmQ0ODkxYy0wYjRiLTRkNDktOGY4Ny02ZWUxZDdjZDU3YmM=.jpg?crop=3:2,smart&trim=&width=1200&auto=webp&quality=75",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "8658ab0d00f13955",
@@ -4683,20 +5462,6 @@ window.ARCH_RADAR_DATA = {
       "region": "国际 / 未识别",
       "sector": "综合项目",
       "image": "https://static-2026.dezeen.com/uploads/2026/12/foster-partners-canary-wharf-skyscraper-jp-morgan_dezeen_2364_sq_2-1024x1024.jpg"
-    },
-    {
-      "id": "f72166c45ee31a67",
-      "title": "First look: Williams-Brice Stadium begins new round of construction, renovations",
-      "summary": "First look: Williams-Brice Stadium begins new round of construction, renovations The State",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNS2IyZUtGRTRQTzZDdDZnZ2RSRDZ2Rzk0aDVERVd3cDd6N0psY3lWX2g5VEVkRkxnY2dmM1A2eTN6Z2FSN2N6b2VwYmxZYlBDVkVac3ZiSkdtMWM1dFFtaHNEeWVOVWJqSmdSZkd4OEZ2MWdaZTlDZjlwbGlVT2xncnhfN0ZuMVVlWHRTbDRGNFBYU293REtnYTZsRlFtVGZ3RkNxUG5B0gGmAUFVX3lxTE1xV191UzBzMFJUVW9qcmJNZ2RZRU9MamJ0MWRwU3NRdUw3SkYyNWV2dllDczVtNmZ3LXhCYmhQVm91ajNPdEk2T3pxZGNNUW93RV9HanN3QVVQaGF5UUJZM1VuVnlFMWdoTUVBTE9pSjdkRUlYb3NiNDdzYnRoM05iMDRfbF96MlhtWWhtOHdrY0prM1lTVFpWVzItVEh5VTlfdVVyN2c?oc=5",
-      "source": "The State",
-      "feed": "Google News",
-      "published": "2026-12-10T12:00:00+00:00",
-      "category": "行业动态",
-      "region": "国际 / 未识别",
-      "sector": "体育",
-      "image": "",
-      "image_checked_at": "2026-12-11T07:08:45+00:00"
     },
     {
       "id": "b7c1cc3ca5e67932",
@@ -4892,6 +5657,20 @@ window.ARCH_RADAR_DATA = {
       "image_checked_at": "2026-12-13T05:37:32+00:00"
     },
     {
+      "id": "e1c1c24aaeae8bf7",
+      "title": "Meet Chris Hytha, Your Local Rowhome Renovation Influencer",
+      "summary": "Meet Chris Hytha, Your Local Rowhome Renovation Influencer The Philadelphia Citizen",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdHM4dmNRSWFyMThiMUFGOGp5Q2ZPeWx2OEpseTFrQmZHOHNxSER5WjdUTlJuTFd5bDk0VUhHQk9hLXg4UHc4VF9EckdJYWRoR3dqMEQySDRrbk5LZ29aWFpFX0tUTmdUUzNQTHBadFgxUVBkOEN0VE55NzhmUTltVFpiSlRWRmcyNUZv?oc=5",
+      "source": "The Philadelphia Citizen",
+      "feed": "Google News",
+      "published": "2026-12-10T10:51:47+00:00",
+      "category": "行业动态",
+      "region": "美国其他",
+      "sector": "综合项目",
+      "image": "https://thephiladelphiacitizen.org/wp-content/uploads/2026/12/HED_Chris_Hytha.jpg",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
+    },
+    {
       "id": "89bfcd405549825f",
       "title": "Bota Bota spa-sur-l'eau, Montreal, Quebec building",
       "summary": "Bota Bota spa-sur-l'eau, Montreal, Quebec building e-architect",
@@ -4920,18 +5699,18 @@ window.ARCH_RADAR_DATA = {
       "image_checked_at": "2026-12-12T07:04:43+00:00"
     },
     {
-      "id": "f6215316bfcfc547",
+      "id": "1d344ebf7df3d4f9",
       "title": "S’pore to launch global lighting design competition in 2027 for Marina Bay, Singapore River",
-      "summary": "S’pore to launch global lighting design competition in 2027 for Marina Bay, Singapore River The Straits Times",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNa1ZIWjhPMTNOY0c3T0paOE41U09zS0xOWldMb2VGbXVRNXYzcGZQUjhOanlMRjFNVWt3eUdSWlFnY2tEVWNMdGZPaUJmRmZ3SVdXaW1mWmw3bEEwVU0xUHlXd2g2RU4wZ0FSLURmdS0wZ2p6aVRCNXBhOC0xdG9pOEpPWDYxVzU0UlB2czBGVjhUbmFEWTZwQXE5el9kRTlDUlNLNlhnbkphdjBNSWt2dzl6TUxTY2s1ZlJ0d0tqNUVJQQ?oc=5",
-      "source": "The Straits Times",
+      "summary": "S’pore to launch global lighting design competition in 2027 for Marina Bay, Singapore River Yahoo News Singapore",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdmpRVFZvZVRac1JxbTZhZnZvQS1rWUpDMDFBbFVCRlJJZ3g1R0w1dnJWQ29yc0p0bm1VcmhkLThMVHU4V0lWTGRKV09mMjdQOWRia3podGVnRWtkUmVHenIzU0JLZXB0czB3cFd3RFJOamdVbGRFSmR0NkxzOVZidg?oc=5",
+      "source": "Yahoo News Singapore",
       "feed": "Google News",
       "published": "2026-12-10T10:31:00+00:00",
       "category": "竞赛招标",
       "region": "国际 / 未识别",
       "sector": "综合项目",
-      "image": "https://cassette.sphdigital.com.sg/image/straitstimes/1022e72ba388cc0c637e53edb83b6889ee874b83235e89549d6729eca139776c?t=og",
-      "image_checked_at": "2026-12-13T05:37:32+00:00"
+      "image": "https://s.yimg.com/lo/mysterio/api/9c02b578883dec74d69a0744e2dbeb02af4a3db0dd14aa672203533d0bf60354/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstraits_times_442%2F65a04a25b329ca9f50a17c3208fc118d",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "42adf61934f544e7",
@@ -5086,20 +5865,6 @@ window.ARCH_RADAR_DATA = {
       "image_checked_at": "2026-12-11T07:08:45+00:00"
     },
     {
-      "id": "90266bfd1116abce",
-      "title": "County prepares for new building fees",
-      "summary": "County prepares for new building fees News-Topic",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZEVyX3lkNEtMOFc5WEFVRHlqeGRieVFIT2hpTlM3VzhQb2hvVHhUSGx5Z2tZdkhsOWpkcUVkdVd3VVI4NC1tdV9LdW1TMTJBSEVuU0RTWnRwYVRxcV9TVGw1elg2VElieUo5ZEZ5TXM4QUFocHlPb1dJU1RuY2dLemJwTlM4bzJTcmR1NmJWVk5QUDVCcVdxWkVUSWxjQ21ySEhCYm5YZmJ2azA0bXRrWVJTSUdEcHliMTdrM21CZTFKQU9J?oc=5",
-      "source": "News-Topic",
-      "feed": "Google News",
-      "published": "2026-12-10T08:00:00+00:00",
-      "category": "行业动态",
-      "region": "国际 / 未识别",
-      "sector": "综合项目",
-      "image": "https://bloximages.newyork1.vip.townnews.com/newstopicnews.com/content/tncms/assets/v3/editorial/f/2a/f2ad1ae9-a75f-599a-a9c0-8240cc92449b/6b1de13e07f73.image.jpg?crop=733%2C386%2C0%2C180",
-      "image_checked_at": "2026-12-13T05:37:32+00:00"
-    },
-    {
       "id": "07cc53cbc8c09831",
       "title": "The Salvation Army of Dalton Breaks Ground on Major Transitional Housing Expansion",
       "summary": "The Salvation Army of Dalton Breaks Ground on Major Transitional Housing Expansion The Salvation Army USA",
@@ -5112,6 +5877,20 @@ window.ARCH_RADAR_DATA = {
       "sector": "住宅",
       "image": "https://8hxvw8tw.media.zesty.site/SAL_EmptyStates_SAL_Insert_1046x856_DarkBlue.jpg",
       "image_checked_at": "2026-12-12T07:04:43+00:00"
+    },
+    {
+      "id": "73bb3e09c0917d22",
+      "title": "New shocks tightened the squeeze on construction firms",
+      "summary": "New shocks tightened the squeeze on construction firms Federal Reserve Bank of Minneapolis",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUElfTHE1NC1SNFVUbXBPWmxOWEk1dUwwSnc5SmR6RjNyM2ZuUGRzRjZ1YTItOXpVUzU4RzJPOUw1UzNwQjBGTVlVR0g5Z2JWVEhnUE5tbV9pczdFNGVFOGdrbjhyMnAwbGJudktHNmVoc1gxc0M1Vm1CZmVDLVJkYklZUWtwdzhFZHV5c0tnOWE4a01FcVNhNEFud2RPTVk?oc=5",
+      "source": "Federal Reserve Bank of Minneapolis",
+      "feed": "Google News",
+      "published": "2026-12-10T08:00:00+00:00",
+      "category": "行业动态",
+      "region": "美国中西部",
+      "sector": "综合项目",
+      "image": "https://www.minneapolisfed.org/-/media/assets/articles/2026/new-shocks-tightened-the-squeeze-on-construction-firms/new-shocks-tightened-the-squeeze-on-construction-firms-key.jpg?rev=a0860a816ca449ab95a4b9c84023eed3",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "72304671633312d1",
@@ -5204,7 +5983,7 @@ window.ARCH_RADAR_DATA = {
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQc1RtN2NQbUFNNkdOdzVILURVb3RJdGJMdi1BMHVvNV94b2dsS0JwQVkyWU56Y0dYLUJYT21QM3dKN1RvNjZFLWZkcGZSdzBSN3ZyWlVLdHM5WkRQMGN4cExKcVZPZjRkekxHSWpidG40VmtMME8tRm1RZDRzTXlRNlNYYndmV2pWc21IZ2hNWG1hdEc3a1dNalF5Vi1JUXBkRE5MQlVHQTJJNFNvUHlLbTczYjJfWFJkR0VYQmV3d08wN0VIYTZjdUh0aw?oc=5",
       "source": "FOX 13 News Utah",
       "feed": "Google News",
-      "published": "2026-12-10T06:47:40+00:00",
+      "published": "2026-12-10T07:03:03+00:00",
       "category": "设计发布",
       "region": "美国其他",
       "sector": "住宅",
@@ -5601,9 +6380,9 @@ window.ARCH_RADAR_DATA = {
     {
       "id": "d4261205ed6bfa7d",
       "title": "Salt Lake City School District breaks ground on new career and technical center for students",
-      "summary": "Salt Lake City School District breaks ground on new career and technical center for students KSL News",
+      "summary": "Salt Lake City School District breaks ground on new career and technical center for students KSL",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTS1ROUxpVHgxVHhXNnU1dnRzUmVjS3p5ZWFubDNyNGRCZTFNZVp1cXdPQ29UMU1wYnhWVHp0RzVPbWM5RUlwWkJ1X2FHYWtSVmV1aDJfS291RzF6RGNnNmtRN1B6NEhHYXFTUUNocHFGTmRSUzV2d3dLcHZLd19vTmI0S01uMnZoelBzd2lmM0FHSDlHby1zd2stTHdQUGFvVWJmblRmak82dWZ5MWM5ZGc4QTN6ZzVQc3BuWUVvNVJaaU5EQmE1Ng?oc=5",
-      "source": "KSL News",
+      "source": "KSL",
       "feed": "Google News",
       "published": "2026-12-10T00:12:15+00:00",
       "category": "开工建设",
@@ -6298,6 +7077,20 @@ window.ARCH_RADAR_DATA = {
       "image_checked_at": "2026-12-08T03:32:28+00:00"
     },
     {
+      "id": "63f39ce31ac99cc1",
+      "title": "Furry friend care made easier thanks to hospital's region-leading upgrades",
+      "summary": "Furry friend care made easier thanks to hospital's region-leading upgrades The Advocate | Burnie, TAS",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOXzlPZFZZSEN3UzJJVnRSMnZJaW1yTEZrdzZ4NFRIRFU4QjlNS2lkWVFmT0xfVmxXSm14TkRaNkR5bGJjM19WelZnd0hYLXQxLW9LekgwU3cyUFV4NWlORl94NnhpNU1hSTRua0IxOGRxXzVoajFFdV9vZFRMVG5teVRSZmxGcTJfMWJPMk1JdXRWbmlQSG43cXdPc3lsSHZKNDR3N0R1MA?oc=5",
+      "source": "The Advocate | Burnie, TAS",
+      "feed": "Google News",
+      "published": "2026-12-09T18:03:08+00:00",
+      "category": "行业动态",
+      "region": "国际 / 未识别",
+      "sector": "医疗",
+      "image": "https://www.theadvocate.com.au/images/transform/v1/crop/frm/257656585/b8c70ac8-c900-410c-a62a-464c15c907a3.jpg/r0_542_7645_4556_w1200_h630_fmax.jpg",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
+    },
+    {
       "id": "b35a794894fe966b",
       "title": "Dialog wraps Vancouver building in mass-timber exoskeleton",
       "summary": "Dialog has chosen a honeycomb pattern for a building called The Hive in Vancouver, Canada, which it says is the \"tallest timber seismic-force-resisting building in North America\". The post Dialog wraps Vancouver building in mass-t",
@@ -6549,18 +7342,18 @@ window.ARCH_RADAR_DATA = {
       "image_checked_at": "2026-12-13T05:37:32+00:00"
     },
     {
-      "id": "85ac63b318918444",
+      "id": "8995ce96551cc86f",
       "title": "Lurie Children’s breaks ground on new Downers Grove hospital",
       "summary": "Lurie Children’s breaks ground on new Downers Grove hospital FOX 32 Chicago",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1PMktZM09yOWdrU1JabHRyQzByQmUzMXVaYXMzYVlfS1h5N2VDazJUN0ZraXk0a1RHZHU4SW9XSnMxY3lhNDRYdWttbnVjTFhzbHY2anBvX21qei1RZU1ObUh1LURwQdIBa0FVX3lxTFBUZU5aUk9ReXQxVTBCajVMOXpjY1hXYk85eGNyLUo5TXh0VC1XZHpKN0VibEE0S0NGN082R3ZWTVZkTmFhSkk2VFNNZ0pSdG1QaHZva1FMRFBVSUVGZjdfUUd3MlZTNGFmU1Zn?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBUZU5aUk9ReXQxVTBCajVMOXpjY1hXYk85eGNyLUo5TXh0VC1XZHpKN0VibEE0S0NGN082R3ZWTVZkTmFhSkk2VFNNZ0pSdG1QaHZva1FMRFBVSUVGZjdfUUd3MlZTNGFmU1Zn0gFrQVVfeXFMUFRlTlpST1F5dDFVMEJqNUw5emNjWFdiTzl4Y3ItSjlNeHRULVdkeko3RWJsQTRLQ0Y3TzZHdlZNVmROYWFKSTZUU01nSlJ0bVBodm9rUUxEUFVJRUZmN19RR3cyVlM0YWZTVmc?oc=5",
       "source": "FOX 32 Chicago",
       "feed": "Google News",
       "published": "2026-12-09T16:12:22+00:00",
       "category": "开工建设",
       "region": "美国中西部",
       "sector": "医疗",
-      "image": "https://images.foxtv.com/static-media.fox.com/fmcv3/prod/fts/d6tcsx5kldwn7wcx/1200/630/dhds4bhwo7mgrzlv.jpg?ve=1&tl=1",
-      "image_checked_at": "2026-12-11T07:08:45+00:00"
+      "image": "",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "e3b69bd4bab7bf46",
@@ -6788,9 +7581,9 @@ window.ARCH_RADAR_DATA = {
     {
       "id": "a1efe89852faf6ac",
       "title": "How California’s Hollywood Burbank Airport Terminal Opened in Record Time",
-      "summary": "How California’s Hollywood Burbank Airport Terminal Opened in Record Time Bloomberg.com",
+      "summary": "How California’s Hollywood Burbank Airport Terminal Opened in Record Time Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNeGlLT28zVVlvdzFmR1hGLUZJd2tzbHI3NERMTHVCTWIxQW9nTjZ4ME91WUNHeWlSa05XWDZzVng3cy1xMzNyTE5KdTRnVUprXzdJcGR5R3RBOU5UTGJWWmN0encxdVd2blhiNVNmQVZaQ1BrdWJDN0dCNDR0Q1lIME9GNUZMd1JYWHhTRkp1XzRVMU9FQW5YVUFqX1ExeUNQTmtPZHYzZGlQMHh6dHZfWWJuUWhEYnAxajZFNFlDYkItUkJtYWc?oc=5",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "feed": "Google News",
       "published": "2026-12-09T14:30:07+00:00",
       "category": "项目竣工",
@@ -6868,6 +7661,20 @@ window.ARCH_RADAR_DATA = {
       "sector": "医疗",
       "image": "https://static.wixstatic.com/media/88822b_48f8f36f4c6f42eeb7efa1e43deb1eb2~mv2.png/v1/fill/w_1366,h_768,al_c,q_90/88822b_48f8f36f4c6f42eeb7efa1e43deb1eb2~mv2.png",
       "image_checked_at": "2026-12-13T05:37:32+00:00"
+    },
+    {
+      "id": "13365549254249ef",
+      "title": "100 days until kickoff: Check out the latest changes at Michigan’s new soccer stadium",
+      "summary": "100 days until kickoff: Check out the latest changes at Michigan’s new soccer stadium MLive.com",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNGRBZGs0dEppaDQ5MVhibWVsRHRCeFBpRVd5dHV3dDNUemtpdGMyY1d0cXV2QmJNMVhScHRlU2ltOHRwLXR4RkJrRlQySVVpTW15anBicVprblVvOWRFYncwaDRmazRTazdoaXNRbkMwZVMwR0tmdm9KZFZOTmtKX2VaNjZzY1JQX2hhR1U4RXNXQ1FCV1cyMDluVWNlT09zVDBESlJNSlFJOUxLMmNGRElTRi1YSE9laUtYVkxLcGpuSWt2YWY1OTdsMHJlbWhTN0E?oc=5",
+      "source": "MLive.com",
+      "feed": "Google News",
+      "published": "2026-12-09T13:00:00+00:00",
+      "category": "行业动态",
+      "region": "美国中西部",
+      "sector": "体育",
+      "image": "https://www.mlive.com/resizer/v2/SZELHTVYNNCEJFKEZ6LYHQO4X4.JPG?auth=239f8b4e62b420dcc894ea1d1814a30078b6292c9654f477c4bd96e2f763a506&width=1280&smart=true",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "1215ab81f103ab01",
@@ -6994,6 +7801,20 @@ window.ARCH_RADAR_DATA = {
       "sector": "综合项目",
       "image": "",
       "image_checked_at": "2026-12-13T05:37:32+00:00"
+    },
+    {
+      "id": "11161a870f49b454",
+      "title": "Dubai tycoon’s firm plans US$5 billion Bangkok development",
+      "summary": "Dubai tycoon’s firm plans US$5 billion Bangkok development The Business Times",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQ25WZEUzWWVYcFdRS3o0S3lLNDV2b2podU9yWWwteENmWXZKbjNEQmNCY05kdHZQSXNMTkV2VkxTdDMtaFRZcFVyN1J6SkFCVWhoZGIycGFvNDZBRFNtZV84cDdiUU9jYnNiV05nZTVPYjUtUUpPQUJXaHVieGQ5UEMteU5sNHMzOGI4S2lJRVYxOC1reVpHZHNJMVc5WVpteXlCNmNMQjdyQlc4Wnc?oc=5",
+      "source": "The Business Times",
+      "feed": "Google News",
+      "published": "2026-12-09T12:25:00+00:00",
+      "category": "行业动态",
+      "region": "国际 / 未识别",
+      "sector": "综合项目",
+      "image": "https://cassette.sphdigital.com.sg/image/businesstimes/8cfeaf47caa8fbc8ebf6dd9abc2f017c7345237ee4b48053fd160f9ad0e4a682?t=og&f=webp&w=240",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "c4c3ec631b4b4937",
@@ -7438,6 +8259,20 @@ window.ARCH_RADAR_DATA = {
       "image_checked_at": "2026-12-10T05:02:37+00:00"
     },
     {
+      "id": "8129d8918e7f8c1a",
+      "title": "9 amazing buildings designed by Zaha Hadid",
+      "summary": "9 amazing buildings designed by Zaha Hadid 24housing.co.uk",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBzWUg0YldpUE1SQWdHV2VNalRiOUxCSG9hb0p6MWdqTjlEbk9SSlUzeHVVNmpNUlhBeXgwRnlXUHlHZkg3d1YxcUMzbw?oc=5",
+      "source": "24housing.co.uk",
+      "feed": "Google News",
+      "published": "2026-12-09T08:00:00+00:00",
+      "category": "设计发布",
+      "region": "国际 / 未识别",
+      "sector": "综合项目",
+      "image": "",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
+    },
+    {
       "id": "4cfb7fa822acfd88",
       "title": "Millstone board backs rezoning tied to affordable-housing settlement",
       "summary": "Millstone board backs rezoning tied to affordable-housing settlement Citizen Portal AI",
@@ -7715,6 +8550,20 @@ window.ARCH_RADAR_DATA = {
       "image_checked_at": "2026-12-10T05:02:37+00:00"
     },
     {
+      "id": "2f1fc87e64ce95f8",
+      "title": "Early City Council approves 380 agreement for construction of subdivision",
+      "summary": "Early City Council approves 380 agreement for construction of subdivision Brownwood News",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSG5RRU1JVGdiSU9LSTRSSHJBZWJTYmVlVGlOWkw4Ty1IU3ZkeEVFaVdCZ0JRVE9IcmlmVjliTDBTWUtkeGxpam5aTGNiWkdYekl6STZ4dHFaVXItYWM2MTVmLXpTN0ZqUW51TGpUTmlYR3pvay1jbFY5V1V0c2pOZDQ4RjM5Ul9LV1Z1VVhmcEMyTXoxMDlvTUNnRHdsMmVpQzNLSGRoVldxVWVMSnNXTmdhTVVXUQ?oc=5",
+      "source": "Brownwood News",
+      "feed": "Google News",
+      "published": "2026-12-09T04:42:54+00:00",
+      "category": "行业动态",
+      "region": "国际 / 未识别",
+      "sector": "综合项目",
+      "image": "https://dehayf5mhw1h7.cloudfront.net/wp-content/uploads/sites/1378/2026/12/08224043/early-city-council-1024x576.jpg",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
+    },
+    {
       "id": "08dd82bbfb2b6790",
       "title": "Blount County Planning Commission approved recommending some development delays",
       "summary": "Blount County Planning Commission approved recommending some development delays WBIR",
@@ -7881,6 +8730,20 @@ window.ARCH_RADAR_DATA = {
       "image_checked_at": "2026-12-10T05:02:37+00:00"
     },
     {
+      "id": "032640057ca4592f",
+      "title": "Organizers celebrate 100 days until soccer kicks off at the new Amway Stadium",
+      "summary": "Organizers celebrate 100 days until soccer kicks off at the new Amway Stadium FOX 17 West Michigan News",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVVJNZFJaemFPSHJQT25aLUkyOUNCa3cycDZxOTV6VE1aWWJjTDRjZDJ6YldLa2ZQS2Z6VUZsUTRKdDlRc2txU2FFVDFqemtueWE5cWk0WXcwVEw3cE1mZUthaWRJSjI3LTduRmhQa05ld0tpRmhldlU0V1JiRzh4aE1RMGVuZHlXekNseXhYZ1BMNEVtRU9yRnV6YjhxdU9NLVg4ZERZaXpwaXNwZ3hmdU5tNkxBVGhiTWE5R0gzSnJ0MHdycUFSUDdTRFlPYkU?oc=5",
+      "source": "FOX 17 West Michigan News",
+      "feed": "Google News",
+      "published": "2026-12-09T02:11:54+00:00",
+      "category": "行业动态",
+      "region": "美国中西部",
+      "sector": "体育",
+      "image": "https://ewscripps.brightspotcdn.com/dims4/default/c68fee7/2147483647/strip/true/crop/4032x2117+0+454/resize/1200x630!/quality/90/?url=http%3A%2F%2Fewscripps-brightspot.s3.amazonaws.com%2Fe3%2F94%2F49eb4f3e4e79956d819fce3b8273%2Famway-stadium.jpg",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
+    },
+    {
       "id": "177723c6bdfe5514",
       "title": "Las Vegas-area school breaks ground on $10.5M performing arts center – KLAS",
       "summary": "Las Vegas-area school breaks ground on $10.5M performing arts center – KLAS KLAS 8 News Now",
@@ -7895,18 +8758,18 @@ window.ARCH_RADAR_DATA = {
       "image_checked_at": "2026-12-13T05:37:32+00:00"
     },
     {
-      "id": "7c0ba8f01db379c2",
+      "id": "559676510fff47c4",
       "title": "China’s Hygon to unveil new GPU that rivals ‘international mainstream’ products",
       "summary": "China’s Hygon to unveil new GPU that rivals ‘international mainstream’ products South China Morning Post",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNGJEWmlMeU5WM3hzS1gteU9LX1g4V1E2c1hNWUVBMF9vRzlUTkdVSENFRkpsUTFsSEc5RWV4OFZ6NlVKVkxQSEtTMV9ncmN5TmQwRUc1NnFCbEVfZDhQWjVuWExPLVVFWklibHdEU281a21GZVVINUtCTDk1ZEZUQnphbEJQdzVwR3lPSU1BWkJBMUVJazVmcVZOY1o2WUdmZHk0c2JsX1NlNFc5R0tkWmdEcHdhR2pqdTlJ0gG7AUFVX3lxTE00YkRaaUx5TlYzeHNLWC15T0tfWDhXUTZzWE1ZRUEwX29HOVROR1VIQ0VGSmxRMWxIRzlFZXg4Vno2VUpWTFBIS1MxX2dyY3lOZDBFRzU2cUJsRV9kOFBaNW5YTE8tVUVaSWJsd0RTbzVrbUZlVUg1S0JMOTVkRlRCemFsQlB3NXBHeU9JTUFaQkExRUlrNWZxVk5jWjZZR2ZkeTRzYmxfU2U0VzlHS2RaZ0Rwd2FHamp1OUk?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMFN5YmRibWxxRmtUanVHa0hjeVpFN0otRVFtdEhVdVRMektJNkFlNW1RdTFRYlVCNng0UXUzU19FdW9ybzYwTzJiU1lEMHZ1SEFWdXVIamM3OU5QVC1pVWhjOW1hU1NwRnBLeFgxWFVKZS0zSjZMYmRQMlF1Wno3SUQwc2NtZVBFTnFpdVJPTmtWTTRCOXVBdUFpNVA2bTRHVWh4TVFpMUFGcl9FOHJRa05KSVRTZDlWWnJr0gG7AUFVX3lxTE00YkRaaUx5TlYzeHNLWC15T0tfWDhXUTZzWE1ZRUEwX29HOVROR1VIQ0VGSmxRMWxIRzlFZXg4Vno2VUpWTFBIS1MxX2dyY3lOZDBFRzU2cUJsRV9kOFBaNW5YTE8tVUVaSWJsd0RTbzVrbUZlVUg1S0JMOTVkRlRCemFsQlB3NXBHeU9JTUFaQkExRUlrNWZxVk5jWjZZR2ZkeTRzYmxfU2U0VzlHS2RaZ0Rwd2FHamp1OUk?oc=5",
       "source": "South China Morning Post",
       "feed": "Google News",
       "published": "2026-12-09T02:00:36+00:00",
       "category": "设计发布",
       "region": "国际 / 未识别",
       "sector": "综合项目",
-      "image": "",
-      "image_checked_at": "2026-12-11T07:08:45+00:00"
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/09/b3cdcfc0-24c8-4efd-8b22-46271400bf36_95ee0ef5.jpg?itok=wGpbECmI&v=1796781628",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "da9b1d4601dc32e0",
@@ -8298,6 +9161,20 @@ window.ARCH_RADAR_DATA = {
       "sector": "住宅",
       "image": "https://dcusoqhsuupgy.cloudfront.net/cover/Q7Gne000_cover_with_play_icon.jpg",
       "image_checked_at": "2026-12-10T05:02:37+00:00"
+    },
+    {
+      "id": "a9785a42139e1bc6",
+      "title": "NFL-backed flag football league plans to build stadium at former Lincoln Yards",
+      "summary": "NFL-backed flag football league plans to build stadium at former Lincoln Yards Chicago Sun-Times",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVU5wazZCakZKbEw5YWtncmFnR2JrZDZkUXJjY192NklPdGhZR2Rac2ZzMmdJcUpSbTlpamVMUHFlWU8xZ2VhZlBhRTV5LXFqdjdwa3JxdWw1UDdRWUYzRGJJMW1aTHNhclViZWZLbTVyVlR6em5jUEgzNEo4NXNBMzJCQkRKRm05ZGpTYmhSR3JBenptQnZEb3JBQUNfQW9sUXRyRnVPcEVCaklqZmlQbm84THBMUW55?oc=5",
+      "source": "Chicago Sun-Times",
+      "feed": "Google News",
+      "published": "2026-12-08T22:35:00+00:00",
+      "category": "行业动态",
+      "region": "美国中西部",
+      "sector": "体育",
+      "image": "https://cst.brightspotcdn.com/dims4/default/f8850e8/2147483647/strip/true/crop/3000x1713+0+91/resize/1461x834!/quality/90/?url=https%3A%2F%2Fchorus-production-cst-web.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fba%2Fe8%2F058ff2d3460bb5e52087c24cabf5%2Fwatchdogs-062225-9.jpg",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "9944bacb08d391fd",
@@ -8746,6 +9623,20 @@ window.ARCH_RADAR_DATA = {
       "sector": "综合项目",
       "image": "https://cdn.rt.emap.com/wp-content/uploads/sites/4/2026/12/08155501/Exchequer-Court-Tower-Outline-560x315.png",
       "image_checked_at": "2026-12-09T00:42:16+00:00"
+    },
+    {
+      "id": "392e953a6acca5c9",
+      "title": "Assigned by the President of the Republic, the Minister of Health Participates in the Groundbreaking Ceremony for the General Hospital Rehabilitation Project in Uganda",
+      "summary": "Assigned by the President of the Republic, the Minister of Health Participates in the Groundbreaking Ceremony for the General Hospital Rehabilitation Project in Uganda الإذاعة الجزائرية |",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBwMFBpRWhuWER3QXVrUVkzWklfTXdxRzlta0RZTHRGWVR5c3ZxeERCOTlSRTlvdEQteWMxWGpPbHJodTRDRTI5cWxHLVdlNERoOVlHM0RB?oc=5",
+      "source": "الإذاعة الجزائرية |",
+      "feed": "Google News",
+      "published": "2026-12-08T17:50:00+00:00",
+      "category": "开工建设",
+      "region": "国际 / 未识别",
+      "sector": "医疗",
+      "image": "https://news.radioalgerie.dz/sites/default/data/2026-12/sht_awghnda.jpg",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "d2f75163d0e571a5",
@@ -9363,6 +10254,20 @@ window.ARCH_RADAR_DATA = {
       "image_checked_at": "2026-12-09T00:42:16+00:00"
     },
     {
+      "id": "77dbcca055b9e14a",
+      "title": "Council fast-tracks rezoning for new hospital in Newton",
+      "summary": "Council fast-tracks rezoning for new hospital in Newton City of Surrey",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUS1RTUlEeGF5by12VUp4cWtqQk5BU1ZNM0w5T1JYUkEwd3JPX0d0RmJiN0ZHWEFHR2g1c0p2T2EybjlnZWNnTW53b2JkRmZqbVZFLURHOWNIcEhXcWJaRUg2Y3ZPVmxMMUNBQnhhRW1JdWFoLWxneFk3X05HbkhjMTRYWWlfQ1otcGdFUENhLWU?oc=5",
+      "source": "City of Surrey",
+      "feed": "Google News",
+      "published": "2026-12-08T14:07:49+00:00",
+      "category": "行业动态",
+      "region": "国际 / 未识别",
+      "sector": "医疗",
+      "image": "https://www.surrey.ca/sites/default/files/styles/metatag_facebook/public/2025-04/CityHallDusk.jpg?h=6c17740b&itok=1Di9Ckwv",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
+    },
+    {
       "id": "2d0a8b89d5406c03",
       "title": "New building additions in store for two IPSD 204 schools",
       "summary": "New building additions in store for two IPSD 204 schools NCTV17",
@@ -9891,20 +10796,6 @@ window.ARCH_RADAR_DATA = {
       "image_checked_at": "2026-12-09T00:42:16+00:00"
     },
     {
-      "id": "d88c16d489e34216",
-      "title": "TSMC announces $265B investment plan, breaks ground on fifth Arizona fab",
-      "summary": "TSMC announces $265B investment plan, breaks ground on fifth Arizona fab megaproject.com",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZjREakY3aU5sbVlkU08xa0d5c0hEZGxLSUtvbkFoMEF3ZlF4NlZNNkNHampxX2JuMTVyZlZZLVc0eVUxczdVS2JadGY4ak1lLTJIWkZiSi0wVWhfYjRER3ZzNzVQRlNRTWItTTZwZEZ0MU9JZmZWT3pPamxOQXFPS0xZVXBGYy0xZEFNUXU5bEpOeE1QekpxMUg5TlMyMnJKUUs3b1ZrSHZTRWdTWlE?oc=5",
-      "source": "megaproject.com",
-      "feed": "Google News",
-      "published": "2026-12-08T08:00:00+00:00",
-      "category": "开工建设",
-      "region": "美国其他",
-      "sector": "综合项目",
-      "image": "https://ik.imagekit.io/megaproject/mixed-use/mixed-use-5.webp?tr=w-600,f-auto",
-      "image_checked_at": "2026-12-13T05:37:32+00:00"
-    },
-    {
       "id": "e86bfbcb3e638c7c",
       "title": "Navajo Code Talker Museum Groundbreaking Ceremony",
       "summary": "Navajo Code Talker Museum Groundbreaking Ceremony Marines.mil",
@@ -9916,6 +10807,20 @@ window.ARCH_RADAR_DATA = {
       "region": "国际 / 未识别",
       "sector": "文化公共",
       "image": "",
+      "image_checked_at": "2026-12-13T05:37:32+00:00"
+    },
+    {
+      "id": "d88c16d489e34216",
+      "title": "TSMC announces $265B investment plan, breaks ground on fifth Arizona fab",
+      "summary": "TSMC announces $265B investment plan, breaks ground on fifth Arizona fab megaproject.com",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZjREakY3aU5sbVlkU08xa0d5c0hEZGxLSUtvbkFoMEF3ZlF4NlZNNkNHampxX2JuMTVyZlZZLVc0eVUxczdVS2JadGY4ak1lLTJIWkZiSi0wVWhfYjRER3ZzNzVQRlNRTWItTTZwZEZ0MU9JZmZWT3pPamxOQXFPS0xZVXBGYy0xZEFNUXU5bEpOeE1QekpxMUg5TlMyMnJKUUs3b1ZrSHZTRWdTWlE?oc=5",
+      "source": "megaproject.com",
+      "feed": "Google News",
+      "published": "2026-12-08T08:00:00+00:00",
+      "category": "开工建设",
+      "region": "美国其他",
+      "sector": "综合项目",
+      "image": "https://ik.imagekit.io/megaproject/mixed-use/mixed-use-5.webp?tr=w-600,f-auto",
       "image_checked_at": "2026-12-13T05:37:32+00:00"
     },
     {
@@ -10346,6 +11251,20 @@ window.ARCH_RADAR_DATA = {
       "sector": "文化公共",
       "image": "https://bloximages.newyork1.vip.townnews.com/wqow.com/content/tncms/assets/v3/editorial/7/bb/7bb887d0-fc16-42b8-8b42-8ec3cead58d2/6b1742d55ca7d.image.jpg?crop=1662%2C873%2C0%2C187&resize=1200%2C630&order=crop%2Cresize",
       "image_checked_at": "2026-12-08T03:32:28+00:00"
+    },
+    {
+      "id": "53d82c67d21ad90e",
+      "title": "Everett mayor believes AquaSox could play at new stadium in 2028",
+      "summary": "Everett mayor believes AquaSox could play at new stadium in 2028 KOMO",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPUWt0MWdnWnUtWUFlbTRyUUpKSFhQblI4WTYzdkduM0JseXJHMUpwd2IzNUstY2RZWV9zcURVblR3RGNiTktUMmxWZWxuWGJ3NVlPMFBvWHAtXzBUa3hYV21RbzVoak1Fd3l4eEJ3SU9jU2VZLXd0Y3dJSFZiUkJaVkZnY0Vfb0M2Mm9seURGVTVyMVR0RnFlMmNSYzhaaVRiZ0ZZbHdxeXQ2MjlWZEtmRkpFVnVNNVFVVnVlc2tQaXplMno0Wk94YVNiRlRKTnZEWW5aT2F5dGtVVnZDalR0T2ZqMnFMLUczdTVkNlg4MENoaDBDUEVhTExuU1VTMTQ2dmNYbTZheXJTUzZO?oc=5",
+      "source": "KOMO",
+      "feed": "Google News",
+      "published": "2026-12-08T00:37:11+00:00",
+      "category": "行业动态",
+      "region": "国际 / 未识别",
+      "sector": "体育",
+      "image": "https://komonews.com/resources/media2/16x9/1280/1320/center/90/ec7bf21a-6f40-4389-b855-5083dd9062dd-FTP2TYLER11PPKGAQUASOXSTADIUMVOTEARP.movframe925.png",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "5f3677a853d7ca41",
@@ -11972,7 +12891,8 @@ window.ARCH_RADAR_DATA = {
       "category": "行业动态",
       "region": "国际 / 未识别",
       "sector": "综合项目",
-      "image": ""
+      "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/Sudeshna%20Shireen%20Chowdhury%20is%20changing%20the%20face%20of%20architecture.png",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "26f55e3a81a586eb",
@@ -12014,7 +12934,7 @@ window.ARCH_RADAR_DATA = {
       "region": "国际 / 未识别",
       "sector": "文化公共",
       "image": "",
-      "image_checked_at": "2026-12-08T03:32:28+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "3b660165d0ae65e0",
@@ -12056,7 +12976,7 @@ window.ARCH_RADAR_DATA = {
       "region": "国际 / 未识别",
       "sector": "综合项目",
       "image": "",
-      "image_checked_at": "2026-12-10T05:02:37+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "1e6b3c8c4ffcd1ae",
@@ -12138,7 +13058,7 @@ window.ARCH_RADAR_DATA = {
       "region": "国际 / 未识别",
       "sector": "综合项目",
       "image": "",
-      "image_checked_at": "2026-12-08T03:32:28+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "4c72d61f2ca9e3c0",
@@ -12205,7 +13125,7 @@ window.ARCH_RADAR_DATA = {
       "region": "爱荷华",
       "sector": "交通基础设施",
       "image": "",
-      "image_checked_at": "2026-12-08T03:32:28+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "221894ee79677353",
@@ -12219,7 +13139,7 @@ window.ARCH_RADAR_DATA = {
       "region": "美国中西部",
       "sector": "综合项目",
       "image": "",
-      "image_checked_at": "2026-12-08T03:32:28+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "78024943124c845f",
@@ -12273,7 +13193,8 @@ window.ARCH_RADAR_DATA = {
       "category": "行业动态",
       "region": "国际 / 未识别",
       "sector": "综合项目",
-      "image": ""
+      "image": "https://biz.chosun.com/resizer/v2/CYQZUQ7ZOVHJLME3VPYPKPECGM.jpg?auth=f2df7e26405c1d56f1f2bfd89d98c93f4cc2e07a559be79000bb16402b08169c&width=1200&height=630&smart=true",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "97a6ff0ea9d11539",
@@ -12300,7 +13221,8 @@ window.ARCH_RADAR_DATA = {
       "category": "行业动态",
       "region": "国际 / 未识别",
       "sector": "医疗",
-      "image": ""
+      "image": "https://s.yimg.com/lo/mysterio/api/430cf7b166abb060433f43b95d4c77052b212eff767dbe76eb99a3cbf8ce2c9a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_vancouver_sun_articles_512%2Fea5e492e07d7678ce21af1c2350bf5f7.jpg",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "8c5067429f667fb8",
@@ -12328,7 +13250,7 @@ window.ARCH_RADAR_DATA = {
       "region": "国际 / 未识别",
       "sector": "综合项目",
       "image": "",
-      "image_checked_at": "2026-12-10T05:02:37+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "ca6e049c3047177d",
@@ -12342,7 +13264,7 @@ window.ARCH_RADAR_DATA = {
       "region": "国际 / 未识别",
       "sector": "综合项目",
       "image": "",
-      "image_checked_at": "2026-12-10T05:02:37+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "30ed3a5277695de8",
@@ -12355,7 +13277,8 @@ window.ARCH_RADAR_DATA = {
       "category": "开工建设",
       "region": "国际 / 未识别",
       "sector": "教育",
-      "image": ""
+      "image": "",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "570790481b67fe50",
@@ -12383,7 +13306,7 @@ window.ARCH_RADAR_DATA = {
       "region": "美国其他",
       "sector": "综合项目",
       "image": "",
-      "image_checked_at": "2026-12-10T05:02:37+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "7c474ab4f6fa178e",
@@ -12397,7 +13320,7 @@ window.ARCH_RADAR_DATA = {
       "region": "国际 / 未识别",
       "sector": "综合项目",
       "image": "",
-      "image_checked_at": "2026-12-10T05:02:37+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "f9431783a82fa52f",
@@ -12411,7 +13334,7 @@ window.ARCH_RADAR_DATA = {
       "region": "国际 / 未识别",
       "sector": "综合项目",
       "image": "",
-      "image_checked_at": "2026-12-08T03:32:28+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "f09810cc540d8fce",
@@ -12452,7 +13375,8 @@ window.ARCH_RADAR_DATA = {
       "category": "设计发布",
       "region": "美国中西部",
       "sector": "综合项目",
-      "image": ""
+      "image": "https://chicagoyimby.com/wp-content/uploads/2026/12/Foundry-Park-03-scaled.jpg",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "4ed05b39639cd5b1",
@@ -12522,7 +13446,7 @@ window.ARCH_RADAR_DATA = {
       "region": "国际 / 未识别",
       "sector": "综合项目",
       "image": "",
-      "image_checked_at": "2026-12-08T03:32:28+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "f8e1967865a22b3f",
@@ -12562,7 +13486,8 @@ window.ARCH_RADAR_DATA = {
       "category": "开工建设",
       "region": "美国其他",
       "sector": "文化公共",
-      "image": ""
+      "image": "https://bloximages.chicago2.vip.townnews.com/ottumwacourier.com/content/tncms/assets/v3/editorial/f/46/f4638edf-16ec-57f6-88a9-55313aa93130/6b0f1b8e8e0d0.image.jpg?crop=1763%2C926%2C0%2C124&resize=1200%2C630&order=crop%2Cresize",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "48333aad0f8b027e",
@@ -12672,7 +13597,7 @@ window.ARCH_RADAR_DATA = {
       "region": "美国中西部",
       "sector": "医疗",
       "image": "",
-      "image_checked_at": "2026-12-09T00:42:16+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "4c52c99663437589",
@@ -12700,7 +13625,7 @@ window.ARCH_RADAR_DATA = {
       "region": "国际 / 未识别",
       "sector": "综合项目",
       "image": "",
-      "image_checked_at": "2026-12-10T05:02:37+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "7bf27f5074dfc16d",
@@ -12714,7 +13639,7 @@ window.ARCH_RADAR_DATA = {
       "region": "国际 / 未识别",
       "sector": "综合项目",
       "image": "",
-      "image_checked_at": "2026-12-08T03:32:28+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "c1e5dd71e34da726",
@@ -12770,7 +13695,7 @@ window.ARCH_RADAR_DATA = {
       "region": "国际 / 未识别",
       "sector": "综合项目",
       "image": "",
-      "image_checked_at": "2026-12-09T00:42:16+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "4cac00be7741827f",
@@ -12784,7 +13709,7 @@ window.ARCH_RADAR_DATA = {
       "region": "美国其他",
       "sector": "文化公共",
       "image": "",
-      "image_checked_at": "2026-12-10T05:02:37+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "2a557f3f42f914f7",
@@ -12894,7 +13819,8 @@ window.ARCH_RADAR_DATA = {
       "category": "项目竣工",
       "region": "国际 / 未识别",
       "sector": "综合项目",
-      "image": ""
+      "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Buick-GL8-Encasa-.jpg",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "e096f68a697ab82a",
@@ -12936,7 +13862,7 @@ window.ARCH_RADAR_DATA = {
       "region": "美国中西部",
       "sector": "住宅",
       "image": "",
-      "image_checked_at": "2026-12-10T05:02:37+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "2a6e028923b8cc8e",
@@ -12992,7 +13918,7 @@ window.ARCH_RADAR_DATA = {
       "region": "美国其他",
       "sector": "交通基础设施",
       "image": "",
-      "image_checked_at": "2026-12-09T00:42:16+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "562b19e0c98ca225",
@@ -13050,6 +13976,20 @@ window.ARCH_RADAR_DATA = {
       "image_checked_at": "2026-12-08T03:32:28+00:00"
     },
     {
+      "id": "c9f45c8d29b7773d",
+      "title": "President William Samoei Ruto inspects the Marimanti Affordable Housing Project in Tharaka Nithi County.",
+      "summary": "President William Samoei Ruto inspects the Marimanti Affordable Housing Project in Tharaka Nithi County. Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPOHp0VGNfTm1OY05CQTJLZjdJQVdXT2RxOXRpYW9zZnRTT3RsTHJzUnBXN08wdFVsN3hrUFpuWDI5Zm9GQ3psRDlwSVlYYVA1VGd5LXl4RG1JVW9uVmxDSzJ6RUNZTmNqblNlbXdRa1JBanp6SXlqeE01ZDVIR0c1alo3X3l1UGRiaEczcVNjQXBabnZWSlJVT0lXMVJEa3o1R05URkFSZXhuckRaT1oxRXo3S1V6Y0w0ZWh5VkEwSkdUV3htZmNfY0YweFhpd3VwMFFKdGhTWVZPOXo3?oc=5",
+      "source": "Facebook",
+      "feed": "Google News",
+      "published": "2026-12-05T09:50:50+00:00",
+      "category": "行业动态",
+      "region": "国际 / 未识别",
+      "sector": "住宅",
+      "image": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.99422-6/934305841_1692542719176386_3465521272513332884_n.png?stp=dst-jpg_tt6&cstp=mx1280x854&ctp=p600x600&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cae128&_nc_ohc=beuLHbULvREQ7kNvwGn5YEI&_nc_oc=AdoyxPbEjb8fokVepyc2Z9S3ozIrJoC13cHZWv5raRu5LMVhngDt3iwS5wk8FEusgNM&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=RAXUNi6tbMPi3SFCagyUig&_nc_ss=7b30f&oh=00_AQXS8MOLwbgbo9BBTYjMC8MmG0vlpmgJ1-J3-yrNuZKqDQ&oe=6B253FCA",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
+    },
+    {
       "id": "3250973422e59e2d",
       "title": "Johnstone photographic history book back in stock at museum",
       "summary": "Johnstone photographic history book back in stock at museum Renfrewshire 24 News",
@@ -13076,6 +14016,20 @@ window.ARCH_RADAR_DATA = {
       "sector": "文化公共",
       "image": "https://images.highwise.com/stories/498753-1796461879043.jpg",
       "image_checked_at": "2026-12-06T14:59:11+00:00"
+    },
+    {
+      "id": "f24868f38707ff6c",
+      "title": "President William Samoei Ruto inspects the Marimanti Affordable Housing Project.",
+      "summary": "President William Samoei Ruto inspects the Marimanti Affordable Housing Project. Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNa1NETHJtV3RtWWNIbTBJcGdoQXdWTlVPaEtlS1Q0bVAwMTZjajZaOUxVSlR0UkJfUXlHQjZsNlp1TUxLcjFGNzU4R2JiaHhqTE94OVB5NFhXVFFHeGYxWTNBTmk0T1FtcTJabEJBZGF1U0IyWFF3QndfRW5YRGNuWnVpTGJtaWQyeEYzUkNFZTlvUkJydTVCbXhzTjhjOFVmS2R4NVpWRnkzdGR0Z2hzbEpIUmcyWHZ4UUV6RkZRSDNHb3FaVGcybDQySUZRNDV0N3owVElpTnE2dHA3SXc?oc=5",
+      "source": "Facebook",
+      "feed": "Google News",
+      "published": "2026-12-05T09:05:51+00:00",
+      "category": "行业动态",
+      "region": "国际 / 未识别",
+      "sector": "住宅",
+      "image": "https://scontent-iad3-2.xx.fbcdn.net/v/t15.5256-10/944780888_1999527447686032_7137785707360038482_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=a27664&_nc_ohc=QVz1tDYHPngQ7kNvwFevM2I&_nc_oc=AdpeglxwM_FxOMkXC1SQ8RuoW1YyJIkUWpK4BIwezGVgYgTIVs-X6vX_DQaAhO1d_5s&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=LEFPAYXNp2xwWSfwZR6x1w&_nc_ss=7b30f&oh=00_AQVaw6NtWeMq04HwVKzDS0Z6o2qAQzrRTMGELvteeLA8Ow&oe=6B25332B",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "8df7457e399fbe07",
@@ -13117,7 +14071,7 @@ window.ARCH_RADAR_DATA = {
       "region": "国际 / 未识别",
       "sector": "综合项目",
       "image": "",
-      "image_checked_at": "2026-12-10T05:02:37+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "2ac3a8cb5d292acf",
@@ -13158,7 +14112,7 @@ window.ARCH_RADAR_DATA = {
       "region": "国际 / 未识别",
       "sector": "体育",
       "image": "",
-      "image_checked_at": "2026-12-08T03:32:28+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "2b83aad1c4bbb644",
@@ -13186,7 +14140,7 @@ window.ARCH_RADAR_DATA = {
       "region": "国际 / 未识别",
       "sector": "文化公共",
       "image": "",
-      "image_checked_at": "2026-12-09T00:42:16+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "f5cff56a2305fb8e",
@@ -13242,7 +14196,7 @@ window.ARCH_RADAR_DATA = {
       "region": "国际 / 未识别",
       "sector": "住宅",
       "image": "",
-      "image_checked_at": "2026-12-09T00:42:16+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "003c302d6dc0c3c5",
@@ -13437,7 +14391,8 @@ window.ARCH_RADAR_DATA = {
       "category": "行业动态",
       "region": "美国其他",
       "sector": "住宅",
-      "image": ""
+      "image": "https://ik.imagekit.io/megaproject/skyscraper/skyscraper-7.webp?tr=w-600,f-auto",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "1e0eac78d152d328",
@@ -13688,7 +14643,8 @@ window.ARCH_RADAR_DATA = {
       "category": "行业动态",
       "region": "国际 / 未识别",
       "sector": "住宅",
-      "image": ""
+      "image": "https://img.hoodline.com/2026/12/san-jose-waives-construction-taxes-on-fully-affordable-housing-projects.webp",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "62c704124cb504b2",
@@ -13702,7 +14658,7 @@ window.ARCH_RADAR_DATA = {
       "region": "美国中西部",
       "sector": "体育",
       "image": "",
-      "image_checked_at": "2026-12-09T00:42:16+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "f5d630bccae2b0e2",
@@ -13730,7 +14686,7 @@ window.ARCH_RADAR_DATA = {
       "region": "国际 / 未识别",
       "sector": "体育",
       "image": "",
-      "image_checked_at": "2026-12-09T00:42:16+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "94a73d99057c5539",
@@ -13758,7 +14714,7 @@ window.ARCH_RADAR_DATA = {
       "region": "爱荷华",
       "sector": "体育",
       "image": "",
-      "image_checked_at": "2026-12-08T03:32:28+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "e898ef6841b7f8b7",
@@ -13772,7 +14728,7 @@ window.ARCH_RADAR_DATA = {
       "region": "国际 / 未识别",
       "sector": "综合项目",
       "image": "",
-      "image_checked_at": "2026-12-09T00:42:16+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "234d83d0a6747bef",
@@ -13800,7 +14756,7 @@ window.ARCH_RADAR_DATA = {
       "region": "国际 / 未识别",
       "sector": "综合项目",
       "image": "",
-      "image_checked_at": "2026-12-09T00:42:16+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "9f687c724d4483ec",
@@ -13814,7 +14770,7 @@ window.ARCH_RADAR_DATA = {
       "region": "国际 / 未识别",
       "sector": "综合项目",
       "image": "",
-      "image_checked_at": "2026-12-09T00:42:16+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "323c48341df8a6dc",
@@ -13856,7 +14812,7 @@ window.ARCH_RADAR_DATA = {
       "region": "美国中西部",
       "sector": "体育",
       "image": "",
-      "image_checked_at": "2026-12-09T00:42:16+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "11828b138da00bfc",
@@ -13911,7 +14867,8 @@ window.ARCH_RADAR_DATA = {
       "category": "行业动态",
       "region": "美国中西部",
       "sector": "体育",
-      "image": ""
+      "image": "https://nbcsports.brightspotcdn.com/dims4/default/65835e5/2147483647/strip/true/crop/6144x3456+0+0/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F28%2F39%2Fd9060e924122a4a5f862a5487670%2Fhttps-delivery-gettyimages.com%2Fdownloads%2F2266875065",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "b3269c0875fb4d4e",
@@ -13925,7 +14882,7 @@ window.ARCH_RADAR_DATA = {
       "region": "美国中西部",
       "sector": "综合项目",
       "image": "",
-      "image_checked_at": "2026-12-10T05:02:37+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "c66d1c4863cd53f3",
@@ -13966,7 +14923,7 @@ window.ARCH_RADAR_DATA = {
       "region": "美国中西部",
       "sector": "体育",
       "image": "",
-      "image_checked_at": "2026-12-09T00:42:16+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "9b5f74fb2fe7186d",
@@ -14008,7 +14965,7 @@ window.ARCH_RADAR_DATA = {
       "region": "国际 / 未识别",
       "sector": "体育",
       "image": "",
-      "image_checked_at": "2026-12-09T00:42:16+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "b5b9346230dc1cf6",
@@ -14021,7 +14978,8 @@ window.ARCH_RADAR_DATA = {
       "category": "行业动态",
       "region": "国际 / 未识别",
       "sector": "住宅",
-      "image": ""
+      "image": "https://townsquare.media/site/1098/files/2026/09/attachment-housing-3-1.png?w=1200&q=75&format=natural",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "c9a819e380c2a47e",
@@ -14049,7 +15007,7 @@ window.ARCH_RADAR_DATA = {
       "region": "国际 / 未识别",
       "sector": "综合项目",
       "image": "",
-      "image_checked_at": "2026-12-09T00:42:16+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "8c59374006146ba2",
@@ -14147,7 +15105,7 @@ window.ARCH_RADAR_DATA = {
       "region": "美国其他",
       "sector": "住宅",
       "image": "",
-      "image_checked_at": "2026-12-09T00:42:16+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "022636e3f1dad625",
@@ -14203,7 +15161,7 @@ window.ARCH_RADAR_DATA = {
       "region": "国际 / 未识别",
       "sector": "教育",
       "image": "",
-      "image_checked_at": "2026-12-09T00:42:16+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "d71a0481b86f6f90",
@@ -14217,7 +15175,7 @@ window.ARCH_RADAR_DATA = {
       "region": "国际 / 未识别",
       "sector": "综合项目",
       "image": "",
-      "image_checked_at": "2026-12-08T03:32:28+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "8520c0a43e563a84",
@@ -14384,7 +15342,7 @@ window.ARCH_RADAR_DATA = {
       "region": "美国其他",
       "sector": "综合项目",
       "image": "",
-      "image_checked_at": "2026-12-08T03:32:28+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "b371b6ce213d81c8",
@@ -14426,7 +15384,7 @@ window.ARCH_RADAR_DATA = {
       "region": "国际 / 未识别",
       "sector": "交通基础设施",
       "image": "",
-      "image_checked_at": "2026-12-08T03:32:28+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "9ec135a4b6b9c310",
@@ -14454,7 +15412,7 @@ window.ARCH_RADAR_DATA = {
       "region": "美国中西部",
       "sector": "城市更新",
       "image": "",
-      "image_checked_at": "2026-12-08T03:32:28+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "79b3901dc252bcc8",
@@ -14467,8 +15425,8 @@ window.ARCH_RADAR_DATA = {
       "category": "开工建设",
       "region": "国际 / 未识别",
       "sector": "住宅",
-      "image": "",
-      "image_checked_at": "2026-12-08T03:32:28+00:00"
+      "image": "https://www.oregonlive.com/resizer/v2/QCJMNMIBDFCBZAHYEPWPE6WTD4.jpg?auth=3a9bb24cd42dec7a59185c93c924cbf7693f542f4fd9e0719f32a4770e51ae49&width=1280&smart=true",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "72a6c327e6548907",
@@ -14552,7 +15510,7 @@ window.ARCH_RADAR_DATA = {
       "region": "美国中西部",
       "sector": "城市更新",
       "image": "",
-      "image_checked_at": "2026-12-08T03:32:28+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "91fdd3e96e6a2dfc",
@@ -14566,7 +15524,7 @@ window.ARCH_RADAR_DATA = {
       "region": "美国中西部",
       "sector": "教育",
       "image": "",
-      "image_checked_at": "2026-12-08T03:32:28+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "c31d5ec7c8b95c4d",
@@ -14607,7 +15565,7 @@ window.ARCH_RADAR_DATA = {
       "region": "国际 / 未识别",
       "sector": "综合项目",
       "image": "",
-      "image_checked_at": "2026-12-08T03:32:28+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "351731ba10839021",
@@ -14649,7 +15607,7 @@ window.ARCH_RADAR_DATA = {
       "region": "爱荷华",
       "sector": "综合项目",
       "image": "",
-      "image_checked_at": "2026-12-08T03:32:28+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "a935b5e3331f3b97",
@@ -14747,7 +15705,7 @@ window.ARCH_RADAR_DATA = {
       "region": "国际 / 未识别",
       "sector": "教育",
       "image": "",
-      "image_checked_at": "2026-12-09T00:42:16+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "29f06e298faf80cf",
@@ -14787,7 +15745,8 @@ window.ARCH_RADAR_DATA = {
       "category": "审批落地",
       "region": "国际 / 未识别",
       "sector": "体育",
-      "image": ""
+      "image": "https://wjla.com/resources/media2/16x9/1140/1320/134x8/90/7a2af65c-2653-40f2-9142-c63f488d750e-Screenshot20261203190020.png",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "0fbd5db1434aa399",
@@ -14898,7 +15857,7 @@ window.ARCH_RADAR_DATA = {
       "region": "国际 / 未识别",
       "sector": "文化公共",
       "image": "",
-      "image_checked_at": "2026-12-09T00:42:16+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "7a554fd92f2dfe0e",
@@ -14912,7 +15871,21 @@ window.ARCH_RADAR_DATA = {
       "region": "国际 / 未识别",
       "sector": "交通基础设施",
       "image": "",
-      "image_checked_at": "2026-12-09T00:42:16+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
+    },
+    {
+      "id": "7fd4c1dd55762424",
+      "title": "Fujitsu accelerates transformer-based LLMs up to 10x with new AI architecture and model conversion technology",
+      "summary": "Fujitsu accelerates transformer-based LLMs up to 10x with new AI architecture and model conversion technology Fujitsu Global",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ieDlRcU1jV3J2VnV0clFCNlNkd01ocktMeGFFNG1ZRDh6eHVjT0ZpbWtFS05hbGx3ZTFoTk1uQzlScDNwUmx5Vkp0REkxeTVjUkhhemFheGRkeUxNNlE1WDVndnc?oc=5",
+      "source": "Fujitsu Global",
+      "feed": "Google News",
+      "published": "2026-12-04T08:00:00+00:00",
+      "category": "行业动态",
+      "region": "国际 / 未识别",
+      "sector": "综合项目",
+      "image": "",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "96b2fee18d84d3b0",
@@ -14926,7 +15899,7 @@ window.ARCH_RADAR_DATA = {
       "region": "国际 / 未识别",
       "sector": "交通基础设施",
       "image": "",
-      "image_checked_at": "2026-12-08T03:32:28+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "c49fb122e05955d9",
@@ -14954,7 +15927,7 @@ window.ARCH_RADAR_DATA = {
       "region": "爱荷华",
       "sector": "住宅",
       "image": "",
-      "image_checked_at": "2026-12-08T03:32:28+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "992cccc0eb39b594",
@@ -14968,7 +15941,7 @@ window.ARCH_RADAR_DATA = {
       "region": "国际 / 未识别",
       "sector": "综合项目",
       "image": "",
-      "image_checked_at": "2026-12-08T03:32:28+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "e1dfd2924341ab6c",
@@ -15118,7 +16091,8 @@ window.ARCH_RADAR_DATA = {
       "category": "竞赛招标",
       "region": "国际 / 未识别",
       "sector": "综合项目",
-      "image": ""
+      "image": "https://mmx.prnewswire.com/media/MS2046419/image.jpg?id=OA3114599&p=facebook",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "9d52e90c56ba2fad",
@@ -15202,7 +16176,7 @@ window.ARCH_RADAR_DATA = {
       "region": "国际 / 未识别",
       "sector": "综合项目",
       "image": "",
-      "image_checked_at": "2026-12-08T03:32:28+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "4bb50542787dc652",
@@ -15271,7 +16245,8 @@ window.ARCH_RADAR_DATA = {
       "category": "行业动态",
       "region": "美国其他",
       "sector": "住宅",
-      "image": ""
+      "image": "",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "8d913ba14cfc9aee",
@@ -15285,7 +16260,7 @@ window.ARCH_RADAR_DATA = {
       "region": "美国中西部",
       "sector": "体育",
       "image": "",
-      "image_checked_at": "2026-12-08T03:32:28+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "aca25d0d2162bc85",
@@ -15314,20 +16289,6 @@ window.ARCH_RADAR_DATA = {
       "sector": "综合项目",
       "image": "https://2347101.fs1.hubspotusercontent-na1.net/hubfs/2347101/shutterstock_4215268951.jpg",
       "image_checked_at": "2026-12-04T15:21:58+00:00"
-    },
-    {
-      "id": "7fd4c1dd55762424",
-      "title": "Fujitsu accelerates transformer-based LLMs up to 10x with new AI architecture and model conversion technology",
-      "summary": "Fujitsu accelerates transformer-based LLMs up to 10x with new AI architecture and model conversion technology Fujitsu Global",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ieDlRcU1jV3J2VnV0clFCNlNkd01ocktMeGFFNG1ZRDh6eHVjT0ZpbWtFS05hbGx3ZTFoTk1uQzlScDNwUmx5Vkp0REkxeTVjUkhhemFheGRkeUxNNlE1WDVndnc?oc=5",
-      "source": "Fujitsu Global",
-      "feed": "Google News",
-      "published": "2026-12-04T02:12:22+00:00",
-      "category": "行业动态",
-      "region": "国际 / 未识别",
-      "sector": "综合项目",
-      "image": "",
-      "image_checked_at": "2026-12-08T03:32:28+00:00"
     },
     {
       "id": "69fe469542fcb879",
@@ -15396,7 +16357,7 @@ window.ARCH_RADAR_DATA = {
       "region": "美国中西部",
       "sector": "体育",
       "image": "",
-      "image_checked_at": "2026-12-08T03:32:28+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "b458015633ec0543",
@@ -15633,7 +16594,7 @@ window.ARCH_RADAR_DATA = {
       "region": "国际 / 未识别",
       "sector": "综合项目",
       "image": "",
-      "image_checked_at": "2026-12-08T03:32:28+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "689946a78c1a7d7f",
@@ -15647,7 +16608,7 @@ window.ARCH_RADAR_DATA = {
       "region": "国际 / 未识别",
       "sector": "住宅",
       "image": "",
-      "image_checked_at": "2026-12-08T03:32:28+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "d6c5db0b14216fae",
@@ -15857,7 +16818,7 @@ window.ARCH_RADAR_DATA = {
       "region": "爱荷华",
       "sector": "综合项目",
       "image": "",
-      "image_checked_at": "2026-12-08T03:32:28+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "d994b1c055d0050e",
@@ -15871,7 +16832,7 @@ window.ARCH_RADAR_DATA = {
       "region": "国际 / 未识别",
       "sector": "体育",
       "image": "",
-      "image_checked_at": "2026-12-08T03:32:28+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "3c5b74c5673d899b",
@@ -15997,7 +16958,7 @@ window.ARCH_RADAR_DATA = {
       "region": "美国中西部",
       "sector": "体育",
       "image": "",
-      "image_checked_at": "2026-12-09T00:42:16+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "d607fac604fd1b42",
@@ -16025,7 +16986,7 @@ window.ARCH_RADAR_DATA = {
       "region": "美国其他",
       "sector": "体育",
       "image": "",
-      "image_checked_at": "2026-12-08T03:32:28+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "519db017d280db3e",
@@ -16164,7 +17125,7 @@ window.ARCH_RADAR_DATA = {
       "region": "美国其他",
       "sector": "综合项目",
       "image": "",
-      "image_checked_at": "2026-12-09T00:42:16+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "f5bdafef6c5f0de4",
@@ -16178,7 +17139,7 @@ window.ARCH_RADAR_DATA = {
       "region": "美国中西部",
       "sector": "综合项目",
       "image": "",
-      "image_checked_at": "2026-12-06T14:59:11+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "04d33a07812dfed5",
@@ -16205,7 +17166,8 @@ window.ARCH_RADAR_DATA = {
       "category": "开工建设",
       "region": "国际 / 未识别",
       "sector": "商业办公",
-      "image": ""
+      "image": "",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "0ea422443b2f61f7",
@@ -16219,7 +17181,7 @@ window.ARCH_RADAR_DATA = {
       "region": "美国其他",
       "sector": "交通基础设施",
       "image": "",
-      "image_checked_at": "2026-12-08T03:32:28+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "97b845a88ba3f5ba",
@@ -16289,7 +17251,7 @@ window.ARCH_RADAR_DATA = {
       "region": "美国中西部",
       "sector": "住宅",
       "image": "",
-      "image_checked_at": "2026-12-08T03:32:28+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "8e6a131729661344",
@@ -16345,7 +17307,7 @@ window.ARCH_RADAR_DATA = {
       "region": "国际 / 未识别",
       "sector": "体育",
       "image": "",
-      "image_checked_at": "2026-12-08T03:32:28+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "130ca51051cef17a",
@@ -16373,7 +17335,7 @@ window.ARCH_RADAR_DATA = {
       "region": "国际 / 未识别",
       "sector": "综合项目",
       "image": "",
-      "image_checked_at": "2026-12-08T03:32:28+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "e5158600f063dc2c",
@@ -16400,7 +17362,8 @@ window.ARCH_RADAR_DATA = {
       "category": "行业动态",
       "region": "国际 / 未识别",
       "sector": "综合项目",
-      "image": ""
+      "image": "",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "20d03d167cb3e941",
@@ -16415,6 +17378,20 @@ window.ARCH_RADAR_DATA = {
       "sector": "教育",
       "image": "https://princetonherald.com/wp-content/uploads/2026/12/Library-Site.jpg",
       "image_checked_at": "2026-12-08T03:32:28+00:00"
+    },
+    {
+      "id": "5f9d1a36ca4be2f0",
+      "title": "Ames Animal Services Center Breaks Ground on New Shelter",
+      "summary": "Ames Animal Services Center Breaks Ground on New Shelter Hoodline",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTUx0S2FoWjlFVUYtYzdOYkJaRUFseE5pUFlsenN1NzB3dFhRWmFzN1c0bWgyTHJST19Td21GVVdLeDF5SVBpb0lXbnpfS2pyc3diQ3FRT1YwbFlVbS1TZFFnUG5Ib2s5TUFBQUJzMS1PSjhZdnkxX0FuT0ZRNFlkLXFPc2VxTUhYNWR6Q25zSkFGZGJSc2ZqUVM3V0hnZVU?oc=5",
+      "source": "Hoodline",
+      "feed": "Google News",
+      "published": "2026-12-03T15:32:45+00:00",
+      "category": "开工建设",
+      "region": "爱荷华",
+      "sector": "综合项目",
+      "image": "https://img.hoodline.com/2026/12/ames-breaks-ground-on-new-animal-shelter-after-4-6m-fundraising-push.webp",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "a9a6f509193b830f",
@@ -16496,7 +17473,8 @@ window.ARCH_RADAR_DATA = {
       "category": "行业动态",
       "region": "美国中西部",
       "sector": "住宅",
-      "image": ""
+      "image": "",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "77ac3d32a73c4062",
@@ -16580,7 +17558,7 @@ window.ARCH_RADAR_DATA = {
       "region": "美国中西部",
       "sector": "体育",
       "image": "",
-      "image_checked_at": "2026-12-08T03:32:28+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "b3b741d3ab1b029f",
@@ -16650,7 +17628,7 @@ window.ARCH_RADAR_DATA = {
       "region": "国际 / 未识别",
       "sector": "综合项目",
       "image": "",
-      "image_checked_at": "2026-12-09T00:42:16+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "5dded3fa2a964f87",
@@ -16664,7 +17642,7 @@ window.ARCH_RADAR_DATA = {
       "region": "国际 / 未识别",
       "sector": "综合项目",
       "image": "",
-      "image_checked_at": "2026-12-09T00:42:16+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "e1a29d25f837d4e9",
@@ -16678,7 +17656,7 @@ window.ARCH_RADAR_DATA = {
       "region": "国际 / 未识别",
       "sector": "综合项目",
       "image": "",
-      "image_checked_at": "2026-12-09T00:42:16+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "21b3dbcdcddbfe04",
@@ -16692,7 +17670,7 @@ window.ARCH_RADAR_DATA = {
       "region": "国际 / 未识别",
       "sector": "城市更新",
       "image": "",
-      "image_checked_at": "2026-12-08T03:32:28+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "7dd52081d94d0e03",
@@ -16706,7 +17684,7 @@ window.ARCH_RADAR_DATA = {
       "region": "国际 / 未识别",
       "sector": "综合项目",
       "image": "",
-      "image_checked_at": "2026-12-09T00:42:16+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "68229dd150032bac",
@@ -16720,7 +17698,7 @@ window.ARCH_RADAR_DATA = {
       "region": "国际 / 未识别",
       "sector": "住宅",
       "image": "",
-      "image_checked_at": "2026-12-08T03:32:28+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "ecb289cc0e0a6c30",
@@ -16762,7 +17740,7 @@ window.ARCH_RADAR_DATA = {
       "region": "美国中西部",
       "sector": "综合项目",
       "image": "",
-      "image_checked_at": "2026-12-06T14:59:11+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "612ca1f6b9b7aa7f",
@@ -16776,7 +17754,7 @@ window.ARCH_RADAR_DATA = {
       "region": "爱荷华",
       "sector": "综合项目",
       "image": "",
-      "image_checked_at": "2026-12-08T03:32:28+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "1f53324f48a9d43d",
@@ -16790,7 +17768,7 @@ window.ARCH_RADAR_DATA = {
       "region": "美国中西部",
       "sector": "住宅",
       "image": "",
-      "image_checked_at": "2026-12-08T03:32:28+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "fe00534c0adb4c2e",
@@ -16831,7 +17809,7 @@ window.ARCH_RADAR_DATA = {
       "region": "国际 / 未识别",
       "sector": "综合项目",
       "image": "",
-      "image_checked_at": "2026-12-09T00:42:16+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "d9365409c3ebbaff",
@@ -16872,7 +17850,7 @@ window.ARCH_RADAR_DATA = {
       "region": "国际 / 未识别",
       "sector": "医疗",
       "image": "",
-      "image_checked_at": "2026-12-08T03:32:28+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "ffbb00d6b3dc5a1e",
@@ -16886,7 +17864,7 @@ window.ARCH_RADAR_DATA = {
       "region": "美国其他",
       "sector": "住宅",
       "image": "",
-      "image_checked_at": "2026-12-08T03:32:28+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "0d051c8969289f34",
@@ -16900,7 +17878,7 @@ window.ARCH_RADAR_DATA = {
       "region": "国际 / 未识别",
       "sector": "综合项目",
       "image": "",
-      "image_checked_at": "2026-12-08T03:32:28+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "365084f4d3686e3e",
@@ -16914,7 +17892,7 @@ window.ARCH_RADAR_DATA = {
       "region": "美国中西部",
       "sector": "住宅",
       "image": "",
-      "image_checked_at": "2026-12-08T03:32:28+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "f1a4bef55a5e9b5c",
@@ -17065,7 +18043,7 @@ window.ARCH_RADAR_DATA = {
       "region": "国际 / 未识别",
       "sector": "综合项目",
       "image": "",
-      "image_checked_at": "2026-12-08T03:32:28+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "cbf09ca2812c2385",
@@ -17079,7 +18057,7 @@ window.ARCH_RADAR_DATA = {
       "region": "国际 / 未识别",
       "sector": "住宅",
       "image": "",
-      "image_checked_at": "2026-12-08T03:32:28+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "95ebe15bc4be36c1",
@@ -17152,6 +18130,20 @@ window.ARCH_RADAR_DATA = {
       "image_checked_at": "2026-12-03T16:35:58+00:00"
     },
     {
+      "id": "ca794d3feeae2e3b",
+      "title": "Ireland Stops Accepting Work Permit Applications from Foreigners in 1 Occupation",
+      "summary": "Ireland Stops Accepting Work Permit Applications from Foreigners in 1 Occupation Legit.ng",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOU29jNFlkVmN2R1R3SVRMSVEtcDYwQlhjT3BMTkJrYXhOX1pwaEVESEdvMDhlQ3hQTWZ4cmlmRWY0dVVrNXBPNnJyaDFYMFVaWUEwbWdjUTdIX1hYcDlLM2dvckl2WE9qX1dmb3k3VmVydG5PdVdERHRNcjNBQkthMTM4ZEdBc09ZRjFqSjVLTTAySmxHR0RhNVBPX0ZHY1BKQnJXVjdSZVFrNTI4?oc=5",
+      "source": "Legit.ng",
+      "feed": "Google News",
+      "published": "2026-12-03T08:00:00+00:00",
+      "category": "审批落地",
+      "region": "国际 / 未识别",
+      "sector": "综合项目",
+      "image": "https://cdn.legit.ng/images/1200x675/d91ab888d5cb4cf7.jpeg?v=1",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
+    },
+    {
       "id": "56361e021542970f",
       "title": "Chapel Hill approves mixed-use development",
       "summary": "Chapel Hill approves mixed-use development Chatham News & Record",
@@ -17163,7 +18155,7 @@ window.ARCH_RADAR_DATA = {
       "region": "国际 / 未识别",
       "sector": "城市更新",
       "image": "",
-      "image_checked_at": "2026-12-08T03:32:28+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "0ae47b2a06eef3e7",
@@ -17177,7 +18169,7 @@ window.ARCH_RADAR_DATA = {
       "region": "国际 / 未识别",
       "sector": "综合项目",
       "image": "",
-      "image_checked_at": "2026-12-06T14:59:11+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "d67c24e38e57ad94",
@@ -17190,7 +18182,8 @@ window.ARCH_RADAR_DATA = {
       "category": "行业动态",
       "region": "国际 / 未识别",
       "sector": "体育",
-      "image": ""
+      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2/NOSPNYT4L5BKZNVVJA2GB4WZNU.jpg?auth=eb4abbb71ca96e0e60f4f1f14a918d74d525d29c525352b18659744602ba4435&width=1200&height=600&smart=true",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "90fc0f3b38308242",
@@ -17203,7 +18196,8 @@ window.ARCH_RADAR_DATA = {
       "category": "开工建设",
       "region": "国际 / 未识别",
       "sector": "综合项目",
-      "image": ""
+      "image": "https://michaelfairmantv.com/wp-content/uploads/2026/12/dool93010cp_AAcast524818-1000x600.jpg",
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "a7262b6e60f6c7fc",
@@ -17217,7 +18211,7 @@ window.ARCH_RADAR_DATA = {
       "region": "国际 / 未识别",
       "sector": "商业办公",
       "image": "",
-      "image_checked_at": "2026-12-09T00:42:16+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "45e9c79d045ca993",
@@ -17383,7 +18377,7 @@ window.ARCH_RADAR_DATA = {
       "region": "国际 / 未识别",
       "sector": "综合项目",
       "image": "",
-      "image_checked_at": "2026-12-08T03:32:28+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "f52089b047726ad0",
@@ -17439,7 +18433,7 @@ window.ARCH_RADAR_DATA = {
       "region": "国际 / 未识别",
       "sector": "综合项目",
       "image": "",
-      "image_checked_at": "2026-12-08T03:32:28+00:00"
+      "image_checked_at": "2026-12-14T05:05:38+00:00"
     },
     {
       "id": "aacf245d89f8dabf",
@@ -19646,6 +20640,19 @@ window.ARCH_RADAR_DATA = {
       "sector": "综合项目",
       "image": "",
       "image_checked_at": "2026-12-06T14:59:11+00:00"
+    },
+    {
+      "id": "5c869b7a4db2896f",
+      "title": "Madison Capital Group Launches $500 Million Qualified Opportunity Zone Fund Focused on Multifamily Development",
+      "summary": "Madison Capital Group Launches $500 Million Qualified Opportunity Zone Fund Focused on Multifamily Development Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTFNyd3JiUFliaHdGMVhOaVFyd2E3aERmbHZ1ZmJCQUkwbHZzdXc5QVlBUnpNZFdvZXdReGxyYTJYZkIwVS1tMzNHLVA1RUFjRDd4Z2Z1ZEpqU05JNGRFZ1AzMXAyZXRtQVg5WUFxaXVON3B1TkpRcUpHQXZfQmVHb2ktZXVsR2F2VlNhaTlqcjdFQ2JXeEVKWU1sMVk?oc=5",
+      "source": "Yahoo Finance",
+      "feed": "Google News",
+      "published": "2026-12-02T08:00:00+00:00",
+      "category": "行业动态",
+      "region": "美国中西部",
+      "sector": "综合项目",
+      "image": ""
     },
     {
       "id": "daea5ad94eb76d3d",
@@ -23659,16 +24666,16 @@ window.ARCH_RADAR_DATA = {
       "image_checked_at": "2026-12-03T16:35:58+00:00"
     },
     {
-      "id": "fa1b6689c3f1a4a5",
-      "title": "TAB 2026 “How Much?” reveals its participants and programme spread across Linnahall and Tallinn",
-      "summary": "TAB 2026 “How Much?” reveals its participants and programme spread across Linnahall and Tallinn Archisearch",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOWl3UDBwMFh6bWR2Z3RlV01fcGR1bG53enV4Nmk2cVhpVUk1Tnd5N2IwdHU2ZDNXTkRMdXhEeTljTklrTWk5ZjlGeE5hRkZWandhcTByYjR2SEY4RVpCZ19CTG5USm92NDJJMmpWbm1Bdll3c2NzbzdQOWJOMGI3ZGQzaWZNdk5l?oc=5",
-      "source": "Archisearch",
+      "id": "aa5e6742926afc19",
+      "title": "Brighton breaks ground on 46-units of senior housing | News",
+      "summary": "Brighton breaks ground on 46-units of senior housing | News The Brighton Blade",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSzNYZjFfaW4xWHNWSEN5ejRwelpUMkVNQnVIUEwxYUFjUGVzb1ZUa1h1dnFXdTZMTEVrTnlQaUxwY1JTYU80QnlTYTZqRHpnZVZUdVNtZ2taT1ZzMFdhTDNWMkFjNVpTM3JhR0p2MWZNSTNGNUpKMzkzdjFVVy1nUGZYSFRBUVdOVW5JVEpUOFVzWXVuSnVYNGUzcjFZMkh1RmtwR0l0UlA4Sll6c3R0RV9qV0UwaFZ2cE83aUVrUGQwTGJvQXc2Y3lJVWQ4d0oweUh3TWs2UQ?oc=5",
+      "source": "The Brighton Blade",
       "feed": "Google News",
       "published": "2026-11-30T08:00:00+00:00",
-      "category": "设计发布",
+      "category": "开工建设",
       "region": "国际 / 未识别",
-      "sector": "综合项目",
+      "sector": "住宅",
       "image": ""
     },
     {
@@ -23685,6 +24692,19 @@ window.ARCH_RADAR_DATA = {
       "image": ""
     },
     {
+      "id": "a21de1c74751a4ec",
+      "title": "Developer seizes on Bears stadium scramble to revive pitch for lakefront megaproject",
+      "summary": "Developer seizes on Bears stadium scramble to revive pitch for lakefront megaproject Crain's Chicago Business",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNd0UtYVRDb2REWXlZbXhRczZMVTRQdkVqTnF3SGV6TTlxT2VPaVVmWndfa1BrV1dfcXlMdnBhUHpOcmc2VW9SZEFhMVJLOWRIZ2xkT24teGRJdWtmdjhRM3lWOUxnTXYwMlpmU003QmUyMW1EUlcxTE5HSXB0M2d1Z3BMemxMb29BZzczamtNbVk?oc=5",
+      "source": "Crain's Chicago Business",
+      "feed": "Google News",
+      "published": "2026-11-30T08:00:00+00:00",
+      "category": "行业动态",
+      "region": "美国中西部",
+      "sector": "体育",
+      "image": ""
+    },
+    {
       "id": "91ab3f8b8eb16222",
       "title": "Frank Lloyd Wright - Architect, Europe, Japan",
       "summary": "Frank Lloyd Wright - Architect, Europe, Japan Britannica",
@@ -23697,6 +24717,19 @@ window.ARCH_RADAR_DATA = {
       "sector": "综合项目",
       "image": "",
       "image_checked_at": "2026-12-04T15:21:58+00:00"
+    },
+    {
+      "id": "3064ce03cd1ef552",
+      "title": "Some older office buildings in Wisconsin getting new life as housing",
+      "summary": "Some older office buildings in Wisconsin getting new life as housing WPR",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zbVNNNjM4QlNxbXFOWFZ2bk1RY3FpVmVmblNncVRLaWVmWHZrVmFuMFQ1Y3NnU0ZnRzZ2bDRoeWJPY2J4OXZ1SUZIZU9HZWhvMWxxRWhiMnBVbTI2VElLYjZxWGhPcjlTc1Jv?oc=5",
+      "source": "WPR",
+      "feed": "Google News",
+      "published": "2026-11-30T08:00:00+00:00",
+      "category": "行业动态",
+      "region": "美国中西部",
+      "sector": "住宅",
+      "image": ""
     },
     {
       "id": "b51e0ac3ec6f0a6d",
@@ -23727,16 +24760,16 @@ window.ARCH_RADAR_DATA = {
       "image_checked_at": "2026-12-03T16:35:58+00:00"
     },
     {
-      "id": "3064ce03cd1ef552",
-      "title": "Some older office buildings in Wisconsin getting new life as housing",
-      "summary": "Some older office buildings in Wisconsin getting new life as housing WPR",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zbVNNNjM4QlNxbXFOWFZ2bk1RY3FpVmVmblNncVRLaWVmWHZrVmFuMFQ1Y3NnU0ZnRzZ2bDRoeWJPY2J4OXZ1SUZIZU9HZWhvMWxxRWhiMnBVbTI2VElLYjZxWGhPcjlTc1Jv?oc=5",
-      "source": "WPR",
+      "id": "fa1b6689c3f1a4a5",
+      "title": "TAB 2026 “How Much?” reveals its participants and programme spread across Linnahall and Tallinn",
+      "summary": "TAB 2026 “How Much?” reveals its participants and programme spread across Linnahall and Tallinn Archisearch",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOWl3UDBwMFh6bWR2Z3RlV01fcGR1bG53enV4Nmk2cVhpVUk1Tnd5N2IwdHU2ZDNXTkRMdXhEeTljTklrTWk5ZjlGeE5hRkZWandhcTByYjR2SEY4RVpCZ19CTG5USm92NDJJMmpWbm1Bdll3c2NzbzdQOWJOMGI3ZGQzaWZNdk5l?oc=5",
+      "source": "Archisearch",
       "feed": "Google News",
       "published": "2026-11-30T08:00:00+00:00",
-      "category": "行业动态",
-      "region": "美国中西部",
-      "sector": "住宅",
+      "category": "设计发布",
+      "region": "国际 / 未识别",
+      "sector": "综合项目",
       "image": ""
     },
     {
@@ -23973,1016 +25006,6 @@ window.ARCH_RADAR_DATA = {
       "sector": "住宅",
       "image": "https://bloximages.chicago2.vip.townnews.com/thegazette.com/content/tncms/assets/v3/editorial/b/6b/b6b4b627-412c-487b-bdd5-28d720fc3f6c/6b070c7b96e21.preview.jpg?crop=1248%2C655%2C12%2C23&resize=1200%2C630&order=crop%2Cresize",
       "image_checked_at": "2026-12-01T16:14:32+00:00"
-    },
-    {
-      "id": "0526dcf8e07fbfd9",
-      "title": "supermajority vote for school bond issues Archives",
-      "summary": "supermajority vote for school bond issues Archives Iowa Capital Dispatch",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObkRyQVpsbkxnWHRodWMwNDJqX3lKNXBsQTY5bUNNMWl6NGF4ZFhkdGFMRmhCN055bkR3OVdLOVFQTEpaR3NOZmhLNUVqNDI3MkxYT2hub1JKTGlVejFQNkxfVC13YkVaLWhicEIxRk9vM3F0WDZwOTNUZ2xzWkVvSE94T2Y?oc=5",
-      "source": "Iowa Capital Dispatch",
-      "feed": "Google News",
-      "published": "2026-11-29T22:29:39+00:00",
-      "category": "行业动态",
-      "region": "爱荷华",
-      "sector": "教育",
-      "image": "https://iowacapitaldispatch.com/wp-content/uploads/2024/01/briefTile.png",
-      "image_checked_at": "2026-11-30T15:20:50+00:00"
-    },
-    {
-      "id": "3505e3bfe4a36840",
-      "title": "The 86-home affordable housing scheme in Lane Cove North",
-      "summary": "The 86-home affordable housing scheme in Lane Cove North Architecture & Design",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPejBnVk5xWjdHMjQyZUE2UFN6aDlPNjc4bjc4SzRWWkgwSHFJSjd3cTQyYTBHczZkdkdNTWNkRTV3WU9xMll4UHNuM0ZNS1V1MmhnTU9NUW1HN0VjQjVKZGRNeDItSWxWb0tCQ2dhdngybnRkZDhHN1FHU0NOVjU1YWFLdER3N28wZjhMVFZOaTJtZTdGVzhrNDhPY2tORHdickdJTzdLcmc0Y0RQZVU4WGJteWYxemFzUkdQSjl2YWJaVGtyazFSZXoyZU41b2xpUFQyRDE1Y2lZS1Qx?oc=5",
-      "source": "Architecture & Design",
-      "feed": "Google News",
-      "published": "2026-11-29T20:50:22+00:00",
-      "category": "行业动态",
-      "region": "国际 / 未识别",
-      "sector": "住宅",
-      "image": "https://assets.architectureanddesign.com.au/Link_Wentworth_Lane_Cove_North_Render_DKO_Architecture_64cc3a9f9e.jpg",
-      "image_checked_at": "2026-11-30T15:20:50+00:00"
-    },
-    {
-      "id": "cd37c728044fac43",
-      "title": "Developer Proposes Seven-Story Building on Clark Street",
-      "summary": "Developer Proposes Seven-Story Building on Clark Street Wisevoter",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPV3d1SlluRzdjckZ2Qm1yN0RCU3dsTUhjdkR4MldkX3FrOVBGdkI2Z1p0cDIwa09yYnNTejVVSUEwOHlDMTlQOEtCUUxnSGhJQXFDVEoyMFdxVG9ReVg5eEdrc2xvekVhR3Y2UjRJeGdYSHZUT3pRU252di1XTnZYdXhMdUVreUZIY3RHQTM3S3FKTkY1bXdIUmpn?oc=5",
-      "source": "Wisevoter",
-      "feed": "Google News",
-      "published": "2026-11-29T19:53:19+00:00",
-      "category": "设计发布",
-      "region": "国际 / 未识别",
-      "sector": "综合项目",
-      "image": "https://images.highwise.com/stories/452861-1795982086782.jpg",
-      "image_checked_at": "2026-11-30T15:20:50+00:00"
-    },
-    {
-      "id": "d9503363848ce996",
-      "title": "Alderman's office takes feedback on proposal for 7-story housing development on Clark Street in Lincoln Park",
-      "summary": "Alderman's office takes feedback on proposal for 7-story housing development on Clark Street in Lincoln Park CBS News",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOVpaemJ3ZWNSanM2V093QTJ2eEtZZ1NxUmtrRmt0MExnY2pQcDdER1VPMUVMYlZpZlpvWHM5Q2thSmgyc3JXTDFfbi10bUJMRGxrbmxyUFU0N0poczRHYm1GLTNBLU5lYkFVT25UYlVHcFZVbmltLWx4U1djQW1GcWh6N2JQVmpVUjlPdmppTEdwaEgyY0E?oc=5",
-      "source": "CBS News",
-      "feed": "Google News",
-      "published": "2026-11-29T19:11:00+00:00",
-      "category": "设计发布",
-      "region": "国际 / 未识别",
-      "sector": "住宅",
-      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/11/29/15c38258-8a15-4680-971b-6baf61078d55/thumbnail/1200x630/774b12d17f6f4fa1df325ceff1755ec5/2577-n-clark-proposal.jpg",
-      "image_checked_at": "2026-11-30T15:20:50+00:00"
-    },
-    {
-      "id": "f9fe2511bbbd6c58",
-      "title": "Graduate Development Program, Associate Engineer, Public Works in Waltham, MA",
-      "summary": "Graduate Development Program, Associate Engineer, Public Works in Waltham, MA Council on Vertical Urbanism",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSVVRT1BXWm0zbW5GNE14Q2JrazBIYUpOSm42dXZvMDdlVnVnY0RvTC1fQnNNRmhhWmpjcDlNUl9vTVJ4anVuU1lBc2U5aU9iWlljRDNWS3pmR2hCQWs5d1JqaGtfVHA2RUtTcHVwVHpucUJWNHBNT3JVeTZybVYzMUY3cnZ4cFpyNXB5Uzc4Z0xVcWpVRmR6WHU0a0RhRS1V?oc=5",
-      "source": "Council on Vertical Urbanism",
-      "feed": "Google News",
-      "published": "2026-11-29T18:30:04+00:00",
-      "category": "行业动态",
-      "region": "国际 / 未识别",
-      "sector": "综合项目",
-      "image": "",
-      "image_checked_at": "2026-12-04T15:21:58+00:00"
-    },
-    {
-      "id": "f0dbe39fc751597b",
-      "title": "Easton Valley school district Archives",
-      "summary": "Easton Valley school district Archives Iowa Capital Dispatch",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1iaVUxM245bEM0R1BpVW9TZnFFYnVWVVFuQl9CMkhqYm4yTzR6UVk0eElWVFV2Um41WGVtOHNOS0ZDRE1DcXBZb0xOTUZRTk9CSjN5M3J3ZTh2blNhaVZZVmFtUkNrekpscDBoRTl3M3FVQVE4?oc=5",
-      "source": "Iowa Capital Dispatch",
-      "feed": "Google News",
-      "published": "2026-11-29T17:38:16+00:00",
-      "category": "行业动态",
-      "region": "爱荷华",
-      "sector": "教育",
-      "image": "https://iowacapitaldispatch.com/wp-content/uploads/2024/01/briefTile.png",
-      "image_checked_at": "2026-12-04T15:21:58+00:00"
-    },
-    {
-      "id": "29da1d3a7cf12ade",
-      "title": "Halabja Commercial Building / Zêd Architects",
-      "summary": "Historical Context & Urban Psyche – Halabja, geographically positioned along the volatile border between Iraq and Iran, has endured decades of geopolitical conflict, culminating in the chemical bombardment of 1988. In the aftermat",
-      "url": "https://www.archdaily.com/1189366/halabja-commercial-building-zed-architects",
-      "source": "ArchDaily",
-      "feed": "ArchDaily",
-      "published": "2026-11-29T17:00:00+00:00",
-      "category": "行业动态",
-      "region": "国际 / 未识别",
-      "sector": "商业办公",
-      "image": "https://images.adsttc.com/media/images/6b09/b3b3/3a16/4b00/0109/32cd/newsletter/01.jpg?1795797973"
-    },
-    {
-      "id": "d7c9ab6361c2f85c",
-      "title": "EverBank Stadium: See progress of new construction at Jaguars-Titans",
-      "summary": "EverBank Stadium: See progress of new construction at Jaguars-Titans The Florida Times-Union",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQZzdUYjVYLW8taXkxMXRmNmYwSlUwQ2FiWDhMNkE3TXJwNDkxb0RCUUY4ZWRsN0tRZS1mdGtITmczNFd1WldMZVlheGl0dDZqZ25SN1huQ2pGUVdIMjFhSFluTWxRVUdJbW1Fc1pub0NXU0M4eTkyRVZxb0pWcXlKM2txUlp5eXk1VENabmdjeEl5XzZLeEZSM1hlQkpEQ3RwcTZYaFF0bVEwZjY2VnltU1VsRlhsQUc5eHlVT19QNlNLelp6VVQ5dDdIVDhaQ0wyNGt5SVd5dGJrYlI4ald4WnBBbkdrRG04STNraXNNMlYwcjIyTEpZ?oc=5",
-      "source": "The Florida Times-Union",
-      "feed": "Google News",
-      "published": "2026-11-29T16:59:30+00:00",
-      "category": "行业动态",
-      "region": "美国其他",
-      "sector": "体育",
-      "image": "",
-      "image_checked_at": "2026-12-03T16:35:58+00:00"
-    },
-    {
-      "id": "bce43b3fbecd7558",
-      "title": "Sport Ministry invites for prequalification bids for stadium construction, development",
-      "summary": "Sport Ministry invites for prequalification bids for stadium construction, development Argaam",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1HaENQcXlNSlhmckJKeWExQmJIZ2N1alpINl9YZTQwc01PNnZaNXpjcU0yak5XMnZEQmFtR3FEcW0yelJ4SEVSMVBWYmhNc0tUUW1oMjk0SFBFcTg2TFRJTlkzNy1pQUxCdlE?oc=5",
-      "source": "Argaam",
-      "feed": "Google News",
-      "published": "2026-11-29T16:47:04+00:00",
-      "category": "行业动态",
-      "region": "国际 / 未识别",
-      "sector": "体育",
-      "image": "",
-      "image_checked_at": "2026-12-03T16:35:58+00:00"
-    },
-    {
-      "id": "f3806a6cd6a2e490",
-      "title": "Voters Reject Many Iowa School Bond Issues",
-      "summary": "Voters Reject Many Iowa School Bond Issues Wisevoter",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNGg4RGZmWXJyTTBBcFdhZ1l3bHdKZmF4ZXBZUkh3alFWME9NSDk0ZnpXb29QWDFHeWJLRGVFM0x6S1lXU2VzQ2NlNWg0RG5EV1pjRmUxSkVwZ0w3UENIYUpjT0IwSGFYU2tQcG5IQW9pZVJQSGpwOHVlQktoQVRTa2xUbnFUQXRYWXNMMGVmRmI?oc=5",
-      "source": "Wisevoter",
-      "feed": "Google News",
-      "published": "2026-11-29T15:58:42+00:00",
-      "category": "行业动态",
-      "region": "爱荷华",
-      "sector": "教育",
-      "image": "https://images.highwise.com/stories/452231-1795968066562.jpg",
-      "image_checked_at": "2026-11-30T15:20:50+00:00"
-    },
-    {
-      "id": "b47ca1ff2d6be8aa",
-      "title": "The Ultimate New School Custom! Ninja H2 [Webike Festival 2026 Custom Contest Entry]",
-      "summary": "The Ultimate New School Custom! Ninja H2 [Webike Festival 2026 Custom Contest Entry] Webike Japan",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSkFoWExWZVJKYU5VX2xDS2dvV2NJb1BSWDFySDNLNXptZWk0SU9KZkR2YU81d0NRaUEtSlJFMzhieHJYbWJ4cmIzbVFxLUx2aFVQb0l0aFdPYS1udklidjh4SUJjQVEwNVd4UjRkWG8yQXB2bWV4SmtBS0NOOURORkZacHNYcW1iaGtfWU9JSzZWZlBfeFNZLWNtd1RxSmN0dTBTNVpGM0NTaks5QVFNaGRPeGRwMmFF?oc=5",
-      "source": "Webike Japan",
-      "feed": "Google News",
-      "published": "2026-11-29T15:36:56+00:00",
-      "category": "行业动态",
-      "region": "国际 / 未识别",
-      "sector": "教育",
-      "image": "https://img.webike-cdn.net/@news/wp-content/uploads/2026/11/os16_07_main_eye.jpg",
-      "image_checked_at": "2026-12-06T14:59:11+00:00"
-    },
-    {
-      "id": "acc1270262ecd10e",
-      "title": "Voters put damper on many Iowa 2026 school bond issues",
-      "summary": "Voters put damper on many Iowa 2026 school bond issues Iowa Capital Dispatch",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZTk2dXZOaUxVdTVETloyTHNUdVVjQk1yLXM5UXhQdDVTT25GVjJvb1J5TVJ2TmJZYVdXbUdXbG5LMk9xaldrejgwdGxmWU5VQWlsTXJkU1JKTENVelA0RVp2VlVyOXhYSXFRTEFRcThtU2NLWHhaWENZTFB4a3QyYkZtN05LQmFCUG5NSkM3Zk1qdTJ0ZnMwRHBBd2hSblU?oc=5",
-      "source": "Iowa Capital Dispatch",
-      "feed": "Google News",
-      "published": "2026-11-29T15:03:21+00:00",
-      "category": "行业动态",
-      "region": "爱荷华",
-      "sector": "教育",
-      "image": "https://iowacapitaldispatch.com/wp-content/uploads/2026/11/Preston-school-bond-sign-_-Jeff-Morrison-DO-NOT-REUSE-WITHOUT-PERMISSION.jpg",
-      "image_checked_at": "2026-11-30T15:20:50+00:00"
-    },
-    {
-      "id": "ada9b7dea7707bb4",
-      "title": "Be Advisor Headquarters / depaolidefranceschibaldan architetti",
-      "summary": "BeAdvisor headquarters arises from the encounter between a visionary entrepreneur and the rural landscape of Veneto, described by an abacus of simple figures: the geometric surfaces of cultivated fields; the straight lines of aven",
-      "url": "https://www.archdaily.com/1010607/be-advisor-headquarters-depaolidefranceschibaldan-architetti",
-      "source": "ArchDaily",
-      "feed": "ArchDaily",
-      "published": "2026-11-29T15:00:00+00:00",
-      "category": "行业动态",
-      "region": "国际 / 未识别",
-      "sector": "商业办公",
-      "image": "https://images.adsttc.com/media/images/656d/cdaf/e346/e801/7c80/9785/newsletter/be-advisor-headquarters-depaolidefranceschibaldan-architetti_15.jpg?1701694931"
-    },
-    {
-      "id": "8065d411faafdfa8",
-      "title": "U.S. Affordable Housing Construction Runs Into Domestic Procurement Problems",
-      "summary": "U.S. Affordable Housing Construction Runs Into Domestic Procurement Problems TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOS3kwSGpCZUt3VFpSWUFkenB1QUZqSFJDaHZraWRmLVRtRjc3Qm85WVBsOE41Q3pKd1loSVNjVlByMDJOejN5dmlpVjlnb21Wb2YyRi0xQ0RwNllaczNYQWdZVVJYVjRtN29UQjdnR3VJS3h5OHJhcFNIbWVpeWxPVnp5RTdnNHZKc2tBUld1YWVsUkhSOEdmQ3U4eUNrUmF5RjF0ZlBCOFZyaHg3d1JQRTBhcWluTFo5QzNSdUlLUUNOSjdqRUxmcTM4VWh6NXF4ejB6Zg?oc=5",
-      "source": "TradingView",
-      "feed": "Google News",
-      "published": "2026-11-29T13:52:24+00:00",
-      "category": "行业动态",
-      "region": "国际 / 未识别",
-      "sector": "住宅",
-      "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
-      "image_checked_at": "2026-11-30T15:20:50+00:00"
-    },
-    {
-      "id": "921aba56a2e794e2",
-      "title": "Committee on Zoning approves development at 2525 N. Milwaukee",
-      "summary": "Committee on Zoning approves development at 2525 N. Milwaukee Urbanize Chicago",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPay1TVTk3azU0bDduUXJCbWRNcVphMlQ4ZnRXWGU1TUpDbVZyOW0yeHlTUTZXTHA3aDJNbjhaZ3FKQ3g0M1UzVzN0d1hQMDJwVTJKbUlrWkxRS1dNY1BtQVRBWTlMSDg2ODBIbVhCV1pwT1c5M2JxVWhkdkNVX3cxalNUSzBaMlhld2FDUkEwS3RFaTQ?oc=5",
-      "source": "Urbanize Chicago",
-      "feed": "Google News",
-      "published": "2026-11-29T13:02:03+00:00",
-      "category": "行业动态",
-      "region": "美国中西部",
-      "sector": "综合项目",
-      "image": "",
-      "image_checked_at": "2026-12-06T14:59:11+00:00"
-    },
-    {
-      "id": "87d42e9348cd5fb6",
-      "title": "Yusuf to perform groundbreaking for School of Health Technology in Rogo",
-      "summary": "Yusuf to perform groundbreaking for School of Health Technology in Rogo Nigerian NewsDirect",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRm5mNGN4cnFOMHdhM3M3cUVOSFVWWFM5TUpaLXNZV2pOOEduZ0plbXFRRVBaTnJhNjhyaUliUTJWRURnSmo1aWhWTXowR0dKUnJwWms2MzAxRktWUU9nckNESGhPS0p4ZmdwRGpaU1FZdm1zdTJfTW94LTRjb0hiLVFLdDhMMXJvNnRDd2oyMnZYWWVFSEdXVFNWNHR2MG9SWVhLdGxn?oc=5",
-      "source": "Nigerian NewsDirect",
-      "feed": "Google News",
-      "published": "2026-11-29T12:56:52+00:00",
-      "category": "开工建设",
-      "region": "国际 / 未识别",
-      "sector": "教育",
-      "image": "https://cdn.nigeriannewsdirect.com/insecure/rs:fill:1200:630/f:jpg/plain/s3://nnd-bucket/uploads/2026/09/Abba-Yusuf.webp",
-      "image_checked_at": "2026-11-29T14:57:54+00:00"
-    },
-    {
-      "id": "2a968f02c29426e5",
-      "title": "New tower design takes shape at Poland’s giant airport project",
-      "summary": "New tower design takes shape at Poland’s giant airport project TVP World",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNjhTcmlJTHpQRXF4R2VPN1lvemJYVVJaQUJVcHE3Rm44SlY2cS1pNzVuWWZ5WGpNS1lWeHVWLVR3UmxLdnZWNnpQaG5yYzkzNmhKQy1nOTZlYk1INlpGNnZlckJmSEtMVFFrdERrb0tyZ1NEQnA5SU95Q3FDYVhWeXNWVFdpb0FiLVZsaWtLaXludk0?oc=5",
-      "source": "TVP World",
-      "feed": "Google News",
-      "published": "2026-11-29T12:54:00+00:00",
-      "category": "设计发布",
-      "region": "国际 / 未识别",
-      "sector": "交通基础设施",
-      "image": "https://s11.tvp.pl/images2/a/6/f/uid_a6ff959ca3e1426294181209ab174781_width_1280_play_0_pos_0_gs_0_height_720.png",
-      "image_checked_at": "2026-11-29T14:57:54+00:00"
-    },
-    {
-      "id": "a819929bbf89de53",
-      "title": "Hill West Architects Opens Miami Office, Its First Permanent Location Outside New York",
-      "summary": "Hill West Architects Opens Miami Office, Its First Permanent Location Outside New York Florida YIMBY",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeTFBcjBXbEFsWTA5VVh5UUh6NTJtTm5pMXZDZ0gteWRlaFRJS3VULVg0cWNzMHUtUnZUeFl2ckZzekNHOXVLZEFVVlZnZ0N6RzV1NGFZazB1ajhKUWRRcWF6VFpUN0pEMTRJRm5zVkQ0Sl94ZVA4SV93djJkRk9jVThhdFREV0hzNDhNeXF2M181MW05V09qZTNaUGdCT3NTU0FFS0tra3ZNRGI5WFVBdW1CS0tJTjRza2VmanZrR00?oc=5",
-      "source": "Florida YIMBY",
-      "feed": "Google News",
-      "published": "2026-11-29T12:30:08+00:00",
-      "category": "项目竣工",
-      "region": "美国其他",
-      "sector": "商业办公",
-      "image": "https://floridayimby.com/wp-content/uploads/2026/11/09C5132D-DB0C-445E-9581-DDF445CEF006.jpeg",
-      "image_checked_at": "2026-12-01T16:14:32+00:00"
-    },
-    {
-      "id": "5fc79d36c35b4ce9",
-      "title": "Recycled plastic shingles cover Dutch swimming centre by Slangen+Koenis Architects",
-      "summary": "Recycled plastic shingles cover Dutch swimming centre by Slangen+Koenis Architects Trending Now Infrastructure",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNVBsRnJEQzQ2VkI0YkxmNk56ekZTWWtVX0gzMENsajJ6eVFEeWpJMVRhc1RKbjdER0JwWTR4d05QQ0phdi1pcUQySVhMalVJVG52TEpPS3dZb0dKekxHa3dMS3JJZXhNRThEWXN4Mnd0bFdOMDNOZGdzVEp2RE9hNXV3YVNFLU1LQlpMbVlXVUx1NlRYSXgyTWc0M2hqYmtGRzNqYkVwS2JPUnhPZGNnbTdIeVg0UlZYN2xnTlJBN01Xc1dmTHdFby1OTzR3Zw?oc=5",
-      "source": "Trending Now Infrastructure",
-      "feed": "Google News",
-      "published": "2026-11-29T12:25:06+00:00",
-      "category": "行业动态",
-      "region": "国际 / 未识别",
-      "sector": "交通基础设施",
-      "image": "https://media.caboodleai.net/civilengineering/19a/eded4459-b2e3-4d94-a5ee-59285e237f06.jpg",
-      "image_checked_at": "2026-11-29T14:57:54+00:00"
-    },
-    {
-      "id": "f2ace17899c46f80",
-      "title": "Commission Approves Wetmore Building Site Plan",
-      "summary": "Commission Approves Wetmore Building Site Plan Wisevoter",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxON0w0Mi1ueDVRcnpJMFJYZFJLV1hUU3JILU94YzBFLWtZTzMxREt6WW8zWG5ycmk4VG1od2x1RmJRX2MwRk1LZEhBN0dOWXExekU4eVlXMHFuOHYtVVdkMHRtaUF4NW9NYi03Y2g4VGpYV0RhLUFhU3dIa1pXYTZ1TVVNQzdQNmZCeVpMc0lsR3VBcWV1THhadmloZHJBbDlwZDljWnFn?oc=5",
-      "source": "Wisevoter",
-      "feed": "Google News",
-      "published": "2026-11-29T12:23:14+00:00",
-      "category": "行业动态",
-      "region": "国际 / 未识别",
-      "sector": "综合项目",
-      "image": "https://images.highwise.com/stories/451645-1795955348617.jpg",
-      "image_checked_at": "2026-11-29T14:57:54+00:00"
-    },
-    {
-      "id": "2b8385ce6055547f",
-      "title": "Planning round-up: Housing development proposal turned down",
-      "summary": "Planning round-up: Housing development proposal turned down We Are Barnsley",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRXpaRHczczlJUlBVTVBXSXM3eXNPV2VWbzR2RkZnMVpkbDZpbi0xSzRaR1JJOUM2b3dsVEdhVlRtYnlpNk5jQzM2VDF6aEItckRjMFNHTmRwYmdjaEZYVmlmamZXSTQxT0lOV0ZKY3A5eVpJUE5zcUNPbzRXOVdRVkZVWG9vMmJURnhKWlJHWXZpenBkaHY4QUFjVkJMUlpT?oc=5",
-      "source": "We Are Barnsley",
-      "feed": "Google News",
-      "published": "2026-11-29T09:03:56+00:00",
-      "category": "设计发布",
-      "region": "国际 / 未识别",
-      "sector": "住宅",
-      "image": "https://www.wearebarnsley.com/storage/stockimages/January2025/oew4q1he41vfAwF2OhwN.jpeg",
-      "image_checked_at": "2026-11-30T15:20:50+00:00"
-    },
-    {
-      "id": "8e8a293f24aab344",
-      "title": "88 homes and crèche approved for Enniscorthy housing development",
-      "summary": "88 homes and crèche approved for Enniscorthy housing development Wexford Weekly",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSHY2c2R2OUJ1YWNsNW9sd3k2ZHk3YWpwMW15cl9EcXRXNXhRb3BHNTRjeWc5UE5QVkJFRFJXMnBxUW10cGxwZnV0TmF4djE3MzJ5dUNLVkxWaE1TUFRVS2dZUUVheWw0NF9FZi0taEJiMXJZcnpabDFxcmZSNEFOelRDanJmWndwRHV0LXZyV1NBdmhoVE43eEJxbGtXaHVpczdOVHJPM0t6RHVZcVE?oc=5",
-      "source": "Wexford Weekly",
-      "feed": "Google News",
-      "published": "2026-11-29T08:00:00+00:00",
-      "category": "审批落地",
-      "region": "国际 / 未识别",
-      "sector": "住宅",
-      "image": "https://wexfordweekly.com/wp-content/uploads/2026/11/wexford-homes.png",
-      "image_checked_at": "2026-11-29T14:57:54+00:00"
-    },
-    {
-      "id": "1bddcff232fe49c4",
-      "title": "USA: Kansas City Chiefs assemble construction team. Work on the new stadium to begin in 2027",
-      "summary": "USA: Kansas City Chiefs assemble construction team. Work on the new stadium to begin in 2027 StadiumDB.com",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQ0FYSVFJZDRPaFZ0NS00aVNyVEI5X2VQU1dVa1RUQ2FkSWxnV0JFVG51RnltVVk3cGJRb2ZrWko1OE5uQ21oaWNWSjVmeFFBcC0yUkxUSGhXX0pOX196NEpaai1JV3F6MktyZGttV2ZHU2llMld2RHVvQktWVnpaRk90WEdla3gxXzR2Wk9QUjdiM3ZxWDY5VTVPT2ZGZThKMmJHTl9qWS1Sb0NfSmU4b205RHo3Nmt5TWdna3dJVHJWVUU?oc=5",
-      "source": "StadiumDB.com",
-      "feed": "Google News",
-      "published": "2026-11-29T08:00:00+00:00",
-      "category": "行业动态",
-      "region": "美国中西部",
-      "sector": "体育",
-      "image": "",
-      "image_checked_at": "2026-12-05T14:55:43+00:00"
-    },
-    {
-      "id": "2076672e33399b84",
-      "title": "COLTS GAMEDAY TRAFFIC ADVISORY: Downtown road closures, I-65 and I-70 construction to impact travel",
-      "summary": "COLTS GAMEDAY TRAFFIC ADVISORY: Downtown road closures, I-65 and I-70 construction to impact travel Colts.com",
-      "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPSmJPVFltakQzLUxsNWJWd3o3MjVZSFNMNUdJWE80SmVWWFIxbUNFT2tsM3J2c3lqakZRWGY4cVlfcURoMU4xQkZ4OVY3Y1pvb2EwS0VfT2J3cDVrdlNUemlUMGJwbG5Ucm5pXzdxanJRRTlkcjM2S1l4NXNmQTNxZHZ0OU9wczZTZ2lhNUpyLUJoX1k1MUM5Sm9IbFlPSk1DNi01QzhQME9KTm9oNXRvRE85YjZvYU5WeUhaU2JVbmRpRk9DWm5KZUlJRjRfUnZmT3F3akNfeEZVYXJTRHFFLUpWZ0lSZUhZUkxONWlsTzlkRXVabjBBaGxuTWhzOXhEN2tyZ2ZzY0ZQTHp1d1VodTM4Mkx4Tm5BWU9SWlJ2QVo5aWdEVUQyVk9naHVyWTdYS0pFUzdn?oc=5",
-      "source": "Colts.com",
-      "feed": "Google News",
-      "published": "2026-11-29T08:00:00+00:00",
-      "category": "行业动态",
-      "region": "国际 / 未识别",
-      "sector": "综合项目",
-      "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/colts/lrdrdqv0mmsn8xbx9tkj",
-      "image_checked_at": "2026-11-07T14:51:06+00:00"
-    },
-    {
-      "id": "927459e04a840379",
-      "title": "Palace of the Parliament in Bucharest: The Contested Authorship of the World's Heaviest Building",
-      "summary": "In the center of Bucharest , about a kilometer and a half from the Old Town, stands the world's heaviest building . The Palace of Parliament , the seat of Romania's legislature, occupies Dealul Arsenalului, a hill at the western e",
-      "url": "https://www.archdaily.com/1188668/palace-of-the-parliament-in-bucharest-the-contested-authorship-of-the-worlds-heaviest-building",
-      "source": "ArchDaily",
-      "feed": "ArchDaily",
-      "published": "2026-11-29T07:30:00+00:00",
-      "category": "行业动态",
-      "region": "国际 / 未识别",
-      "sector": "综合项目",
-      "image": "https://images.adsttc.com/media/images/6afb/4fb2/8074/f464/a9f9/33e9/newsletter/arsenal-hill-the-many-authors-of-bucharests-palace-of-the-parliament_2.jpg?1794854858"
-    },
-    {
-      "id": "ebf5f613fb1bc697",
-      "title": "The Roundhouse Report: Groundbreaking Tuesday for Navajo Code Talkers Museum",
-      "summary": "The Roundhouse Report: Groundbreaking Tuesday for Navajo Code Talkers Museum Santa Fe New Mexican",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQSzZ3cVRWZVVWdF9FcTR2X21DczZVMUVYSk1ma3NRdWpvd3F4VkQtOHRRMzdEX014NnZMWmZpVi1ZY09tYUd1aTk4eGlqSHJrSFZrS0htNEx1SVk4bm1pRV9icFpQekpkdzk5MENZWHpLUnc2cGs1NUtlUGZIMFNlblBzTmhEbElseGpqUHNyQWNjTFlZT0loTGFjcldTWldsLTd6QTZ2NTZMYUx4SHJNeFp3UkRUaWJMc1pNODJRdC1ZaWxuUzFVOERnTGJjWkZsd2ZuVlFwel9udHl4eVZLV2xnN1dQazd4S3ppaF9WaHNodlZmUVZjc3FRR1p2cWhZZTdBcEZB?oc=5",
-      "source": "Santa Fe New Mexican",
-      "feed": "Google News",
-      "published": "2026-11-29T06:35:00+00:00",
-      "category": "开工建设",
-      "region": "国际 / 未识别",
-      "sector": "文化公共",
-      "image": "https://bloximages.newyork1.vip.townnews.com/santafenewmexican.com/content/tncms/assets/v3/editorial/c/da/cda0d1ae-044d-11f0-9b7c-4fde737f0997/67b3b809f37b6.image.jpg?crop=1863%2C978%2C0%2C67&resize=1200%2C630&order=crop%2Cresize",
-      "image_checked_at": "2026-11-29T14:57:54+00:00"
-    },
-    {
-      "id": "d3672ba225661b7b",
-      "title": "Electric Studio by Sony Music / Ewa Latoszek Architecture",
-      "summary": "Officially opened at the beginning of the year, Electric Studio by Sony Music is a multifunctional recording facility located in Warsaw, within the Elektrownia Powiśle complex. Filling a long-standing gap in Warsaw's cultural land",
-      "url": "https://www.archdaily.com/1188041/electric-studio-by-sony-music-ewa-latoszek-architecture",
-      "source": "ArchDaily",
-      "feed": "ArchDaily",
-      "published": "2026-11-29T06:00:00+00:00",
-      "category": "行业动态",
-      "region": "国际 / 未识别",
-      "sector": "综合项目",
-      "image": "https://images.adsttc.com/media/images/6aea/32f6/1f37/4900/010d/0b0d/newsletter/ES_15.jpg?1793733441"
-    },
-    {
-      "id": "3fe21924afa03d3c",
-      "title": "Exterior Architectural Coating Market To 2035: Climate Resilience and Renovation Drive Growth - News and Statistics",
-      "summary": "Exterior Architectural Coating Market To 2035: Climate Resilience and Renovation Drive Growth - News and Statistics IndexBox",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZ3A1Y3FYMkN2WF9Xbmh6NGFJY3dMa09Ob3BsWThEdTBSb1RjRC1KUlk0LVg4UXFicW1IekNtTUswVDd1UUJoY2c1N3hmb19kb25PbWVhc2ppQU1Nb0pNR3J1WG1WcWp2a1dTQkdnTnBCWVRDWlpxZ1hpellST2FLSmM4eXBzYkJKUFMyd2g0M2ZhNk1CR1JVTEVnVUg0bUVrRU5ISy1INUNCQTV5TXlmM0lLTUNiRTFOcTB5TDVUNkxiSGVTcUtTLWpEM3pfUTlO?oc=5",
-      "source": "IndexBox",
-      "feed": "Google News",
-      "published": "2026-11-29T05:26:04+00:00",
-      "category": "行业动态",
-      "region": "国际 / 未识别",
-      "sector": "综合项目",
-      "image": "https://www.indexbox.io/landing/img/blog/custom-report-v2/world-exterior-architectural-coating-market-analysis-forecast-size-trends-and-insights-1795929983.webp",
-      "image_checked_at": "2026-11-29T14:57:54+00:00"
-    },
-    {
-      "id": "e62f6bf81c8749ee",
-      "title": "Plans submitted to complete transform East Lancs secondary school",
-      "summary": "Plans submitted to complete transform East Lancs secondary school Lancashire Telegraph",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaHMweHpScXA5dG1MT2U5azQ2UGIyTi0yVzRjbEV3eXVVTnN3bVpEUXZLNTdKRFZEaXZOZkpkZEZma1Y4emVVSFkzTEpLVzg3dnAtcmNnaHd4VkNtcTg5d3pidEhFNlRpRTVOeHROTFZRaTV6Q1ZUOHMxUGJLSjU2VWt6Y1hfRjk4WVFFd1RjSG1KQ0NiNlVNbFBOQ0szRElxVmNtZFpnd2RoSnlpdUc2M1JoNA?oc=5",
-      "source": "Lancashire Telegraph",
-      "feed": "Google News",
-      "published": "2026-11-29T05:00:00+00:00",
-      "category": "行业动态",
-      "region": "国际 / 未识别",
-      "sector": "教育",
-      "image": "https://www.lancashiretelegraph.co.uk/resources/images/21775372.jpg?type=og-image",
-      "image_checked_at": "2026-11-29T14:57:54+00:00"
-    },
-    {
-      "id": "86a6b21afaffa85c",
-      "title": "INSIGHT- Spain thought it had the 2030 World Cup final. Morocco had other plans.",
-      "summary": "INSIGHT- Spain thought it had the 2030 World Cup final. Morocco had other plans. Awani International",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQl9YTlNuQlJ6NVMxRWdLM1VqcFVveW5ySmlqSFdnSkMtNktBS1NIMVotZXpUV0MwRERGTDJuMnNVMG94Szh1dHBfbkRKWWM2X3VOU2ROY0FzT3Jxa0gxV1BFZWtZdDFJSXl2dnh1QWdIZG94OVIxSWlaMmNYRUw2NGpPNWw0dHY2RUxBX1ZEVl9UdjlRVUlmVTJHOXl5MDZnYWRwX0hyLXA3VmZIb3RrMjZkbVpYMHZDdFB6ZzZQY1Jmdw?oc=5",
-      "source": "Awani International",
-      "feed": "Google News",
-      "published": "2026-11-29T03:37:16+00:00",
-      "category": "行业动态",
-      "region": "国际 / 未识别",
-      "sector": "综合项目",
-      "image": "https://media.astroawani.com/awani/media/uploads/image/2026-11/TB_Hassan%20II%20Stadium%20El%20Mansouria%20Morocco_REUTERS.jpg?VersionId=joB_RMSzoE0L1xMQ_yIrwMT9kHms.HHa",
-      "image_checked_at": "2026-11-29T14:57:54+00:00"
-    },
-    {
-      "id": "42d5cb3c4de133f3",
-      "title": "Türkiye inaugurates renovated school, breaks ground for hospital expansion in Somalia’s Middle Shabelle region",
-      "summary": "Türkiye inaugurates renovated school, breaks ground for hospital expansion in Somalia’s Middle Shabelle region Hiiraan Online",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPMWlzOWQxZEo5NzRJSHlDLWtHdmxsZGFFRFQ1aWRoRUg3R3J3dTliYVBnV09YbUNSb2ZSNHowdEJvVTA2ejVmOUtXa205eWloUjNXcnJLNGp2R0F2aFhsWm5Hd2N6V19zM2ZaWDdWajdnZkFtZl9YeEtoODRZQk9WTkpRbFZvTFNoclFRMHpCWEVjRnRfUHdKczlUYWZaWUdhNkJPR012NjRqbGZrYkpWMmJNS25rOEtJUTFwalZoN3A4VHItS0hwZUp1cnh5NkthNUJWNS03bl9FQzFrcVh0SkxaVVpCZzJzanZXQlpNYw?oc=5",
-      "source": "Hiiraan Online",
-      "feed": "Google News",
-      "published": "2026-11-28T20:59:36+00:00",
-      "category": "开工建设",
-      "region": "国际 / 未识别",
-      "sector": "教育",
-      "image": "https://www.hiiraan.com/uploads/2026/11/1795738357thumbs_b_c_d3910f789ee5a5903f46e26825b112c7.jpg",
-      "image_checked_at": "2026-11-27T15:09:41+00:00"
-    },
-    {
-      "id": "c328a47cea7d6944",
-      "title": "Nearly 50 years after the original Foster School closed, a neighborhood school has returned to Evanston's Fifth Ward.",
-      "summary": "Nearly 50 years after the original Foster School closed, a neighborhood school has returned to Evanston's Fifth Ward. Archinect",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPZkI4SDJ4bUtYZnh5NDFIRkpmR2lhTWcyZS1hVWdtNVZFeEd4bkJVM0EzRHJ2RlYzSUZUVUlRdWVGM1ZuRnRVTS1lTU9aM2h2ZGlrdGhGUnUxeHpFZmtGWkZiV0ZnOGo1Vl9ucGpFNVZQSGNLeW1CUDJ1Wm1pZUg5aDFNSGNUU3pTNzJyd3pRNjJBZWhDT3E1dFR3OUFwQVVNQVlmZExYM09qUlZzN2RDOW9UZnIybnU2ODFLaXV5WnZyZnZQN0dUTHVzb0YyOE9OVGF1eHQzTndkNDV0SC0zNC1WSWo1QzNOVUo1cUg3cEpORXZwTXJpal9n?oc=5",
-      "source": "Archinect",
-      "feed": "Google News",
-      "published": "2026-11-28T19:45:00+00:00",
-      "category": "行业动态",
-      "region": "国际 / 未识别",
-      "sector": "教育",
-      "image": "https://archinect.gumlet.io/uploads/3b/3bac3488d40007033a42d9d72007ba85.jpg?fit=crop&auto=compress&format=&enlarge=true&w=1200",
-      "image_checked_at": "2026-11-29T14:57:54+00:00"
-    },
-    {
-      "id": "e9eae17b81f637ba",
-      "title": "WHAT’S GOING ON HERE? Construction continues on County of Simcoe housing project in north Barrie",
-      "summary": "WHAT’S GOING ON HERE? Construction continues on County of Simcoe housing project in north Barrie Simcoe.com",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZ0RZeWtXYUoya000X2hfeDlBU3pXRjViUHUwQW9HZTFQckxFQ0U4ZXBod29yem9Vd1R3OTdtLUdkWFVueU95bDE0UGxwZWcxYVhWTDZScGMwNGNhcml5SXNLU09Rd3RYd2w0QV95Ymw0MmgzYzItWTNuR3NUV1ZGb001SjVtSnNTUUVpT2t2bnJEd3dwc25Sb0xPUDE3M3pxNEoxMWpR?oc=5",
-      "source": "Simcoe.com",
-      "feed": "Google News",
-      "published": "2026-11-28T19:00:00+00:00",
-      "category": "行业动态",
-      "region": "国际 / 未识别",
-      "sector": "住宅",
-      "image": "https://bloximages.chicago2.vip.townnews.com/simcoe.com/content/tncms/assets/v3/editorial/9/96/996379ac-cf89-5e94-a2e8-04d6be5e5aee/6b09dc22e8455.image.jpg?crop=1920%2C1008%2C0%2C35&resize=1200%2C630&order=crop%2Cresize",
-      "image_checked_at": "2026-11-30T15:20:50+00:00"
-    },
-    {
-      "id": "6ee3cde987417428",
-      "title": "Former Paisley Grammar School sold for housing",
-      "summary": "Former Paisley Grammar School sold for housing Renfrewshire 24 News",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdUE4RG13dkZnbHRCWUZSd2YzSmJpZGNCaGNvc0tuRHBqU2xvYVI2bF83Z3NZZkhaM1REU0pzVnhlYmZ6b25tQ3F4R05lWWtfYUhkT3VGMFNYRzJCYWxpNm1VSWJaODdMSk01Zk5Xdk9yV0QxR0NoSzRQODRwYU0xWERNd3MxbHExcHIxQkVseV9ydXNkcHc?oc=5",
-      "source": "Renfrewshire 24 News",
-      "feed": "Google News",
-      "published": "2026-11-28T17:31:30+00:00",
-      "category": "行业动态",
-      "region": "国际 / 未识别",
-      "sector": "教育",
-      "image": "https://www.renfrewshire24.co.uk/wp-content/uploads/2026/07/Renfrewshire-Council-HQ-June-26-1.jpg",
-      "image_checked_at": "2026-12-05T14:55:43+00:00"
-    },
-    {
-      "id": "ff6d48012824d21a",
-      "title": "City Celebrating the Groundbreaking of a New Market Housing Development in Downtown Brandon",
-      "summary": "City Celebrating the Groundbreaking of a New Market Housing Development in Downtown Brandon bdnmb.ca Brandon MB",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWkIxX1pVTVlhRk5kTVNkYnhWbzBFMk5Na3c2MG9lSUlsZzc0QW5EMXkyUm95dmp6a29ydndmSlZMNkg0UHBOR19DVzZ6ZmVxNFJ3YWhPLUlkR0dUa2pjbm9VTXd0Q3V6cUdSeThTaWIwb09nc2s1aTNlajBzZUNlMVFmVlQteXFmTzZKLTRIOE9kbGxJOGFrQ043YUdKNjJibk9VSzV5aWlNbUh3YkE?oc=5",
-      "source": "bdnmb.ca Brandon MB",
-      "feed": "Google News",
-      "published": "2026-11-28T17:02:37+00:00",
-      "category": "开工建设",
-      "region": "国际 / 未识别",
-      "sector": "住宅",
-      "image": "",
-      "image_checked_at": "2026-12-06T14:59:11+00:00"
-    },
-    {
-      "id": "709af8dd4c6c0289",
-      "title": "MAD Opens Lishui Airport, a Bird-Shaped Terminal Set in Zhejiang’s Hills",
-      "summary": "MAD Opens Lishui Airport, a Bird-Shaped Terminal Set in Zhejiang’s Hills freeyork",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ibE5aV1dqN0pDNjVPRERqUy1BSVhZWms4ODZhTFRUQ0VUdE10a3dWT0g4RGRYT3pYMGYxbXljdFhwa1czaU9zUFRURXVjSU5LSlcyWEpBRFZ0b1FEWko2d05haWtSMVAyVWc?oc=5",
-      "source": "freeyork",
-      "feed": "Google News",
-      "published": "2026-11-28T16:15:26+00:00",
-      "category": "项目竣工",
-      "region": "国际 / 未识别",
-      "sector": "交通基础设施",
-      "image": "https://freeyorkk.b-cdn.net/wp-content/uploads/2026/11/lishui-airport-terminal-freeyork-1.jpg",
-      "image_checked_at": "2026-11-29T14:57:54+00:00"
-    },
-    {
-      "id": "f667bf4dbd3de6be",
-      "title": "Chicago Issues Permit for Three-Unit Prairie Avenue Building",
-      "summary": "Chicago Issues Permit for Three-Unit Prairie Avenue Building Wisevoter",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNb09uaXNWNzAydEhhcU0wUWExSEZPdWFpbFRWSnp2QkRnRWgwamhEUkUwVWtGQ081Ny16VGt5Q3UwMHVWY3RrU1d2SXlVTlNTSy1aT3dHdXltZHVGYXlEWGRSQlVUbk1GZC1ULUkzbkZjQXc3OXQ1Y0d1ME9HeW9udTBjbllmZzNIM0tHbWNfNkNLSElBd0dna3p4NERjNEVG?oc=5",
-      "source": "Wisevoter",
-      "feed": "Google News",
-      "published": "2026-11-28T15:50:27+00:00",
-      "category": "审批落地",
-      "region": "美国中西部",
-      "sector": "综合项目",
-      "image": "https://images.highwise.com/stories/449032-1795881285547.jpg",
-      "image_checked_at": "2026-11-29T14:57:54+00:00"
-    },
-    {
-      "id": "693b8106711e2ddf",
-      "title": "Malling Dampmølle Housing Complex / CEBRA",
-      "summary": "In Malling , a stone's throw from Aarhus, CEBRA melds historical reverence with contemporary living in the newly built housing complex of Malling Dampmølle. The new community reimagines the site of a historical steam mill, integra",
-      "url": "https://www.archdaily.com/1014541/malling-dampmolle-housing-complex-cebra",
-      "source": "ArchDaily",
-      "feed": "ArchDaily",
-      "published": "2026-11-28T15:00:00+00:00",
-      "category": "行业动态",
-      "region": "国际 / 未识别",
-      "sector": "住宅",
-      "image": "https://images.adsttc.com/media/images/65f3/0c27/4ad7/6955/7bcf/0291/newsletter/malling-dampmolle-housing-complex-cebra_3.jpg?1710427188"
-    },
-    {
-      "id": "51ba8487509e9694",
-      "title": "India Biennale To Dubai And Bangkok Festivals, Art And Design Events To Visit Around The World In 2026-27",
-      "summary": "India Biennale To Dubai And Bangkok Festivals, Art And Design Events To Visit Around The World In 2026-27 News18",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPRXFDd3lVOHBLTVh1LVd2SmpQSDR5dW0wZEJyeU5JRmJlX0tyLW94RTNSLWxYeW13enUyVnRhbDJVSFNHdzR2UU0tTXMtdDV0WEd0Rl84N1E3N0ZqT3JtbkNVeGxNV1pvRXZDbUF5aTVUT05QalY3Rm9ld1pnYzJjNWFRZ2dhVngzMjZEalJFUi0yTkpGSE1iM0lQYmt2MlBhb0dGNVB4Y1BtemNCTTVlWjJEZGhGczNFeDJZRDRCSWxSOWZCd3I1aVRCZ0Q4b1FDTnZ4VjI2cWg4bkN6MWhOTzkwVkplQWlaRjhWb0wzSkjSAfYBQVVfeXFMT1I0cUdJN0lxV1RHcG5pcG9OTjNSczI1VTBEWUZWeXIwTVZHaDk4VWVtQWVmVGVVWDEyczFlME5YN0FsbHZBd0RSTUR3QkFvVlNhZDVBX1l2N3RiR2xvZDZ5cGpkRnFCdGdsZHZDR2ZUcTg5QmVPUGpCUm1UVnBsMWR1M0RTcDVOTGNFNng4SVdYdjZxdDZvWlRwY29oWm1FMnpYNEt1S0hvWjVpRVpHM0hMNC1xMUI5SG9WRE1LUUR0QUllUDZ3RlF4dEJhZW9mem9wRHVhYWdhRy1KOXpMUnFWenNBaUJhRmw5VVNrRUk3RlB0Mlh3?oc=5",
-      "source": "News18",
-      "feed": "Google News",
-      "published": "2026-11-28T14:30:57+00:00",
-      "category": "设计发布",
-      "region": "国际 / 未识别",
-      "sector": "综合项目",
-      "image": ""
-    },
-    {
-      "id": "c43b4d2734cc82c5",
-      "title": "Caisson permit issued for Cadillac dealership at 1400 W. North",
-      "summary": "Caisson permit issued for Cadillac dealership at 1400 W. North Urbanize Chicago",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOW9sSjdMLUk0THVxMHNBZjJiem9KTVRaODFLYm1KSWhkQW1LMHBhNWI1VnJhQjQyNzhCZEVYUzFJdjJ2SGhsVFB5cWtHSFF1RFpJNDl3NjhjTDFEeWNlcE5wTjhyMlNMRmNXWmhzb096QlpGSnhOMTNxT2JkdDV2WWMxQTFEQ3NzNHl1dDlfVXNKRnc?oc=5",
-      "source": "Urbanize Chicago",
-      "feed": "Google News",
-      "published": "2026-11-28T13:00:00+00:00",
-      "category": "审批落地",
-      "region": "美国中西部",
-      "sector": "综合项目",
-      "image": "",
-      "image_checked_at": "2026-12-06T14:59:11+00:00"
-    },
-    {
-      "id": "06cdbce052411f7e",
-      "title": "More supportive housing and health services open in downtown Prince George",
-      "summary": "More supportive housing and health services open in downtown Prince George CBC",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMkhjX003Wi1zQnQ4OGxjcXNXWnExYzM3eEtFdDdhQWNiWkllNUNHOVJkbjI1Q01ocWZRa1FrV2R0cklzSHlMVkMtMDd2UC1fUXZJRkt1eHhYNVdpNDVoZ0NIRVVLVjBmSWVZNnNHRTRrdWpyUzNvWDhMR2psT3VwRlBVMGxnMmg2SlhMZjFTN1ZOMUdOd1Nnd3VoY1l5Qkl0ZGQ4dzZ2czNldw?oc=5",
-      "source": "CBC",
-      "feed": "Google News",
-      "published": "2026-11-28T13:00:00+00:00",
-      "category": "项目竣工",
-      "region": "国际 / 未识别",
-      "sector": "住宅",
-      "image": "",
-      "image_checked_at": "2026-12-03T16:35:58+00:00"
-    },
-    {
-      "id": "f83fe787f93affb2",
-      "title": "PCA-Stream completes Centre Pompidou Francilien in Massy",
-      "summary": "PCA-Stream completes Centre Pompidou Francilien in Massy Dezeen",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE03Q0U2bHM2U2c2WGtIc1BkYUZzNkxCVE0wcEFjMm5odFFBZnlsVXJ0Yi1MOGtxZXhud0lVcE10czFYcXdVelhQRzJJaE5UNzZaSEdhUHhSU296eHBkV0pCdE80eXFsU09nVGluaU9TTDdOM3FFMklxYTJaUG0?oc=5",
-      "source": "Dezeen",
-      "feed": "Google News",
-      "published": "2026-11-28T11:00:00+00:00",
-      "category": "项目竣工",
-      "region": "国际 / 未识别",
-      "sector": "综合项目",
-      "image": "https://static-2026.dezeen.com/uploads/2026/11/centre-pompidou-francilien-pca-stream-architecture-storage-exhibitions-france-cultural-infrastructure_dezeen_2364_hero.jpg",
-      "image_checked_at": "2026-11-29T14:57:54+00:00"
-    },
-    {
-      "id": "c4aafefb3013b46a",
-      "title": "Construction at the Olympic Stadium will be completed",
-      "summary": "Construction at the Olympic Stadium will be completed Dose.ca",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaV8xYS1kQWYxRDlHRzVULWxuVnpmdWlaVWNvejdtbFpPQ25pd1VkRTk2TVlBdHZkUGZhOEpZUmdmQlBBcVNSVFhHbFhONEZWbkpDcThjRVk3MTdEOVlPMjZNOHhCTGQwSlZNeUs1U21uYVFza1djdi1COE1fQXQ1X2NVQVgyMWst?oc=5",
-      "source": "Dose.ca",
-      "feed": "Google News",
-      "published": "2026-11-28T10:30:00+00:00",
-      "category": "项目竣工",
-      "region": "国际 / 未识别",
-      "sector": "体育",
-      "image": "https://cdn-tor.buminteractif.com/2026/11/bf9fbaa7-b523-4b96-b180-5781e789e908.jpg",
-      "image_checked_at": "2026-11-29T14:57:54+00:00"
-    },
-    {
-      "id": "ce7468e1879dc0ce",
-      "title": "Area non-profit receives $1.2 million grant for affordable housing",
-      "summary": "Area non-profit receives $1.2 million grant for affordable housing Logan Daily News",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPSFhCN1JhOEJXdVZadTk1Wkh4bU9Zdy1hOHlPb3ZDTUFSY0ROTnZwcl9jQ0k3Uk95RV81U3pseDlLbDR4X3d4VFFPVTJiNnN1TU54WjMwTXhyVExBZ3hIZFRCenBGN2N1QkJjRGlMWUNITDJJb2ZjN3U4aW5sU2ZibERXVU53UTctLXVRWnROcHpmdmliYVFzMjc1OGhjSHdYaDFLejgyTVF1Nk9wbDNremROVFF2eVFvZkEzR1g1c2FSM3JkdC1TdlpBdDZCY0dXTlUtTmttb25wU3VMeVBQNQ?oc=5",
-      "source": "Logan Daily News",
-      "feed": "Google News",
-      "published": "2026-11-28T10:00:00+00:00",
-      "category": "行业动态",
-      "region": "国际 / 未识别",
-      "sector": "住宅",
-      "image": "https://bloximages.chicago2.vip.townnews.com/logandaily.com/content/tncms/custom/image/91830384-d010-11e5-9537-9f4f86b35fb2.jpg?resize=200%2C200",
-      "image_checked_at": "2026-12-05T14:55:43+00:00"
-    },
-    {
-      "id": "704739b57e9cf554",
-      "title": "Plan for 1,016-Ft Skyscraper With Europe’s Highest Viewing Gallery Revealed",
-      "summary": "Plan for 1,016-Ft Skyscraper With Europe’s Highest Viewing Gallery Revealed Newsweek",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQU4xVHcwRUJwSzB4Ujk0YWFJUnp3dHNTdFlIV3hEUUJzc2hkMlZjelkybThKaE1za0s3WlFzMGdfSmpLM0FnaVdBVW42elJTYlhqc3hqY0gyV2R0UlNqVGFFZXdFQnQ0M1hYaHZNdVdiNW5TT0FuS1NrdEpidWNkcHpNTXFfSjFfVmpCQ0kzNFo5QTQzdUxJU2hhdw?oc=5",
-      "source": "Newsweek",
-      "feed": "Google News",
-      "published": "2026-11-28T09:30:00+00:00",
-      "category": "设计发布",
-      "region": "国际 / 未识别",
-      "sector": "文化公共",
-      "image": "https://assets.newsweek.com/wp-content/uploads/2026/11/Copy-of-3-2-Split-Screen-15-1.jpg?w=1200&crop=1",
-      "image_checked_at": "2026-12-03T16:35:58+00:00"
-    },
-    {
-      "id": "758e777037f65415",
-      "title": "New Hospital Health Literacy Indicator System Validated Across Ten Chinese Facilities",
-      "summary": "New Hospital Health Literacy Indicator System Validated Across Ten Chinese Facilities Bioengineer.org",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVDViSGJHWEo5SERyQzJwT3Itd1AxMjByYlM3Q01MbkN6b0tPeG0yVlZFcllCdDFlYXpOZGxLOF84ZmlLdzg1RXIyRkh2RXA3c3A1Ymg1YW9iR282NkNRV2NhOXJkUWpraG1EaXZ4NVRqY2xJcFlWQXowTzZpN0ZHeGR5Ynl2czUyR01CeVZydEVzeDBtYWpOU3J4RmVfc1VqbnhrTkgwRnFwcTZXaHRF?oc=5",
-      "source": "Bioengineer.org",
-      "feed": "Google News",
-      "published": "2026-11-28T08:46:58+00:00",
-      "category": "行业动态",
-      "region": "国际 / 未识别",
-      "sector": "医疗",
-      "image": "https://bioengineer.org/wp-content/uploads/2026/11/stackrss-featured-9383.jpg",
-      "image_checked_at": "2026-11-30T15:20:50+00:00"
-    },
-    {
-      "id": "88dba94c36a611a8",
-      "title": "Surat Bullet Train Station’s Diamond-Inspired Design Revealed as Mumbai-Ahmedabad Corridor Advances",
-      "summary": "Surat Bullet Train Station’s Diamond-Inspired Design Revealed as Mumbai-Ahmedabad Corridor Advances Metro Rail News",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9sNGloVTMxdllmNl9idnNjLUVJRHZFcVJYbHRab0xzc0c2ZzRTN1A3Q2pCMXdJXzNpMVVkQlJQOXY2OTVvaWZsMS1kRXVoTTNNWHVDODRhbUZUcEVxNnRGc2ZfdVA2QXlMNlpRejRPeENRRkw5cG5EbWlUMXNMeEE?oc=5",
-      "source": "Metro Rail News",
-      "feed": "Google News",
-      "published": "2026-11-28T08:41:00+00:00",
-      "category": "设计发布",
-      "region": "国际 / 未识别",
-      "sector": "交通基础设施",
-      "image": "https://metrorailnews.in/wp-content/uploads/2026/11/HYDMP0jboAA88Ud.jpg",
-      "image_checked_at": "2026-11-29T14:57:54+00:00"
-    },
-    {
-      "id": "5d173b92aecfe98a",
-      "title": "What’s Going There? New construction starts at Hamot Village",
-      "summary": "What’s Going There? New construction starts at Hamot Village Erie Times-News",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUzBrU1ZaY0hJUnRwMXdjWkYzMzh2WVVlZE1Pc3pUQjUzajRKOGN5cTlQQm1vY2p4ekdJOFM1NWxMaHVRYWlqanlzamtHZ2hENGRIdGppSHNsaHRQMzdRYXF0b0RWSGZNZjJjWUpGZjVBcUktcG9oNlFmWXNOVlUyLVdzNTE1RDlOLW9LMTJ6aC1sMFEtbW5zRDRxNGl6bzZzMTVNbUR3bXZDZnhBMjJlZjlRVF9LdG84YlE?oc=5",
-      "source": "Erie Times-News",
-      "feed": "Google News",
-      "published": "2026-11-28T08:00:00+00:00",
-      "category": "开工建设",
-      "region": "国际 / 未识别",
-      "sector": "综合项目",
-      "image": ""
-    },
-    {
-      "id": "b8c5dab957ae4959",
-      "title": "Construction begins for a new school that serves students with significant disabilities",
-      "summary": "Construction begins for a new school that serves students with significant disabilities WDEL",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNU20yVXFLSzhPdGo2UUhueERjUnZ1MWwybzBEMGpjY21VMUNoRXFKXzlOSXBvSExPbVFaR18yVVdFQmZYMVlVUU9fY0taSG9PZXl4SmQtVXBYV0VuSENlOG5BLVVoUkZENWs4ZE52SlQxbjRIakRUTlYxeHhWUkttVjlvb18tZ3IzMW9mblU3QW5raGdtNHdLS1R4UFpRUUE1VHFCM3Vya0RHM09BdHZxZnhuMnlaSXJXWTZVWDBxb0NRaW5nMUVkeFB2MDBUZlBCWDdEd3NZSW12cWZKTUFVQ1JrMXJidnFUeC1yd0JoR0dDMzRyOHc?oc=5",
-      "source": "WDEL",
-      "feed": "Google News",
-      "published": "2026-11-28T08:00:00+00:00",
-      "category": "开工建设",
-      "region": "国际 / 未识别",
-      "sector": "教育",
-      "image": ""
-    },
-    {
-      "id": "790bbece3044a628",
-      "title": "This week the highly anticipated London Museum opened",
-      "summary": "This week the highly anticipated London Museum opened Dezeen",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5JUXpoRmxfWUNyZzR0SUtoRkhEeTM0ZWdNVmJ6OE5WNkplQndoNzZJRkhWdTB1dldXdGpwS29wdFhpOVNUV2cxSS10czE0SVZ3aWx5NjB0a3RrYmhXaHZBcDhHX1R3Zy1GVFNhRHNZamowSWs?oc=5",
-      "source": "Dezeen",
-      "feed": "Google News",
-      "published": "2026-11-28T08:00:00+00:00",
-      "category": "项目竣工",
-      "region": "国际 / 未识别",
-      "sector": "文化公共",
-      "image": ""
-    },
-    {
-      "id": "4993fd7df80015a7",
-      "title": "Shenzhen: The Latest Architecture and News",
-      "summary": "Shenzhen: The Latest Architecture and News ArchDaily",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5fRWpDc3pnN29zSmhLTGFVeWRCb0pMaElHeklYa2JyVGxNM3E4QUZ3NmVIU3NpaThDVm5iWHotT3BHaUZNQXh6WVVRWlhyQUhU?oc=5",
-      "source": "ArchDaily",
-      "feed": "Google News",
-      "published": "2026-11-28T08:00:00+00:00",
-      "category": "行业动态",
-      "region": "国际 / 未识别",
-      "sector": "综合项目",
-      "image": ""
-    },
-    {
-      "id": "5b733c98693bca82",
-      "title": "Nuuk Airport / ZESO Architects",
-      "summary": "Nuuk Airport is both architecturally and functionally a response to the beautiful yet harsh Arctic Climate.",
-      "url": "https://www.archdaily.com/1187745/nuuk-airport-zeso-architects",
-      "source": "ArchDaily",
-      "feed": "ArchDaily",
-      "published": "2026-11-28T06:00:00+00:00",
-      "category": "行业动态",
-      "region": "国际 / 未识别",
-      "sector": "交通基础设施",
-      "image": "https://images.adsttc.com/media/images/6ae3/2e44/3271/8400/01d0/fba0/newsletter/AD_Nuuk_1.jpg?1793273441"
-    },
-    {
-      "id": "7c2de09c851c455e",
-      "title": "Dubai Healthcare Industry in 2027: Hospital Expansion and Investment Opportunities",
-      "summary": "Dubai Healthcare Industry in 2027: Hospital Expansion and Investment Opportunities Business News This Week",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaTdIZ1M3WGlBVXBJaFlWdDlWbnJxUjFrb0tKdzdQbmpLTTZ4OWJkMnU4R0JpT2ZhbTl5ZzQ3TVZ0THVud1FzZl9sWUh4V2w0OTNUMkllMDlBMVdrSUFFS0djaVNsaDJORjVlbUdwdHdienI0bWNmSnFUNmQ4S3hnQWF3LWRVSVJtT0dkXy0tUWo3Z09YRHZabF9KSWFxZEdEQk15eWl2V3J0LWNydFlPcWdNTWtuOXczdFVoUDhGbw?oc=5",
-      "source": "Business News This Week",
-      "feed": "Google News",
-      "published": "2026-11-28T05:25:43+00:00",
-      "category": "行业动态",
-      "region": "国际 / 未识别",
-      "sector": "医疗",
-      "image": "https://businessnewsthisweek.com/wp-content/uploads/2026/11/Dubai-Hospital-at-Sunset-1-e1795843135931.png",
-      "image_checked_at": "2026-11-29T14:57:54+00:00"
-    },
-    {
-      "id": "7a96b8b90706b40d",
-      "title": "Nasiriyah International Airport airside reaches 100% completion ahead of navigation system checks",
-      "summary": "Nasiriyah International Airport airside reaches 100% completion ahead of navigation system checks IraqiNews",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaDdRWEo5SnpqbUhCaDVhQWZxZnQwLU1rZmhZb2ZXVUMzZnhWOEVaVDUxOGtpelA1VXoxYzdGbVJJN2c3c3lNM3c5Z2w2SHg4VEVyQTNZZnQ5ZlRQbWRCcm5KbU5ybGgwNnBZX2VtdThZUTZhWkJUdGI2cl9NU0h0Z2tCVGNMU1dDWTNPMHhsR0pMcjE3bE1RV01TNUVLc3R5Z2VLemR0Z2QxUzZW?oc=5",
-      "source": "IraqiNews",
-      "feed": "Google News",
-      "published": "2026-11-28T05:00:56+00:00",
-      "category": "项目竣工",
-      "region": "国际 / 未识别",
-      "sector": "交通基础设施",
-      "image": "https://www.iraqinews.com/wp-content/uploads/2026/08/images-8.jpg",
-      "image_checked_at": "2026-11-29T14:57:54+00:00"
-    },
-    {
-      "id": "0f9e2623905e9677",
-      "title": "Celina inks agreement for 40-acre commercial, industrial development",
-      "summary": "Celina inks agreement for 40-acre commercial, industrial development Community Impact Newspaper",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPX2UzTHU4eUVMZGpHWnhpc2MtczlpQWlDRGtIZ0ZicEVZR0NoNEREalVuNWJOaWJSS05laGRlSjRXdFdwOF9sNk9sT3VhTWY0SFFCRjZpbVkwMGNVOEdmRTlCdjlhYXRWV2xPT1JQd3F6ZWxiM19vWHhBQ09Xcl9Zb1g0T1p2YmRxNThveHdOZWtUS0NhQTR4SWRFb2JYUDBxUXNJc2NIdmlrZ0NGbHVOMWhqNUJ0UUVVMjhNTHVyS2w?oc=5",
-      "source": "Community Impact Newspaper",
-      "feed": "Google News",
-      "published": "2026-11-28T03:00:00+00:00",
-      "category": "行业动态",
-      "region": "国际 / 未识别",
-      "sector": "商业办公",
-      "image": "https://communityimpact.com/og/cmwfjnjms0j4801qg01o2yckt/?v=1795630816",
-      "image_checked_at": "2026-11-29T14:57:54+00:00"
-    },
-    {
-      "id": "5280b3600d7ccd2f",
-      "title": "NMLA Plans Bethany Baptism Museum Beside Jordan River for 400,000 Yearly Visitors",
-      "summary": "NMLA Plans Bethany Baptism Museum Beside Jordan River for 400,000 Yearly Visitors freeyork",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Gcl9FV3U0RVJpei1NMDRhQXRDc09yVmtnNGM1RTRRQ0hlQzJCUkg4bEdlbHJyOTRsZkx3b2trZ3JDVngxMUIzSnkyZ3E4TVM1VjY2Y0lBSHNURHVfb2hBY3ZEVkpYLTFT?oc=5",
-      "source": "freeyork",
-      "feed": "Google News",
-      "published": "2026-11-28T02:41:11+00:00",
-      "category": "行业动态",
-      "region": "国际 / 未识别",
-      "sector": "文化公共",
-      "image": "https://freeyorkk.b-cdn.net/wp-content/uploads/2026/11/bethany-baptism-museum-freeyork-1.jpg",
-      "image_checked_at": "2026-12-01T16:14:32+00:00"
-    },
-    {
-      "id": "dad7a3fe213c478b",
-      "title": "Milwaukee-Giddings demo could start this month, as 23 apartments, commercial space planned for site",
-      "summary": "Milwaukee-Giddings demo could start this month, as 23 apartments, commercial space planned for site Nadig Newspapers",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQS2tvN256NGFHbWkxZmJkN0djVDFSX01lOHJ3dUxXODk5bnFWajhvemd1T1RsN211bms5bmFKdjN3cHZDQVlsa2JEdVRNYXRjRF9MQlNTRi00bUNqV2VIaF9GbzFaaVUwNzRkaXJkZDl1ejNGNHUxbzhYWWZ0d3NlNWg5b05jMlpfV0dkNWhKWWp0SU9ZcmtXUGtQOHhUYkhfNWlzWjI0aXZBSmFjZk1PcG5NZkFiMGpzblBhRmcyd3JNSGNT?oc=5",
-      "source": "Nadig Newspapers",
-      "feed": "Google News",
-      "published": "2026-11-28T02:39:45+00:00",
-      "category": "行业动态",
-      "region": "美国中西部",
-      "sector": "住宅",
-      "image": "",
-      "image_checked_at": "2026-12-03T16:35:58+00:00"
-    },
-    {
-      "id": "48e85b6c62ab50a5",
-      "title": "Kanal Museum Brussels, Belgium art gallery building",
-      "summary": "Kanal Museum Brussels, Belgium art gallery building e-architect",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBPM0RhWWZGVnlnWVQtTkQwWlNqMGFLcXo0dENJNGszdlozc0NuWk15dW9ZcHdPbmtrOVRSNWRiXzdhbzJOV2hILXpCTnlmXzVNZGhSS3BpNklOU1prbUxWMXFILU9WWXd5VEQ1bzlWdmsyd1U?oc=5",
-      "source": "e-architect",
-      "feed": "Google News",
-      "published": "2026-11-28T02:25:52+00:00",
-      "category": "行业动态",
-      "region": "国际 / 未识别",
-      "sector": "文化公共",
-      "image": "",
-      "image_checked_at": "2026-12-04T15:21:58+00:00"
-    },
-    {
-      "id": "6f7ed15a0dc19aa0",
-      "title": "Shenzhen UDC Multifunctional Space / of gaaarden design",
-      "summary": "Traditionally, offices, retail spaces, and places for social activities have had clear boundaries. As lifestyles change, however, we are seeing these boundaries gradually become less distinct. Located in a high-rise office buildin",
-      "url": "https://www.archdaily.com/1189267/shenzhen-udc-multifunctional-space-of-gaaarden-design",
-      "source": "ArchDaily",
-      "feed": "ArchDaily",
-      "published": "2026-11-28T02:00:00+00:00",
-      "category": "设计发布",
-      "region": "国际 / 未识别",
-      "sector": "商业办公",
-      "image": "https://images.adsttc.com/media/images/6b07/ceab/62b6/4801/886c/41f7/newsletter/shenzhen-udc-multifunctional-space-of-gaaarden-design_24.jpg?1795673787"
-    },
-    {
-      "id": "b0caaea46db128f8",
-      "title": "INSPECTION OF THE ONGOING CONSTRUCTION OF MOLINO SPORTS COMPLEX MOLINO SPORTS COMPLEX, November 27, 2026 — Mayor Strike B. Revilla led the on‑site inspection of the ongoing construction of t",
-      "summary": "INSPECTION OF THE ONGOING CONSTRUCTION OF MOLINO SPORTS COMPLEX MOLINO SPORTS COMPLEX, November 27, 2026 — Mayor Strike B. Revilla led the on‑site inspection of the ongoing construction of the Ramon Revilla Sr. Sports Complex, Fac",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMEJldkcxOXdBMGlIZ3lNa2FHeURSc3Vlc0tyYVBkR2J0d0Rtc2N0bldBNlpLaVRNWEt5c2Z4Q01zUFh4TmlEd0ZNZ2h5WlcyOFZWS2c0MkdUa1NJc3o5LWhXOUllMzZoVjd5RlIyeTM5NGI1bVIweVRvMmhnZ1JaUEsyb0x2NjlyeVNkR04xZWFtNWpPUFpVSDlObW5XZXV3UHNLdEdRZnJJc0dvdEhLbVVFV1BZcGw2MFFkc1JWS2w2M2RtaC1kUEhiY2ZJUmtZTzk0Z2VlWjYwVDBE?oc=5",
-      "source": "Facebook",
-      "feed": "Google News",
-      "published": "2026-11-28T01:26:50+00:00",
-      "category": "行业动态",
-      "region": "国际 / 未识别",
-      "sector": "体育",
-      "image": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.99422-6/932943532_1889712499147444_5781405076261051982_n.png?stp=dst-jpg_tt6&cstp=mx1620x1080&ctp=p600x600&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=b96d88&_nc_ohc=Mo2qMGGyNwsQ7kNvwEHFW_p&_nc_oc=AdpQ_D3zmbpaK-RZZIkMjCr2kVMo9a1I_DGfsrtupvDkHleusyzaqvsefBDu0UgnbVo&_nc_zt=14&_nc_ht=scontent-sjc3-1.xx&_nc_gid=gMMAY4GQV9Cx6xb8bCUshQ&_nc_ss=7b30f&oh=00_AQUs0yHEYcFW0D09R2fSSUNG2WDpzVolgociuT54ll8Klg&oe=6B12136B",
-      "image_checked_at": "2026-11-29T14:57:54+00:00"
-    },
-    {
-      "id": "12e54f599ac8936f",
-      "title": "Construction continues on Odessa sports complex",
-      "summary": "Construction continues on Odessa sports complex newswest9.com",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTk1KMmJBWmpORHlDNVRHTHZGdjFQUlJQc2lMNVNmdlM3bGxlRG5iV2NteWZ4ZFBDX0VyVHlrV01JeTVLOXRmSC1EV0hXblBWY2l0QWVKNW9hU2NqQml3Qy11aWoyaTVhTWs1ajZoaVlfSzhIOWRoOWxQbmVGczNYRHROQl9za2tTTDFkT1hkNmpFVjZQNUh6WjY5cFBMVUF0Y21ZUFNYNjBidTEwc2Q1b0dTYzFDbkdSeUYzSW5UWlMycEhkSFVaQjZR?oc=5",
-      "source": "newswest9.com",
-      "feed": "Google News",
-      "published": "2026-11-28T01:26:38+00:00",
-      "category": "行业动态",
-      "region": "国际 / 未识别",
-      "sector": "体育",
-      "image": "https://media.newswest9.com/assets/KWES/images/ff239af3-b29d-44d1-81fa-ba23d5f92737/20261128T012117/ff239af3-b29d-44d1-81fa-ba23d5f92737_1920x1080.jpg",
-      "image_checked_at": "2026-12-02T16:29:52+00:00"
-    },
-    {
-      "id": "aa65e531969a6e7f",
-      "title": "Building incentives inspire construction company to choose Brandon's downtown core",
-      "summary": "Building incentives inspire construction company to choose Brandon's downtown core CBC",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeWw3aFgzNjZtQXR4UENMUmZTb0NveUhmM3N1UkZVY2NLM2llV3oxcV9mb1dlRzZ1Tk50bDRmdDlsNmcxZERPazkyRHBHSHN6SjVFaHluekpZVVNHZlRkYTc5UEZFdnR4OGZtYXB5WkluVUE0UWZ5NHJtdlFyMk5WelJiWUN4ZGNSa0pSNnFn?oc=5",
-      "source": "CBC",
-      "feed": "Google News",
-      "published": "2026-11-28T00:21:00+00:00",
-      "category": "行业动态",
-      "region": "国际 / 未识别",
-      "sector": "综合项目",
-      "image": "",
-      "image_checked_at": "2026-12-03T16:35:58+00:00"
-    },
-    {
-      "id": "6c8d92e8bd8cdeea",
-      "title": "Lynn-Heidelberg Historical Society Breaks Ground on Museum, Still Needs $300K",
-      "summary": "Lynn-Heidelberg Historical Society Breaks Ground on Museum, Still Needs $300K Hoodline",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOGVaTTFFY0pORjlfbkRQUDJSYnJ1aEZjQ0JUUmtXTld5NHhlczhuaWdsei1ZOUZpWmFzMXFxbkZZdk84NGF0SV9rRFhKN2ZBbmNXQmFNQy1jOUxJWXBoZ0RFbEhPT1lxZlNYYVItZ083LTZtSnQyWWticmQxMHhrQ0tZUjNFdWwyRm1TZEc5OWdicFM2aGFPdVNFODU3YVVYdldyaDFTZjA?oc=5",
-      "source": "Hoodline",
-      "feed": "Google News",
-      "published": "2026-11-27T23:17:36+00:00",
-      "category": "开工建设",
-      "region": "国际 / 未识别",
-      "sector": "文化公共",
-      "image": "https://img.hoodline.com/2026/11/lynn-heidelberg-historical-society-breaks-ground-on-museum-still-needs-300k.webp",
-      "image_checked_at": "2026-11-29T14:57:54+00:00"
-    },
-    {
-      "id": "62af75e54f4e3bce",
-      "title": "Credai for tweaking affordable housing definition, doubling price cap to Rs 90L",
-      "summary": "Credai for tweaking affordable housing definition, doubling price cap to Rs 90L The Hans India",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRUcxaUhrUVozYVUtMkJUT3FSVXl5cDc2MzUydTZNQTdCa2p3WURRaFZzaW9UaVE0bkNkQ2NTNi0tem5uNjZmclB1dmx3ZzhfYndFUHViNno5QTBkemZ6SVp5bWpaLXdjRkpXTVJZWVMySFJrdmVIRklpM0JCQVJOTnRqUnJDQ0tSc19xUWktRVNyRy1veWFVSGVzX0ctcm5xWU54ZUswRzlYRHRDcGtPNVA5SGctSFVQbUI4dE5nY2l6Z9IBxwFBVV95cUxPQ2Rxa3NNQmNPLTJhTHZnT2QxTzRHWGMzRzV6T0tzZ0dlTkZ0MXZVcW5qc3BHUzVTdlZnYWZSbnZtZlRoWU1vWTQ5UGhMSmZ3SGphVkJINnlDX2xLbDBBdW5BY01rNGs5MkJycEh6S255dnlkY2dVdXpxeXhuNFRZWWI0VlFxUmtGN3J6NHdHbjdZRkgtMXRfSzdLWVdCUnp6MmlHNGtsRmpzMEc5YUU1ZXF6V0l4Y1NiX1JMWGpldC1GWW5fZHNZ?oc=5",
-      "source": "The Hans India",
-      "feed": "Google News",
-      "published": "2026-11-27T22:36:37+00:00",
-      "category": "行业动态",
-      "region": "国际 / 未识别",
-      "sector": "住宅",
-      "image": "https://assets.thehansindia.com/h-upload/2026/11/27/1729520-real-estate.jpg",
-      "image_checked_at": "2026-11-30T15:20:50+00:00"
-    },
-    {
-      "id": "6222e3865720aa3c",
-      "title": "Dream-inspired design earns Northwest Philadelphia student top competition honors | Local News | phillytrib.com",
-      "summary": "Dream-inspired design earns Northwest Philadelphia student top competition honors | Local News | phillytrib.com The Philadelphia Tribune",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOQnJuSEthN3hOVVUwVXc5Z1dRc2JpblpmWm4wekxmcERGTWk5eFJxamF3U3NJREVOUFdnQURMQXBkbEViZTFJYnA1TjNsQWtRZTY2MEJKMVpobUZJYW9kdXdYVGx0OEpGQ3o1NkFsaGhCQnhaM3NOclgtU1dsdFVmVnQ1dl8wWUgxdzV5TUFYYkxLanRseFdVM3VKOXFXLWYySEJDVEkwYkYxZlh1WnZNR0VfNGh4blhONDhraDRQX0NsNEhfeVh4SG82Zjg4S2hBRTNEdVBuZ2hXck5EeV9JZXpqaUI3VjV4VW5FbjNDdzZ3RDJsV1kxaWp1Zm9IRW9vLS1aeA?oc=5",
-      "source": "The Philadelphia Tribune",
-      "feed": "Google News",
-      "published": "2026-11-27T22:00:00+00:00",
-      "category": "竞赛招标",
-      "region": "美国其他",
-      "sector": "综合项目",
-      "image": "https://bloximages.chicago2.vip.townnews.com/phillytrib.com/content/tncms/assets/v3/editorial/4/a6/4a6b531b-1f20-472a-b891-8ab56daca4c3/6b0db89dd0d5f.image.jpg?crop=1067%2C560%2C0%2C94",
-      "image_checked_at": "2026-12-01T16:14:32+00:00"
-    },
-    {
-      "id": "fe4c75851de7b49c",
-      "title": "Residential Construction Market to Reach USD 7.23 Trillion by 2032, Driven by Affordable Housing Programs, Household Formation and Modular Construction, Says Mordor Intelligence",
-      "summary": "Residential Construction Market to Reach USD 7.23 Trillion by 2032, Driven by Affordable Housing Programs, Household Formation and Modular Construction, Says Mordor Intelligence StreetInsider",
-      "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxNSUhnQ0VJenR6OGhPZ3A0aHJmNzlFckYwd0dXREU2M2ZEUkJmQWQxajNlOGVMM3RTWVdzU0x6em9JeFRpNENScFRQb0FvQUJxYm5lSVBTTXU5MWp4dnY1S0ZQNnlmdDF4ODdIY2NoUHlSaDhaY0g2QUZYdkEtd3dSZUYxSjFaSFVxb0tvRkJpMFB5UU12UVZSUlh3Tm95c0Uwa1N5cTNZR1Z5UEFRdmFFRGtjU3RkQzdEZ3ltcmM0RloweUFvWXJ4eXN4ZTN5VGRXWXowQnI4YVJ4b0R1V3dzZFJZOHBUZ2E1RHdRaF95X3FxaVBoZGM1bGZtV0tid3l3UVN2X1FTbzVxOWVOV2hLM2RfaWt2T1NTelc0cDA0OUlHZHFaNTZscDhNTlhaTWRrZG5BT1dFNlNXRGx4c0R1aEZyUkxvTWs3bld1Q3BTXzRON1Jva1E?oc=5",
-      "source": "StreetInsider",
-      "feed": "Google News",
-      "published": "2026-11-27T21:58:35+00:00",
-      "category": "行业动态",
-      "region": "国际 / 未识别",
-      "sector": "住宅",
-      "image": "",
-      "image_checked_at": "2026-12-06T14:59:11+00:00"
-    },
-    {
-      "id": "13e3208a0d2204ac",
-      "title": "Surat's bullet train station designed like a diamond facet: First glimpse of airport-like facilities; Surat...",
-      "summary": "Surat's bullet train station designed like a diamond facet: First glimpse of airport-like facilities; Surat... Bhaskar English",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYWd3cVphU0FwMEpkcXlrcFVnOXZzZHhZbG5mN2lpLUpLWDIzNWgzSzMtd1ZhYTlPMFpqYzhHejJmSEh3VjFYd2N2LTlsbFdxa1RBWWN3NUtMRks5Rk11bmwtSkFkZFhMbW4wZXhWZHZZd01Ed0R2dkZhMHk0NE5VU0h1VGNZSHNoMnk2ckVncWlPbHE2T1BTOXdmVTh6VHhYQ1hTbVNQYWhsajdWX3pnbUNWYTZKQ21QOHBaYWFWaEVGUdIBxwFBVV95cUxPM3piMXEySTNvaHFUZk8xX1kwN05FMmhEZXN1N0RIN1ItWVZkZVdodjR4czJNQ1h5LXJDVWY3QUZKbVRLUjJlbFZGdjlYOV9DdVdIaEozS2NDQ2thODQtTG0tUnp0aEIzNHZKN2VBM1ZjQ1pVRThZLWNuWGt3MGhMVlViWjY2SmE5RTFsaHFpajJIek1SN3Z2ZGNGQ2h2QjdjSjBjZC10SXhfdWJsNEZmX05nbXhZREc1b2hXdk9OcVdHTnpRVWxF?oc=5",
-      "source": "Bhaskar English",
-      "feed": "Google News",
-      "published": "2026-11-27T21:07:25+00:00",
-      "category": "设计发布",
-      "region": "国际 / 未识别",
-      "sector": "交通基础设施",
-      "image": "https://images.bhaskarassets.com/thumb/730x0/web2images/1884/960/2026/11/comp-2-14_1795777484.gif",
-      "image_checked_at": "2026-11-27T15:09:41+00:00"
-    },
-    {
-      "id": "441e066771fd8a2f",
-      "title": "Notre Dame Schools plans April groundbreaking for $20M elementary school project",
-      "summary": "Notre Dame Schools plans April groundbreaking for $20M elementary school project Portsmouth Daily Times",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNNXRHVldKdkhINkJib1pQTEFOVk9PeE9tUjZMVHpEMDJ2UmJpalVybXh6S0dIMTdBamN0ZGtTb0VmVGN0UnVBZXNoY1RwWEhKMGxzRjdka2owNTQ1bExLRkRFWkZWNDNpUVJveHJLdzVqZUJjdjJPcHA3SzJrZ2x3YnRoQVhWZ09vVW9vTDZRN0d4dWdsT3lrbnhqVlYzZk1acDMyelI2VFhMWjhWWWc4b0swV1B1bXdtTlVuZW5heUQ1Z3FzMEttWHRDY3BRdGsxbGtFZ0wwNnZmRFlZVmMyN0RrWXMwOHZQZ19nbnpteHhaWC1lV3pQckQwWHJ4aWZ4MUE?oc=5",
-      "source": "Portsmouth Daily Times",
-      "feed": "Google News",
-      "published": "2026-11-27T20:40:05+00:00",
-      "category": "开工建设",
-      "region": "国际 / 未识别",
-      "sector": "教育",
-      "image": "https://bloximages.chicago2.vip.townnews.com/portsmouth-dailytimes.com/content/tncms/assets/v3/editorial/c/90/c90b6af0-bf8c-4974-80b6-84312affe708/6aed0d46c75af.image.png?crop=1103%2C579%2C0%2C73",
-      "image_checked_at": "2026-11-26T15:15:42+00:00"
-    },
-    {
-      "id": "66f3c5cbd10813dd",
-      "title": "kooo architects completes Kyoto Sukiya house renovation around a slope-fed waterfall",
-      "summary": "kooo architects completes Kyoto Sukiya house renovation around a slope-fed waterfall freeyork",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1CdmF5Q3pzOURmQlZtOTN4SDdWdG96VnpaUjlvNGFQYkU1WldlSW1NOUhZS1k3RFpIZi1QeTlaalpBZEFoVFB3aUJobF82b0lwLUR0ZGNkMWFSai1mcER5UV9YckM0TXJqN0t0dUJuWnJDZw?oc=5",
-      "source": "freeyork",
-      "feed": "Google News",
-      "published": "2026-11-27T20:11:26+00:00",
-      "category": "项目竣工",
-      "region": "国际 / 未识别",
-      "sector": "综合项目",
-      "image": "https://freeyorkk.b-cdn.net/wp-content/uploads/2026/11/kyoto-sukiya-house-renovation-freeyork-1.jpg",
-      "image_checked_at": "2026-12-01T16:14:32+00:00"
-    },
-    {
-      "id": "6f345bbd8af7619b",
-      "title": "Bethlehem Planning Commission approves Mega Route 22 data center for land development",
-      "summary": "Bethlehem Planning Commission approves Mega Route 22 data center for land development The Brown and White",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZDVOeV9pWG14MXpObWtuV3hCaEptZy1tZ1g2Wk94WUE2ZjYtQ3JFZjZ4bENPWTZFMlFSTzFnYXJtTmNuWDR6aTVvakFCd1JSTTliSDBfOFVTZnhtdld3bXE2MHRldUtRNzVhLTJDdTFPTFRwWlpreWg2UGtCTWo0YUgyUzljU0wwbndWd25fTm44d0cxUnNfMW1LVGZpUldadlFjLTJEeGlpMkJUbkIwdm42YWxwaWdHeVVF?oc=5",
-      "source": "The Brown and White",
-      "feed": "Google News",
-      "published": "2026-11-27T19:58:35+00:00",
-      "category": "设计发布",
-      "region": "国际 / 未识别",
-      "sector": "综合项目",
-      "image": "https://thebrownandwhite.com/wp-content/uploads/2026/09/NEWSGAVINDATACENTER090826-e1789063916514.jpg",
-      "image_checked_at": "2026-11-29T14:57:54+00:00"
-    },
-    {
-      "id": "d948cfeee589b3e3",
-      "title": "Aspen Hotel Developer Breaks Ground On 23-Bedroom Worker Housing Downtown",
-      "summary": "Aspen Hotel Developer Breaks Ground On 23-Bedroom Worker Housing Downtown Hoodline",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbFh6aWlTVndDOHB6OTFDRHRFckRIZHIxNWQ5SU92RHNiWnI3cjNyOTRVbkFrQXMzeC1pSElNYjJhY0ZKdHdDdXl1QkYxQ0xkVG5EZWxhR2ZsNHhibklLaDdUOUVUU2ZhTi11UVFoR1I2b0lKZWhEV2hNV0plRFVSbkZ6Ykw4bEYwbHpoWGVncnR6SU1oSE5qZVZyTmR0bUxFZjVFbGt3?oc=5",
-      "source": "Hoodline",
-      "feed": "Google News",
-      "published": "2026-11-27T19:17:36+00:00",
-      "category": "开工建设",
-      "region": "国际 / 未识别",
-      "sector": "住宅",
-      "image": "https://img.hoodline.com/2026/11/aspen-hotel-developer-breaks-ground-on-23-bedroom-worker-housing-downtown-1.webp",
-      "image_checked_at": "2026-12-02T16:29:52+00:00"
-    },
-    {
-      "id": "1d8df16eb359fcc0",
-      "title": "Seven teams chosen for 24 Sussex Drive design competition",
-      "summary": "Seven teams chosen for 24 Sussex Drive design competition CityNews Halifax",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORVc4SWRhUks3UDJac19kb3RESnBKMDZnOHhheHBEMzRiZWRxak5XVlFBam9aZmR3a1JfdHIzbGJvYWFzTml3QnhVa0s3Y2RDZDBVdVBHT1ozUi1McWgwV3dsMTg1ZmN6d0RVTUVDb291N3YwNjQtVHBuWjN2Uk5Ga0RhZFM4cXdsb1JiQjRpV1RxUk5DeEZMc3YwTENsQQ?oc=5",
-      "source": "CityNews Halifax",
-      "feed": "Google News",
-      "published": "2026-11-27T19:00:17+00:00",
-      "category": "竞赛招标",
-      "region": "国际 / 未识别",
-      "sector": "综合项目",
-      "image": "https://halifax.citynews.ca/wp-content/blogs.dir/sites/5/2026/11/9d76a2509321a3214da9c805632e327d70685424db88d21ccfd6e99c4299dd2a.jpg",
-      "image_checked_at": "2026-12-01T16:14:32+00:00"
-    },
-    {
-      "id": "955cc8ba8611c02e",
-      "title": "School District considers new school location",
-      "summary": "School District considers new school location Tumbler RidgeLines",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYzh4THVQTy1ONkpnRXh4dHE3Ym1UTDQ5NEdzaXctejZpdjFNQ05OU1NkdG9SYjlfRUxMYUhjNnc1N0RtZVRpVXRIaG9pOFJfQ2J0VkhhYmN0RDhFeW9JX2tvTEp5R0NCRl9RU2dkOFFnQ3pjaTFCdXdOa2Z2UVVZRy1TSF9GVUxsR0lZU1hrNHE?oc=5",
-      "source": "Tumbler RidgeLines",
-      "feed": "Google News",
-      "published": "2026-11-27T18:46:21+00:00",
-      "category": "行业动态",
-      "region": "国际 / 未识别",
-      "sector": "教育",
-      "image": "https://i0.wp.com/tumblerridgelines.com/wp-content/uploads/2026/11/v1.png?fit=1200%2C517&ssl=1",
-      "image_checked_at": "2026-11-29T14:57:54+00:00"
     }
   ]
 };
